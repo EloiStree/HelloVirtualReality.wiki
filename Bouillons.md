@@ -10,3 +10,6 @@ Fast Shadow: https://www.assetstore.unity3d.com/en/#!/content/4386
 # Unity function
 LOD: https://docs.unity3d.com/Manual/LevelOfDetail.html
 LOD: Video: https://www.youtube.com/watch?v=IzlU_xvTK3Y
+
+#Decimation
+Link 1: https://www.youtube.com/watch?v=IzlU_xvTK3Y
