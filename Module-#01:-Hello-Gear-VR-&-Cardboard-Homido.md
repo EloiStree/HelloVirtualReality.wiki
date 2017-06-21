@@ -67,8 +67,8 @@ Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
 https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Moduleyy
 
 #### Video & Streaming
-Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
-Best 360: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
+Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2    
+Best 360: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m   
 #### Photographie
 My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud.panono.com/u/JamsCenter/all/overview)
 
