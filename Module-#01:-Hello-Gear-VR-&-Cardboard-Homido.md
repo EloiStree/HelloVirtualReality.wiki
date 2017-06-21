@@ -24,8 +24,8 @@ Si votre écran fait de 5-7 cm de longueur et possède un Gyroscope. Oui.
 
 > Mon téléphone est-il compatible avec les Gear VR ?   
 
-Si vous possédez un Note4, votre téléphone est compatible avec la veiller version du Gear VR (V1)     
-Si vous possédez un S6 ou S7, votre téléphone est compatible avec les nouveaux Gear VR (V2-3)  
+Si vous possédez un Galaxy Note 4/5, votre téléphone est compatible avec la veille version du Gear VR (V 1)     
+Si vous possédez un Galaxy S 6/7/8, votre téléphone est compatible avec les nouveaux Gear VR (V 2-3)  
 
 
 ## Application
@@ -47,11 +47,13 @@ Un
 -Version personnalisée: 
 [Lien 1](http://www.cardboard-vr.net/) - [Lien 1](http://adcardboard.com/) - [All ;)](http://lmgtfy.com/?q=Custom+cardboard)
 
+#### VR Design pour téléphone
+Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
+
 
 ### Vidéo Youtube
 Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU  
-#### Design
-Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
+
    
 #### Playlist
 - Cardboard App: https://www.youtube.com/playlist?list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m&spfreload=5
@@ -61,17 +63,19 @@ Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
 
 
 ## Mes experimentations
+
 ### 360 Panoramique
 > Voir plus d'information dans le cours sur les caméras et appareilles photo 360
 https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Moduleyy
 
 #### Video & Streaming
 Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
-Good vidéos: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
+Best 360: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
 #### Photographie
 My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud.panono.com/u/JamsCenter/all/overview)
 
 ## Notes additionnels
+
 ### Mobile Oculus Jams
 - https://vrjam.devpost.com/
 ### Cardboard V1 vs V2
