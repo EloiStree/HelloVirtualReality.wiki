@@ -47,8 +47,9 @@ Un
 -Version personnalisée: 
 [Lien 1](http://www.cardboard-vr.net/) - [Lien 1](http://adcardboard.com/) - [All ;)](http://lmgtfy.com/?q=Custom+cardboard)
 
-#### VR Design pour téléphone
+### Design & UX
 Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
+
 
 
 ### Vidéo Youtube
