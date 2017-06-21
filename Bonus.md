@@ -3,6 +3,7 @@ The group is interested in a different subject ?
 You finish the exercise and you have to wait for others ?    
 
 The bonus modules are versatile subjects and tools that could be seen with more time.   
+_Warning, they are work-in-progress modules_
 
 
 # Bonus Modules
