@@ -12,7 +12,7 @@
 
 ### Arcade VR
 
-### Publicity Agency
+### Agence publicitaire
 
 ## Domaine d'application
 ### Education
@@ -21,7 +21,7 @@
 
 ### Architecture
 
-### Big Company
+### Corporation
 
 # Entreprises de réalité virtuelle en Belgique 
 Le lien suivant est un liste partagée des entreprises dans le domaine de la réalité virtuelle en Belgique.
