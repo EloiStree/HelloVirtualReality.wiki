@@ -1,3 +1,27 @@
+# Possibilité d'emploi
+## Concrètement
+### Réalité virtuelle pour site web
+
+### Film 360
+
+### Photographies 360
+
+### Site web de visite 360
+
+### Unity3D / Unreal engine VR
+
+### Arcade VR
+
+### Publicity Agency
+
+## Domaine d'application
+### Education
+
+### Simulation
+
+### Architecture
+
+### Big Company
 
 # Virtual reality Companies 
 Le lien suivant est un liste partagée des entreprises dans le domaine de la réalité virtuelle en Belgique.
