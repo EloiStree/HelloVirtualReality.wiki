@@ -44,7 +44,7 @@ Un
 -Cardboard: [V1*](https://www.reddit.com/r/GoogleCardboard/comments/6cb1kz/where_to_buy_google_cardboard_v1/) [V2](http://www.imcardboard.com/cardboard-vr-v2-box-128.html)    
 -Homido: [Mini](http://www.homido.com/en/mini)   
 -Gear VR: [V1](https://www.amazon.de/Gear-VR-f%C3%BCr-Galaxy-Note/dp/B010TF8FAC/ref=sr_1_3?ie=UTF8&qid=1498059153&sr=8-3&keywords=gear+vr+note+4) [V2](https://www.amazon.de/Samsung-SM-R322-Virtual-Reality-Headset/dp/B017WA5VI6/ref=sr_1_2?ie=UTF8&qid=1498059153&sr=8-2&keywords=gear+vr+note+4) [v3](https://www.amazon.de/Samsung-Brille-Controller-Anwendungen-Kompatibel/dp/B071YPCBP3/ref=sr_1_4?ie=UTF8&qid=1498059246&sr=8-4&keywords=gear+vr)  
--Version personnalisée: http://www.cardboard-vr.net/ -  
+-Version personnalisée: http://www.cardboard-vr.net/, http://adcardboard.com/ ,etc. 
 ### Vidéo Youtube
 Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU  
 #### Design
