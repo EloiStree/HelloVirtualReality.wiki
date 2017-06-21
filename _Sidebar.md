@@ -15,4 +15,4 @@
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
-- [Who am I ?](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Credit)
+- [Who am I ?](http://jams.center/)
