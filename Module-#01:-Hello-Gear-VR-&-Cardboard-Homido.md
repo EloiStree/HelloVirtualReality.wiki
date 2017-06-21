@@ -1,5 +1,5 @@
 # Qu'est ce que le Gear VR et les "cardboards" ?
-Après l'apparition du première [Oculus Rift](https://www.kickstarter.com/projects/1523379957/oculus-rift-step-into-the-game) de [Palmer Luckey](https://en.wikipedia.org/wiki/Palmer_Luckey) deux nouveaux modèles de casque à réalité virtuelle sont apparus sur le marcher.
+Après l'apparition du première [Oculus Rift](https://www.kickstarter.com/projects/1523379957/oculus-rift-step-into-the-game) de [Palmer Luckey](https://en.wikipedia.org/wiki/Palmer_Luckey) deux nouveaux modèles de casque à réalité virtuelle sont apparus sur le marcher: le Gear VR de Samsung et le Cardboard de Google
 
 Après un partenariat entre Samsung et Oculus, le Gear VR a été créé pour atteindre le marcher des mobiles.   
 L'idée est simplement d'utiliser une boite de plastique avec des boutons pour permettre aux téléphones les plus puissants de pouvoir faire tourner la réalité virtuelle sur un marché déjà en place.   
