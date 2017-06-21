@@ -1,3 +1,5 @@
+[Home](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/) - [Slide](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing)
+
 # Qu'est ce que le Gear VR et les "cardboards" ?
 Après l'apparition du première [Oculus Rift](https://www.kickstarter.com/projects/1523379957/oculus-rift-step-into-the-game) de [Palmer Luckey](https://en.wikipedia.org/wiki/Palmer_Luckey) deux nouveaux modèles de casque à réalité virtuelle sont apparus sur le marcher: le Gear VR de Samsung et le Cardboard de Google
 
@@ -77,5 +79,3 @@ My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud
 ### Cardboard V1 vs V2
 - https://www.youtube.com/watch?v=dRdfChJ8XKo
 
-
-(Slides du cours)[https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing]
