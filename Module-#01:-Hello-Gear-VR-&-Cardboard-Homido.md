@@ -31,10 +31,8 @@ Si vous possédez un Galaxy S 6/7/8, votre téléphone est compatible avec les n
 ## Application
 
 ### Gear VR
-Par quelle applications commencer ?
 
 ### Cardboard
-Un 
 
 
 
@@ -53,13 +51,10 @@ Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
 
 
 ### Vidéo Youtube
-Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU  
-
-   
 #### Playlist
 - Cardboard App: https://www.youtube.com/playlist?list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m&spfreload=5
-- casques en vente: 
-- Vidéo 360:
+- Casques en vente: https://www.youtube.com/playlist?list=PLfOULzCct2SJqeCce7xqTAmczsSdFzMFj
+- Vidéo 360: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
 - Fabriquer le votre: https://www.youtube.com/playlist?list=PLfOULzCct2SIZrkmFz_wiEOiKn3BpITxD
 
 
