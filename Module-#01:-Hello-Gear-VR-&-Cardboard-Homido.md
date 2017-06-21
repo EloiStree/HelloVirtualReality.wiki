@@ -41,12 +41,15 @@ Un
 ## Cardboards & headsets
 
 ### Acheter
--Cardboard: V1 V2    
--Homido: Mini   
--Gear VR: V1 V2 v3  
--Imprimer:     
+-Cardboard: [V1*](https://www.reddit.com/r/GoogleCardboard/comments/6cb1kz/where_to_buy_google_cardboard_v1/) [V2](http://www.imcardboard.com/cardboard-vr-v2-box-128.html)    
+-Homido: [Mini](http://www.homido.com/en/mini)   
+-Gear VR: [V1](https://www.amazon.de/Gear-VR-f%C3%BCr-Galaxy-Note/dp/B010TF8FAC/ref=sr_1_3?ie=UTF8&qid=1498059153&sr=8-3&keywords=gear+vr+note+4) [V2](https://www.amazon.de/Samsung-SM-R322-Virtual-Reality-Headset/dp/B017WA5VI6/ref=sr_1_2?ie=UTF8&qid=1498059153&sr=8-2&keywords=gear+vr+note+4) [v3](https://www.amazon.de/Samsung-Brille-Controller-Anwendungen-Kompatibel/dp/B071YPCBP3/ref=sr_1_4?ie=UTF8&qid=1498059246&sr=8-4&keywords=gear+vr)  
+-Version personnalisée: http://www.cardboard-vr.net/ -  
 ### Vidéo Youtube
-Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU     
+Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU  
+#### Design
+Gear VR: https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa
+   
 #### Playlist
 - Cardboard App: https://www.youtube.com/playlist?list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m&spfreload=5
 - casques en vente: 
@@ -56,12 +59,14 @@ Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU
 
 ## Mes experimentations
 ### 360 Panoramique
-### Video & Streaming
-Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
-### Photographie
-My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud.panono.com/u/JamsCenter/all/overview)
 > Voir plus d'information dans le cours sur les caméras et appareilles photo 360
 https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Moduleyy
+
+#### Video & Streaming
+Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
+Good vidéos: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
+#### Photographie
+My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud.panono.com/u/JamsCenter/all/overview)
 
 ## Notes additionnels
 ### Mobile Oculus Jams
