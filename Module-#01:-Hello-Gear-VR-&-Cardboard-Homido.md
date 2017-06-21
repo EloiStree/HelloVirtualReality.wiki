@@ -6,7 +6,7 @@ Après un partenariat entre Samsung et Oculus, le Gear VR a été créé pour at
 L'idée est louable mais coûteuse: 200€ le casque et 700€ le téléphone !   
 
 Lors de la Google IO de juin 2014, l'équipe de Google offre à tous le participant un Cardboard.   
-Tout le monde prend ça pour une blague. Mais cela va devenir le produit le plus connu à travers le monde.      
+Tout le monde pris ça pour une blague. Mais elle est devenu un des produits le plus connu et les plus vendu à travers le monde de la VR.      
 [Google Cardboard](https://www.youtube.com/watch?v=-KqJAUIG5M8) -
 [Google Plastic](https://www.youtube.com/watch?v=VkOuShXpoKc) -
 [Fabriquer le votre](https://www.youtube.com/watch?v=8qNmRi-gNqE) - 
