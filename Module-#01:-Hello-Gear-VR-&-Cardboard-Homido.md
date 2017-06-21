@@ -30,15 +30,10 @@ Si vous possédez un Galaxy Note 4/5, votre téléphone est compatible avec la v
 Si vous possédez un Galaxy S 6/7/8, votre téléphone est compatible avec les nouveaux Gear VR (V 2-3)  
 
 
-## Application
-
-### Gear VR
-
-### Cardboard
-
-
-
+## Application & Démo
+Voir le module ["Let's Play"](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Let's-Play).
 ## Cardboards & headsets
+Voir les [slides](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing)
 
 ### Acheter
 -Cardboard: [V1*](https://www.reddit.com/r/GoogleCardboard/comments/6cb1kz/where_to_buy_google_cardboard_v1/) [V2](http://www.imcardboard.com/cardboard-vr-v2-box-128.html)    
