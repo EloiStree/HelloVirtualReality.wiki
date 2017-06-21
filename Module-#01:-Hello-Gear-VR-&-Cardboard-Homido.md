@@ -51,6 +51,17 @@ Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU
 - Cardboard App: https://www.youtube.com/playlist?list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m&spfreload=5
 - casques en vente: 
 - Vidéo 360:
+- Fabriquer le votre: https://www.youtube.com/playlist?list=PLfOULzCct2SIZrkmFz_wiEOiKn3BpITxD
+
+
+## Mes experimentations
+### 360 Panoramique
+### Video & Streaming
+Mes vidéos: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
+### Photographie
+My photos: [Theta S](https://theta360.com/users/84707#) - [Panono](https://cloud.panono.com/u/JamsCenter/all/overview)
+> Voir plus d'information dans le cours sur les caméras et appareilles photo 360
+https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Moduleyy
 
 ## Notes additionnels
 ### Mobile Oculus Jams
