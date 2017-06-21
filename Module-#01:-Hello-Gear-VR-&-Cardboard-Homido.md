@@ -17,12 +17,15 @@ la réalité virtuelle est accessible à tous pour seulement 3-15€ de matérie
 https://vr.google.com/cardboard/
  
 > Mon téléphone est-il compatible avec les cardboards ?   
-Si votre écran fait de 5-7 cm de longueur et possède un Gyroscope. Oui.    
-"Un Gyro quoi ?" Un capteur d'orientation dans votre téléphone. 
- [Essayez vous-même ;)](https://github.com/JamsCenter/2AM/wiki/Does-My-Phone-Has-Gyroscope)<
+
+Si votre écran fait de 5-7 cm de longueur et possède un Gyroscope. Oui.      
+"Un Gyro quoi ?" Un capteur d'orientation dans votre téléphone.    
+ [Essayez vous-même ;)](https://github.com/JamsCenter/2AM/wiki/Does-My-Phone-Has-Gyroscope)
+
 > Mon téléphone est-il compatible avec les Gear VR ?   
-Si vous possédez un Note4, votre téléphone est compatible avec la veiller version du Gear VR (V1)
-Si vous possédez un S6 ou S7, votre téléphone est compatible avec les nouveaux Gear VR (V2-3)
+
+Si vous possédez un Note4, votre téléphone est compatible avec la veiller version du Gear VR (V1)     
+Si vous possédez un S6 ou S7, votre téléphone est compatible avec les nouveaux Gear VR (V2-3)  
 
 
 ## Application
@@ -32,6 +35,22 @@ Par quelle applications commencer ?
 
 ### Cardboard
 Un 
+
+
+
+## Cardboards & headsets
+
+### Acheter
+-Cardboard: V1 V2 
+-Homido: Mini
+-Gear VR: V1 V2 v3
+-Imprimer:  
+### Vidéo Youtube
+Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU     
+#### Playlist
+- Cardboard App: https://www.youtube.com/playlist?list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m&spfreload=5
+- casques en vente: 
+- Vidéo 360:
 
 ## Notes additionnels
 ### Mobile Oculus Jams
