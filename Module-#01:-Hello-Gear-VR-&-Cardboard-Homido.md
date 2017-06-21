@@ -41,10 +41,10 @@ Un
 ## Cardboards & headsets
 
 ### Acheter
--Cardboard: V1 V2 
--Homido: Mini
--Gear VR: V1 V2 v3
--Imprimer:  
+-Cardboard: V1 V2    
+-Homido: Mini   
+-Gear VR: V1 V2 v3  
+-Imprimer:     
 ### Vidéo Youtube
 Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU     
 #### Playlist
@@ -54,6 +54,9 @@ Top 5: https://www.youtube.com/watch?v=0vYFoX7U0ZU
 
 ## Notes additionnels
 ### Mobile Oculus Jams
+- https://vrjam.devpost.com/
+### Cardboard V1 vs V2
+- https://www.youtube.com/watch?v=dRdfChJ8XKo
 
 
 (Slides du cours)[https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing]
