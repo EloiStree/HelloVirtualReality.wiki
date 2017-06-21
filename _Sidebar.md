@@ -1,6 +1,6 @@
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
-- [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
+- [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
 # Module
 - History ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
