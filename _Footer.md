@@ -1,1 +1,1 @@
-Strée Eloi - http://jams.center/ - http://patreon.com/2AM/
+[Strée Éloi](https://www.facebook.com/streeeloi) -[Jams.Center](http://jams.center/) - [2 A.M.](http://patreon.com/2AM/) - [Discord](https://discord.gg/U4PpdEj)
