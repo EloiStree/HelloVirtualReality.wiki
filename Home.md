@@ -1,4 +1,4 @@
-Bienvenu à vous sur ce cours de réalité virtuelle :)
+Bienvenu à vous sur ce cours de réalité virtuelle :)    
 Je serais votre guide vers ce nouveau monde.
 
 ## Objectifs
