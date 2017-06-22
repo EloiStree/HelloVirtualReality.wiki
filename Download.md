@@ -9,3 +9,5 @@ Download [Gear VR Unity3D Plug-in](https://developer.oculus.com/downloads/packag
 Download/Install [Oculus DK1 for Unity3D](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Install-Oculus-DK1-on-Window10)   
 Download/Install [Oculus DK2 Unity3D Plug-In](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Install-Oculus-DK2-on-Window10)   
   
+
+Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)
