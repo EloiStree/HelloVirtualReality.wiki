@@ -16,3 +16,6 @@
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
+
+# Bug & Report 
+- [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
