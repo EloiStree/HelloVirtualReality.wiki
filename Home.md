@@ -25,12 +25,15 @@ Les modules suivant sont les notions qu'il m'est important de vous apprendre pou
 - [See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
 
 ### Extra
+Vous pouvez trouver ici les hors pistes supplémentaires sur le cours. 
+Une liste d'application à tester, des exercices du webs, des challenges, des info sur les compagnies de réalité virtuelle en Belgique... N'hésitez pas à me contacter en classe ou par mail pour compléter ces sections. 
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
 
 ## Pourquoi GitHub comme support du cours ?
 J'ai toujours été très fan de la "BeerWare Licence".
+Bien que très peu ne la respect ;).
 `
     /*    
      * ----------------------------------------------------------------------------    
@@ -45,7 +48,7 @@ Ce cours est ouvert à tous, je vous invite à y participer.
 Le répertoire a pour but d'évoluer au fur et à mesure des Workshop.
 C'est pour moi la raison principale de le réaliser via Git.
 
-N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole". Vous auriez votre vie entière pour les maîtriser.
+N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole". Vous aurez votre vie entière pour les maîtriser.
 ![](https://vignette1.wikia.nocookie.net/aliceinwonderland/images/9/9d/Alice-disneyscreencaps.com-414.jpg/revision/latest?cb=20120703225926)
 
 ## #RTFM & #LMGTFY
