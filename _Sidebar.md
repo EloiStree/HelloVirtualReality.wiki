@@ -3,7 +3,7 @@
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-# Module
+# Modules
 - History ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Introduction), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
 - Gear VR (  [1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR))
 - Cardboard ( [1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) )
