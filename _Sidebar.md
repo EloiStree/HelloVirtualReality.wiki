@@ -13,9 +13,6 @@
 - [Bonnus / See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
 
 # Extra
-Vous pouvez trouver ici les hors pistes supplémentaires sur le cours. 
-Une liste d'application à tester, des exercices du webs, des challenges, des info sur le compagnie de VR en Belgique...
-N'hésitez pas à me contacter en classe ou par mail pour compléter cette section. 
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
