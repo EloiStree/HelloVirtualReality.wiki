@@ -29,7 +29,7 @@ Vous pouvez trouver ici les hors pistes supplémentaires sur le cours.
 Une liste d'application à tester, des exercices du webs, des challenges, des info sur les compagnies de réalité virtuelle en Belgique... N'hésitez pas à me contacter en classe ou par mail pour compléter ces sections. 
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
-- [Who am I ?](http://jams.center/)
+- [Who am I ?](http://jams.center/eloi)
 
 ### Un problème ?
 Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.
