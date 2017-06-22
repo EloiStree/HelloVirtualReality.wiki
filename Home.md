@@ -9,7 +9,7 @@ L'objectif de cette partie de la formation est de vous former à travailler dans
 ### Plan de cours
 
 #### Menu
-Vous êtes dans l'Index et vous pouvez trouver le code des projects dans le menu Code Access (Git>Code).    
+Vous êtes dans l'Index et vous pouvez trouver le code des projects dans le menu Code Access (Git>Code).
 Le menu "download" vous permettra de trouver tout les documents ou logiciels à télécharger et à installer pour ce cours.    
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
