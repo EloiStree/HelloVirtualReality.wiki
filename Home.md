@@ -31,6 +31,11 @@ Une liste d'application à tester, des exercices du webs, des challenges, des in
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
 
+### Un problème ?
+Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.
+N'hésitez pas à le faire [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) ou à me prévenir directement.
+- [Issue & Report](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
+
 ## Pourquoi GitHub comme support du cours ?
 J'ai toujours été très fan de la "BeerWare Licence".
 ![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/BeerwareLicense.PNG?raw=true)
