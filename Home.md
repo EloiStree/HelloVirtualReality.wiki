@@ -9,11 +9,11 @@ Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons
 Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/CoursInitationVR_Technocit%C3%A9.pdf).
 
 ### Menu
-Vous êtes dans l'Index et vous pouvez trouver le code des projects dans le menu Code Access (Git>Code).
-Le menu "download" vous permettra de trouver tout les documents ou logiciels à télécharger et à installer pour ce cours.    
-- [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
+Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivant.
+Ainsi que les codes d’exemples pour les ateliers.  
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
+- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 ### Module
 Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujet divers de la réalité virtuelle. N'hésitez à y jeter un coup d’œil.
 - History ([Actuality](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
@@ -25,7 +25,6 @@ Les modules suivant sont les notions qu'il m'est important de vous apprendre pou
 - [See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
 
 ### Extra
-- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
