@@ -1,5 +1,6 @@
-Bienvenu à vous sur ce cours de réalité virtuelle :)    
-Je serais votre guide vers ce nouveau monde.
+Bienvenu à vous sur ce cours de réalité virtuelle :)      
+Je serais votre guide à la découvert ce nouveau monde:    
+La réalité virtuelle
 
 ## Objectifs
 Cela fait quatre ans que je voyage dans ce nouveau monde de manière très régulière.
