@@ -5,16 +5,16 @@ Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons
 - Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai peu accumulées.
 - L'objectif la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
-### Plan de cours
+## Plan de cours
 Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/CoursInitationVR_Technocit%C3%A9.pdf).
 
-#### Menu
+### Menu
 Vous êtes dans l'Index et vous pouvez trouver le code des projects dans le menu Code Access (Git>Code).
 Le menu "download" vous permettra de trouver tout les documents ou logiciels à télécharger et à installer pour ce cours.    
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
-#### Module
+### Module
 Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujet divers de la réalité virtuelle. N'hésitez à y jeter un coup d’œil.
 - History ([Actuality](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
 - Gear VR ([Gear & Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)  [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android) [Hello GearVR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D) [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR))
@@ -24,7 +24,7 @@ Les modules suivant sont les notions qu'il m'est important de vous apprendre pou
 - AR & Vuforia ([AR & MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2314:-What-is-augmented-and-mixed-reality) [Hello Vuforia](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2315:-Mixed-Reality-with-Vuforia) [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2316:-Create-your-virtual-controller-with-mixed-reality))
 - [See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
 
-#### Extra
+### Extra
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
