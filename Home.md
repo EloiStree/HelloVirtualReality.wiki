@@ -6,7 +6,7 @@ Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons
 - L'objectif la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
 ## Plan de cours
-Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/CoursInitationVR_Technocit%C3%A9.pdf).
+Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Outline/CoursInitationVR_Technocit%C3%A9.pdf).
 
 ### Menu
 Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivant.
@@ -33,7 +33,7 @@ Une liste d'application à tester, des exercices du webs, des challenges, des in
 
 ## Pourquoi GitHub comme support du cours ?
 J'ai toujours été très fan de la "BeerWare Licence".
-`
+
 /*    
 * ----------------------------------------------------------------------------    
 * "THE BEER-WARE LICENSE" (Revision 42):    
@@ -42,7 +42,7 @@ J'ai toujours été très fan de la "BeerWare Licence".
 * this stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp    
 * ----------------------------------------------------------------------------    
 */    
-`
+
 Ce cours est ouvert à tous, je vous invite à y participer.    
 Le répertoire a pour but d'évoluer au fur et à mesure des Workshop.   
 C'est pour moi la raison principale de le réaliser via Git.   
