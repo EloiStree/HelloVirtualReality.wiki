@@ -10,7 +10,7 @@
 - Optimization ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2310:-Some-Tips-&-Tricks-to-optimize-your-scene) )
 - 360 Panorama ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2311:-What-is-360-panorama-VR), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2312:-Creation-of-an-360-website-with-Pano2VR), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2313:-Creation-of-an-360-application-with-Unity3D))
 - AR & Vuforia ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2314:-What-is-augmented-and-mixed-reality), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2315:-Mixed-Reality-with-Vuforia), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2316:-Create-your-virtual-controller-with-mixed-reality))
-- [Bonnus / See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
+- [Bonus / See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
 
 # Extra
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
