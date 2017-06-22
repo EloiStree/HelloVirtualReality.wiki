@@ -19,3 +19,6 @@ Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)
 # Git Interface
 Source Tree: https://www.sourcetreeapp.com/     
 GitHub: https://desktop.github.com/   
+
+# GitIgnore
+- Unity3D: https://www.gitignore.io/api/unity
