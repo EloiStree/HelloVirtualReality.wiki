@@ -11,3 +11,11 @@ Download/Install [Oculus DK2 Unity3D Plug-In](https://github.com/JamsCenter/2017
   
 
 Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)
+
+# Android App 
+## Tools
+- Elexir 2: https://goo.gl/L3lfj7 
+
+# Git Interface
+Source Tree: https://www.sourcetreeapp.com/     
+GitHub: https://desktop.github.com/   
