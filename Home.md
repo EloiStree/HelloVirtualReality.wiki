@@ -31,7 +31,24 @@ Les modules suivant sont les notions qu'il m'est important de vous apprendre pou
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
 
+## Pourquoi GitHub comme support du cours ?
+J'ai toujours été très fan de la "BeerWare Licence".
+`
+    /*    
+     * ----------------------------------------------------------------------------    
+     * "THE BEER-WARE LICENSE" (Revision 42):    
+     * <phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you    
+     * can do whatever you want with this stuff. If we meet some day, and you think    
+     * this stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp    
+     * ----------------------------------------------------------------------------    
+     */    
+`
+Ce cours est ouvert à tous, je vous invite à y participer.
+Le répertoire a pour but d'évoluer au fur et à mesure des Workshop.
+C'est pour moi la raison principale de le réaliser via Git.
 
+N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole". Vous auriez votre vie entière pour les maîtriser.
+![](https://vignette1.wikia.nocookie.net/aliceinwonderland/images/9/9d/Alice-disneyscreencaps.com-414.jpg/revision/latest?cb=20120703225926)
 
 ## #RTFM & #LMGTFY
 Bien que je serais votre humble servant durant ce cours.     
