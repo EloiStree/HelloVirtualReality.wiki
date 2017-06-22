@@ -16,7 +16,7 @@ L'objectif de cette partie de la formation est de vous former à travailler dans
 # #RTFM & #LMGTFY
 Bien que je serais votre humble servant durant ce cours.     
 N'oubliez pas que je ne suis pas le savoir ultime. Loin de là.   
-Deux notions sont donc très important #RFTM & #LMGTFY   
+Deux notions sont donc très important #RTFM & #LMGTFY   
 
 ![](http://i2.kym-cdn.com/photos/images/facebook/000/017/668/Mao_RTFM_vectorize_by_cmenghi.png)
 
