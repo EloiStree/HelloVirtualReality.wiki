@@ -1,7 +1,8 @@
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
+- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
+- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 # Module
 - History ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
 - Gear VR ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido),  [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D), [4](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR))
@@ -15,7 +16,6 @@
 Vous pouvez trouver ici les hors pistes supplémentaires sur le cours. 
 Une liste d'application à tester, des exercices du webs, des challenges, des info sur le compagnie de VR en Belgique...
 N'hésitez pas à me contacter en classe ou par mail pour compléter cette section. 
-- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/)
