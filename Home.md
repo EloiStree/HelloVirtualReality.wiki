@@ -1,7 +1,5 @@
 Bienvenu à vous sur ce cours de réalité virtuelle :)      
-Je serais votre guide à la découvert ce nouveau monde:    
-La réalité virtuelle
-
+Je serais votre guide à la découvert ce nouveau monde !
 ## Objectifs
 Cela fait quatre ans que je voyage dans ce nouveau monde de manière très régulière.
 Ma objectif personnel est de partager et de vous offrir les connaissances que j'ai peu accumulées.
