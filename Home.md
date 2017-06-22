@@ -32,8 +32,8 @@ Une liste d'applications à tester, des exercices du webs, des challenges, des i
 - [Who am I ?](http://jams.center/eloi)
 
 ### Un problème ?
-Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.
-N'hésitez pas à le faire [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) ou à me prévenir directement.
+Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.    
+N'hésitez pas à me le signaler [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) ou à me prévenir directement.
 - [Issue & Report](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
 
 ## Pourquoi GitHub comme support du cours ?
