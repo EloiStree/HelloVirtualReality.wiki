@@ -9,7 +9,7 @@ Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons
 Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Outline/CoursInitationVR_Technocit%C3%A9.pdf).
 
 ### Menu
-Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivant.
+Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivants.
 Ainsi que les codes d’exemples pour les ateliers.  
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
@@ -41,7 +41,7 @@ J'ai toujours été très fan de la "BeerWare Licence".
 ![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/BeerwareLicense.PNG?raw=true)
 
 Ce cours est ouvert à tous, je vous invite à y participer.    
-Le répertoire a pour but d'évoluer au fur et à mesure des Workshop.   
+Le répertoire a pour but d'évoluer au fur et à mesure des Workshops.   
 C'est pour moi la raison principale de le réaliser via Git.   
 
 N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
