@@ -1,11 +1,12 @@
 Bienvenu à vous sur ce cours de réalité virtuelle :)      
 Je serais votre guide à la découvert ce nouveau monde !
 ## Objectifs
-Cela fait quatre ans que je voyage dans ce nouveau monde de manière très régulière.
-Mon objectif personnel est de partager et de vous offrir les connaissances que j'ai peu accumulées.
-L'objectif de cette partie de la formation est de vous former à travailler dans ce nouveau domaine technologique et sa communauté.
+Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons sur la réalité virtuelle de manière très régulière.      
+- Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai peu accumulées.
+- L'objectif la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
 ### Plan de cours
+Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/CoursInitationVR_Technocit%C3%A9.pdf).
 
 #### Menu
 Vous êtes dans l'Index et vous pouvez trouver le code des projects dans le menu Code Access (Git>Code).
