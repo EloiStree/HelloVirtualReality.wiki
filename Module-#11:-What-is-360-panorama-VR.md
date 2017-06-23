@@ -1,6 +1,6 @@
 # La 360 c'est quoi et par où aller ?
 ![Humm](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/18342513_10213124834785174_3312131627210791050_n.jpg?oh=d513cd40201e0573ea27c4dac1772352&oe=59D536F1)
-
+Slide: [ici](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing)
 
 Video Stereo: https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB     
 VR 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK          
