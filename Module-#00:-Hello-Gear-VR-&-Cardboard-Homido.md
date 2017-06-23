@@ -36,6 +36,7 @@ Voir le module ["Let's Play"](https://github.com/JamsCenter/2017_06_15_HelloVirt
 Voir les [slides](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing)
 
 ### Acheter
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13336013_10209399025830443_7997887457381383969_n.jpg?oh=ae34e725f82840dd255a1cdeacec816b&oe=59E9066F)
 -Cardboard: [V1*](https://www.reddit.com/r/GoogleCardboard/comments/6cb1kz/where_to_buy_google_cardboard_v1/) [V2](http://www.imcardboard.com/cardboard-vr-v2-box-128.html)    
 -Homido: [Mini](http://www.homido.com/en/mini)   
 -Gear VR: [V1](https://www.amazon.de/Gear-VR-f%C3%BCr-Galaxy-Note/dp/B010TF8FAC/ref=sr_1_3?ie=UTF8&qid=1498059153&sr=8-3&keywords=gear+vr+note+4) [V2](https://www.amazon.de/Samsung-SM-R322-Virtual-Reality-Headset/dp/B017WA5VI6/ref=sr_1_2?ie=UTF8&qid=1498059153&sr=8-2&keywords=gear+vr+note+4) [v3](https://www.amazon.de/Samsung-Brille-Controller-Anwendungen-Kompatibel/dp/B071YPCBP3/ref=sr_1_4?ie=UTF8&qid=1498059246&sr=8-4&keywords=gear+vr)  
