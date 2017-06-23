@@ -124,6 +124,7 @@ Orange 360: https://www.youtube.com/watch?v=i29ITMfLVU0
 Van Damme 360:     
 Drone 360: [1](https://www.youtube.com/watch?v=uHAysQ7nVok) [2](https://youtu.be/aMc-_Z8mj4s?t=2m46s) [3](https://www.youtube.com/watch?v=YIeYj2OhSxo)
 360 Face:[FPS](https://www.youtube.com/watch?v=wmFRPM2Le5U) [Trump Meet-Up]() 
+Robot 360: https://www.facebook.com/sho.nakanose/videos/1053785881396303/
 ![](https://camo.githubusercontent.com/3d280aa7a9d0374bd37c967eb297d2091113719d/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f31333839323133365f31303231303332303236363637323732345f383739373637353135363539363437333138375f6e2e6a70673f6f683d6438346633336331373139346636356339643539633766343265333031346534266f653d3539353333443834)
 https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
 
