@@ -2,12 +2,29 @@
 ![Humm](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/18342513_10213124834785174_3312131627210791050_n.jpg?oh=d513cd40201e0573ea27c4dac1772352&oe=59D536F1)
 
 
+Video Stereo: https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB     
+VR 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK          
+VR Stereo 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLnlfJaSbkejFpRaZ4ilALl      
+VR Stereo 180 : https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp       
 
-VR 360 :     
-VR Stereo 180 : https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp     
-My VR 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2    
-In Game 360:  
+In Game 360:  https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4Z7cdiG    
+VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
 
+My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2       
+
+
+#Note
+## Stéréo problème
+- Rotation de l'axe Z
+- Il n'y a pas de Focus
+- L'enregistrement stéréo est impossible
+- Pas nécessaire 2/3 temps (Seulement à moyen distance)
+- Peu editable !
+## Stéréo avantage
+- Donne de la vie à l'image
+- Donne la possibilité de comprendre la profondeur
+- Parfait pour les vidéo de Poneys
+- Perturbant de regarder un poney dans le yeux
 
 # Créer les votre
 ## Avec un Samsung
