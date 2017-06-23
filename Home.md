@@ -5,7 +5,9 @@ Je serai votre guide à la découvert ce nouveau monde !
 Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons sur la réalité virtuelle de manière très régulière.      
 - Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai peu accumulées.
 - L'objectif la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
-
+### Virtual reality is amazing !
+- https://www.facebook.com/vrscout/videos/1043822639006090/
+- https://www.facebook.com/vrscout/videos/1034175209970833/
 ## Plan de cours
 Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Outline/CoursInitationVR_Technocit%C3%A9.pdf).
 
