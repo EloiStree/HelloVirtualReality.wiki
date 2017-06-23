@@ -27,14 +27,39 @@ Imax belgique: https://www.facebook.com/vrscout/videos/1218524344869251/
 - Space ship seat: https://www.facebook.com/100004764075859/videos/779957105506418/
 
 ## Painting
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/15873179_620268498158355_5103806181838180460_n.png?oh=8eec67a7a1db4abbf188877217beaffb&oe=59C3BE18)     
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/15181457_10211389932533702_453885376873250096_n.jpg?oh=c3731a935f899d838d420c197a8a2254&oe=59C50F61)   
 - Painting Movie: https://www.facebook.com/goro.fujita/videos/1644367658921829/
 - https://www.facebook.com/100012678034809/videos/298228523943080/
 ## Data view
 - https://www.facebook.com/bbctech/videos/684579795080572/
-
+- https://www.facebook.com/goro.fujita/videos/1499410840084179/
+- https://www.youtube.com/watch?v=qC3UC1z_lOs
+- https://youtu.be/wacNaAVGXdU
 ## Cool App
 - Skate VR HTC https://www.facebook.com/uploadvr/videos/1305559742860461/
 - Atome AR : https://www.facebook.com/lucasrizzotto/videos/639104309623991/
 
+# Hacking
+- ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/14358694_10210694283462910_7945703920807921181_n.jpg?oh=20c35e5099e02057d0beafb82f5ac47b&oe=5A11CDFD)
+
 ## Important Video
 - http://uploadvr.com/valve-shows-cheaper-smaller-lighter-next-generation-base-station-prototype/
+- Facebook Vision: https://www.facebook.com/zuck/videos/10103154531425531/
+- https://www.youtube.com/watch?v=MhpxXPr4SY8&feature=youtu.be&t=4m58s
+### Amazing
+- https://www.facebook.com/vrscout/videos/1043822639006090/
+## Design
+- Hand Interface: https://www.facebook.com/nicholas.cunningham.357/videos/10208017615061490/
+- 
+
+## Multiplayer Game
+- https://www.facebook.com/denis.omelcenco/videos/10210329997306980/
+- https://www.facebook.com/motionrealityinc/videos/589055117886179/
+- https://www.facebook.com/Insiderscience/videos/1076632269071952/
+
+## Zoo Machines
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/14716354_577909649060907_2765341481806581098_n.jpg?oh=68723c68109bcf2824cba130a0949f6a&oe=59C72CFD)
+
+## Back Pack MSI
+- https://www.facebook.com/MSIGermany/videos/10154043244563073/
