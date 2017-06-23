@@ -23,7 +23,7 @@ My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAq
 ## Stéréo avantage
 - Donne de la vie à l'image
 - Donne la possibilité de comprendre la profondeur
-- Parfait pour les vidéo de Poneys
+- Parfait pour les vidéo de poneys
 - Perturbant de regarder un poney dans le yeux
 
 # Créer les votre
