@@ -1,6 +1,6 @@
 # La 360 c'est quoi et par où aller ?
 ![Humm](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/18342513_10213124834785174_3312131627210791050_n.jpg?oh=d513cd40201e0573ea27c4dac1772352&oe=59D536F1)
-Slide: [ici](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing)
+Slide: [ici](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing) - Atelier précédent: [ici](https://github.com/JamsCenter/2017_04_11_HowToUse360Camera/wiki)
 
 Video Stereo: https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB     
 VR 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK          
@@ -39,14 +39,17 @@ Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 
 # Créer les votre
 ## Avec un Samsung
-## Avec un appareil photo classic
-- Tutorials: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844)       
--[Top 9](http://carlcheo.com/best-photo-stitching-software) 
+![](https://camo.githubusercontent.com/b9174969b292066b1601c81069e4fc7ca0d9c214/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f3934363133375f31303230383731353734333132303633385f363639383434383838313630313334393139345f6e2e6a70673f6f683d6130343330666539336366663234656132636637623666356563643963613830266f653d3539393643314234)
+
+## Avec un appareil photo classique
+- Vidéo: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844) - Logiciel d'édition: [Top 9](http://carlcheo.com/best-photo-stitching-software)     
 ## Avec un appareil photo 360
 - Demonstration avec Chrome Cast
 (Prévoir des photos de rechange)
 ## Avec Unity3D
-
+- Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
+- Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
+- Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
 Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
 
 # Modifier un image 360
@@ -59,6 +62,7 @@ Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
 ## Avec Photoshop
 - https://360-drawing.com/
 - https://www.youtube.com/watch?v=qCoaAWMCq1w
+- https://www.youtube.com/watch?v=_cfb8u9wCC8
 - https://www.facebook.com/JamsCenter/videos/690135307838340/  
 
  
@@ -72,9 +76,9 @@ Flickr: [Photo](https://www.flickr.com/)
 Pano2VR: http://ggnome.com/pano2vr    
 Exemple: http://jams.center/app/bifff/index.html   
 ## Créer un application Unity3D
-- Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
-- Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
-- Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
+- https://github.com/JamsCenter/2016_10_16_UCLL
+- https://github.com/JamsCenter/2016_09_20_HelloVR
+- Sphere 360: [Download](https://sketchfab.com/models/a4ae557105534d97ab942ab6310f0876)  
 
 
 # Asset Store: 360
@@ -114,7 +118,7 @@ Orange 360: https://www.youtube.com/watch?v=i29ITMfLVU0
 Van Damme 360:     
 Drone 360: [1](https://www.youtube.com/watch?v=uHAysQ7nVok) [2](https://youtu.be/aMc-_Z8mj4s?t=2m46s) [3](https://www.youtube.com/watch?v=YIeYj2OhSxo)
 360 Face:[FPS](https://www.youtube.com/watch?v=wmFRPM2Le5U) [Trump Meet-Up]() 
-Image of anonymus thetas (https://www.patreon.com/2AM)
+![](https://camo.githubusercontent.com/3d280aa7a9d0374bd37c967eb297d2091113719d/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f31333839323133365f31303231303332303236363637323732345f383739373637353135363539363437333138375f6e2e6a70673f6f683d6438346633336331373139346636356339643539633766343265333031346534266f653d3539353333443834)
 https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
 
 ## Visit
