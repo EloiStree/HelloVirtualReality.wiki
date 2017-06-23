@@ -67,7 +67,7 @@ Meilleur vidéo de poneys: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 - Panono: [2260€](https://shop.panono.com/#/fr)     
 - Roha: [3500$](https://www.orah.co/)    
 - Sony Ozo HD 360 Stereo: [37 000€](https://ozo.nokia.com/eu/ozo-professional-vr-camera/)
-- Facebook HD 360 Stereo: [prix](30 000€), [Video de la caméré](https://www.facebook.com/Engineering/videos/10154013275372200/), [Video exemple](https://www.facebook.com/natgeo/videos/10153448180938951/)    
+- Facebook HD 360 Stereo: [30 000€](https://www.theverge.com/2016/4/12/11395898/facebook-surround-360-video-camera-vr-f8-conference), [Vidéo de la caméra](https://www.facebook.com/Engineering/videos/10154013275372200/), [Vidéo exemple](https://www.facebook.com/natgeo/videos/10153448180938951/)    
 - Facebook Surround 360: [Prix == Un bras et une jambe](https://www.slashgear.com/facebook-surround-360-cameras-x6-and-x24-traveling-without-moving-19482740/)    
 
 # Divers
