@@ -49,7 +49,9 @@ Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 ![](https://camo.githubusercontent.com/b9174969b292066b1601c81069e4fc7ca0d9c214/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f3934363133375f31303230383731353734333132303633385f363639383434383838313630313334393139345f6e2e6a70673f6f683d6130343330666539336366663234656132636637623666356563643963613830266f653d3539393643314234)
 Step by step ...
 ## Avec un appareil photo classique
-- Vidéo: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844) - Logiciel d'édition: [Top 9](http://carlcheo.com/best-photo-stitching-software)     
+- Vidéo: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844) - Logiciel d'édition: [Top 9](http://carlcheo.com/best-photo-stitching-software)       
+GigaPixel Panoramique: http://360gigapixels.com/nyc-skyline-photo-panorama/ 
+![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/GigaPixel.png?raw=true)  
 ## Avec un appareil photo 360
 - Demonstration avec Chrome Cast
 (Prévoir des photos de rechange)
