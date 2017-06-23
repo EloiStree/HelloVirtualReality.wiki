@@ -40,20 +40,28 @@ Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 # Créer les votre
 ## Avec un Samsung
 ## Avec un appareil photo classic
-- Friend software ????
--[PTGUI](https://www.ptgui.com/ ) ([Trial,90€](https://www.ptgui.com/order.html))    
+- Tutorials: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844)       
 -[Top 9](http://carlcheo.com/best-photo-stitching-software) 
 ## Avec un appareil photo 360
+- Demonstration avec Chrome Cast
+(Prévoir des photos de rechange)
 ## Avec Unity3D
+
 Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
 
 # Modifier un image 360
 ## À l'aveugle
 ### Logo
-
+..... Image of logo + Ground
 ### Horizontal
-## Avec Photoshop
+..... Image ajouter à un 360 sur l'horizon.
 
+## Avec Photoshop
+- https://360-drawing.com/
+- https://www.youtube.com/watch?v=qCoaAWMCq1w
+- https://www.facebook.com/JamsCenter/videos/690135307838340/  
+
+ 
 # Créer du contenu
 ## Publish
 - Facebook: [Photo](https://www.facebook.com/) - [Video](https://www.facebook.com/)    
@@ -64,13 +72,12 @@ Flickr: [Photo](https://www.flickr.com/)
 Pano2VR: http://ggnome.com/pano2vr    
 Exemple: http://jams.center/app/bifff/index.html   
 ## Créer un application Unity3D
+- Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
+- Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
+- Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
 
-
-
-Rapide démo personnel: https://www.facebook.com/JamsCenter/videos/690135307838340/     
 
 # Asset Store: 360
-  [#LMGTFY](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=relevance/query=360)
 - Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
 - Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
 - Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
@@ -78,6 +85,8 @@ Rapide démo personnel: https://www.facebook.com/JamsCenter/videos/6901353078383
 - 360 Player (25€): https://www.assetstore.unity3d.com/en/#!/content/61067
 - 360 Player (25€): https://www.assetstore.unity3d.com/en/#!/content/86778
 - 360 VR Tour (200€): https://www.assetstore.unity3d.com/en/#!/content/75266
+
+  [#LMGTFY](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=relevance/query=360)
 # Poney VR
 Comme le dit un adage:
 - « In the tech world, Pony quietly leads the way »
