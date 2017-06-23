@@ -11,7 +11,7 @@ In Game 360:  https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4
 VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
 
 My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2       
-
+![](https://www.vrheads.com/sites/vrheads.com/files/styles/larger/public/field/image/2017/01/gear-vr-youtube-3d.jpg?itok=TcB47Ycw)
 
 #Note
 ## Stéréo: problèmes
@@ -53,6 +53,19 @@ Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
 
 ### Horizontal
 ## Avec Photoshop
+
+# Créer du contenu
+## Publish
+- Facebook: [Photo](https://www.facebook.com/) - [Video](https://www.facebook.com/)    
+- Youtube: [Video](https://support.google.com/youtube/answer/6178631?hl=en) - [Live](https://www.youtube.com/watch?v=1HrmtE8j5o8) - [Meta Data](https://support.google.com/jump/answer/7044297?hl=en)    
+- GearVR: [Photo](https://support.panono.com/hc/en-us/articles/235585528-How-to-view-your-360-photo-with-Samsung-Oculus-Gear-VR) - [Classic Video](https://support.oculus.com/help/oculus/1044498395609952/) - [Stereo Video](http://phandroid.com/2014/12/19/360-video-gear-vr/)          
+Flickr: [Photo](https://www.flickr.com/)     
+## Créer un site web avec Pano2VR
+Pano2VR: http://ggnome.com/pano2vr    
+Exemple: http://jams.center/app/bifff/index.html   
+## Créer un application Unity3D
+
+
 
 Rapide démo personnel: https://www.facebook.com/JamsCenter/videos/690135307838340/     
 
