@@ -14,21 +14,35 @@ My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAq
 
 
 #Note
-## Stéréo problème
+## Stéréo: problèmes
 - Rotation de l'axe Z
 - Il n'y a pas de Focus
 - L'enregistrement stéréo est impossible
 - Pas nécessaire 2/3 temps (Seulement à moyen distance)
-- Peu editable !
-## Stéréo avantage
-- Donne de la vie à l'image
+- Peu éditable !
+## Stéréo: avantages
+- Donne de la vie aux humains dans l'image
 - Donne la possibilité de comprendre la profondeur
+- Sentiment de présence
 - Parfait pour les vidéo de poneys
 - Perturbant de regarder un poney dans le yeux
+
+## Stiching / Couture
+![](http://leatherfx.com.au/wp-content/uploads/2015/02/double-stitch.jpg)
+
+## Image Brûlée
+La photo parfaite n'existe pas ! [1](https://cloud.panono.com/p/HArVvWVrVGxV) [2](https://cloud.panono.com/p/ivtgrwLYxS72) [3](https://cloud.panono.com/p/V8OUQMZp0U4v)[4](https://cloud.panono.com/p/y4jJXYvRO46R) [5](https://cloud.panono.com/p/O3YbmmUJbOOX) [6](https://theta360.com/s/p439ywMd2m54J3ucWdSJZzu8O)
+Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
+
+## Prendre de la hauteur
+[1](https://cloud.panono.com/p/0YYJhMrQsds8) [2](https://cloud.panono.com/p/y4jJXYvRO46R) [3](https://cloud.panono.com/p/KpjS5oTSKEjW) [4](https://cloud.panono.com/p/gS4R8vxmDVSx) 
 
 # Créer les votre
 ## Avec un Samsung
 ## Avec un appareil photo classic
+- Friend software ????
+-[PTGUI](https://www.ptgui.com/ ) ([Trial,90€](https://www.ptgui.com/order.html))    
+-[Top 9](http://carlcheo.com/best-photo-stitching-software) 
 ## Avec un appareil photo 360
 ## Avec Unity3D
 Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
@@ -65,7 +79,7 @@ Meilleur vidéo de poneys: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 - Gear 360: [333€](https://www.artencraft.be/nl/samsung-gear-360-camera-415938.html?gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6DGA0ErZLDO-aK2-HNfUXirpueuBzs0dVxircqnpbBhoCoynw_wcB)
 - Dual Koda: [700$](https://www.amazon.com/gp/product/B01AVAYZZE/ref=as_li_tl?ie=UTF8&tag=biip_062117_energy-efficient-home-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B01AVAYZZE&linkId=d466d9dbb883bb77480b9831c2872414)       
 - Panono: [2260€](https://shop.panono.com/#/fr)     
-- Roha: [3500$](https://www.orah.co/)    
+- Orah: [3500$](https://www.orah.co/)    
 - Sony Ozo HD 360 Stereo: [37 000€](https://ozo.nokia.com/eu/ozo-professional-vr-camera/)
 - Facebook HD 360 Stereo: [30 000€](https://www.theverge.com/2016/4/12/11395898/facebook-surround-360-video-camera-vr-f8-conference), [Vidéo de la caméra](https://www.facebook.com/Engineering/videos/10154013275372200/), [Vidéo exemple](https://www.facebook.com/natgeo/videos/10153448180938951/)    
 - Facebook Surround 360: [Prix == Un bras et une jambe](https://www.slashgear.com/facebook-surround-360-cameras-x6-and-x24-traveling-without-moving-19482740/)    
@@ -74,7 +88,13 @@ Meilleur vidéo de poneys: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 ## LOL
 Colgate 360: https://youtu.be/12otR342ijc      
-Orange 360: https://www.youtube.com/watch?v=i29ITMfLVU0    
+Orange 360: https://www.youtube.com/watch?v=i29ITMfLVU0       
+Van Damme 360:     
+Drone 360:    
+360 Face Video: 
+Image of anonymus thetas (https://www.patreon.com/2AM)
+https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
+
 ## Visit
 White House: https://www.facebook.com/WhiteHouse/photos/a.1199645353456529.1073741828.1191441824276882/1259732414114489/?type=3&theater   
 Trump Election: https://theta360.com/s/jnGuC1JEd8rOJLV5Votk52YAC
