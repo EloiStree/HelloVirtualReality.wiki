@@ -13,7 +13,14 @@ VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2y
 My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2       
 ![](https://www.vrheads.com/sites/vrheads.com/files/styles/larger/public/field/image/2017/01/gear-vr-youtube-3d.jpg?itok=TcB47Ycw)
 
-#Note
+# Concept Basique
+## Les bases de la photographie
+- Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000
+- ISO: 100 - 1600
+- White Balance: Oustide, Inside, Light type
+- HDR : Average of exposure time
+-"Focal": Photo Blur
+
 ## Stéréo: problèmes
 - Rotation de l'axe Z
 - Il n'y a pas de Focus
@@ -40,7 +47,7 @@ Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 # Créer les votre
 ## Avec un Samsung
 ![](https://camo.githubusercontent.com/b9174969b292066b1601c81069e4fc7ca0d9c214/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f3934363133375f31303230383731353734333132303633385f363639383434383838313630313334393139345f6e2e6a70673f6f683d6130343330666539336366663234656132636637623666356563643963613830266f653d3539393643314234)
-
+Step by step ...
 ## Avec un appareil photo classique
 - Vidéo: [1](https://www.youtube.com/watch?v=Mr-V2hZ2Eys) [2](https://www.youtube.com/watch?v=PPc0tz6r384) [3](https://www.youtube.com/watch?v=4fF-N8xW6UQ) [4](https://www.youtube.com/watch?v=yGEBy2St844) - Logiciel d'édition: [Top 9](http://carlcheo.com/best-photo-stitching-software)     
 ## Avec un appareil photo 360
@@ -54,16 +61,13 @@ Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
 
 # Modifier un image 360
 ## À l'aveugle
-### Logo
-..... Image of logo + Ground
-### Horizontal
-..... Image ajouter à un 360 sur l'horizon.
-
+### Logo & Horizontal
+Voir slide
 ## Avec Photoshop
-- https://360-drawing.com/
-- https://www.youtube.com/watch?v=qCoaAWMCq1w
-- https://www.youtube.com/watch?v=_cfb8u9wCC8
-- https://www.facebook.com/JamsCenter/videos/690135307838340/  
+- Blog sur l'édition: https://360-drawing.com/
+- Démo sur l'édition: https://www.youtube.com/watch?v=qCoaAWMCq1w
+- Explication sur l'édition: https://www.youtube.com/watch?v=_cfb8u9wCC8
+- Exemple d'édition d'image: https://www.facebook.com/JamsCenter/videos/690135307838340/  
 
  
 # Créer du contenu
