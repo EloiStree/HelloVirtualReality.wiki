@@ -34,8 +34,8 @@
 - [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/eloi)
+- [Students / Users](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/users)
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
 - [WIP / TMP](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/WIP)  
-- [Students / Users](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/users)
