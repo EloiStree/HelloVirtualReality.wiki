@@ -5,7 +5,7 @@
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 # Modules
 - History 
-  - [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Introduction)
+  - [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Home)
   - [État de la VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR)
 - Gear VR 
   - [Intro](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
