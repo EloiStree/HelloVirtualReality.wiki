@@ -43,7 +43,10 @@ Imax belgique: https://www.facebook.com/vrscout/videos/1218524344869251/
 
 # Hacking
 - ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/14358694_10210694283462910_7945703920807921181_n.jpg?oh=20c35e5099e02057d0beafb82f5ac47b&oe=5A11CDFD)
-- https://www.producthunt.com/posts/mimesys#comment-278908
+- Mimesys https://www.producthunt.com/posts/mimesys#comment-278908
+- Quaternion Software https://www.youtube.com/watch?v=UyJ6P-gnBwM&feature=share
+- VR Stereo To Coulus https://youtu.be/EdjKXQLxtkM
+- Hand in VR: https://www.youtube.com/watch?v=9ZPpBcvmlps&feature=share
 
 ## Important Video
 - http://uploadvr.com/valve-shows-cheaper-smaller-lighter-next-generation-base-station-prototype/
@@ -74,3 +77,10 @@ Imax belgique: https://www.facebook.com/vrscout/videos/1218524344869251/
 
 # Make your own 360
 - ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13336013_10209399025830443_7997887457381383969_n.jpg?oh=ae34e725f82840dd255a1cdeacec816b&oe=59E9066F)
+
+# Oculus & Facebook traitor
+https://youtu.be/v1-Ip4bzAdo
+
+# Weird game
+- https://youtu.be/46kVxnCFNWQ
+- https://iwa.itch.io/atomiumisation
