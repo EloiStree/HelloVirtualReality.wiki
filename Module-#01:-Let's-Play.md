@@ -1,5 +1,26 @@
+# Tools
+- Elixir ([Download]())
+- Recordable ([Download]())
+- Screen Recorder ([Download]())
+- QR Droid ([Download]())
+- Elixir ([Download]())
+ #LMGTFY : [VR]() [360]() [AR]() [MR]()
 
 # Gear VR
+- Oculus 360 Videos ([Download]())
+- Matterport Vr ([Download]())
+- Oculus Video ([Download]())
+- Oculus 360 Photos ([Download]())
+- Colosse ([Download]())
+- Jaunt VR ([Download]())
+- Netflix ([Download]())
+- Ocean Rift ([Download]())
+- Titans of space ([Download]())
+- The Body VR ([Download]())
+- VR Poker ([Download]())
+- Within ([Download]())
+
+[250+ Note4 Gear VR App](https://vrjam.devpost.com/submissions)
 
 # Cardboard
 - Reality Hacker ([Download]())
@@ -7,10 +28,9 @@
 - Cardboard ([Download]())
 - Cardboard Camera ([Download]())
 - Cardboard Design Lab ([Download]())
-
+## App
 - THETA + ([Download]())
 - Sideload VR ([Download]())
-
 # Oculus
 
 # Android
