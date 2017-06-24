@@ -12,7 +12,7 @@ VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2y
 
 My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2      
 
-[![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-0/p480x480/13237620_1734462903477239_8353597626402452190_n.jpg?oh=6f15bec8f9b436069aecf8fcd5c0c644&oe=59E5200B) ](https://www.facebook.com/BenClaremont/videos/10154759655514041/) 
+[![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-0/p480x480/13237620_1734462903477239_8353597626402452190_n.jpg?oh=6f15bec8f9b436069aecf8fcd5c0c644&oe=59E5200B) ](https://www.facebook.com/BenClaremont/videos/10154759655514041/)     
 Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - [Epic Video](https://www.facebook.com/BenClaremont/videos/10154759655514041/) 
 
 # Concept Basique
