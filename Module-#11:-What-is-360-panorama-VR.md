@@ -12,7 +12,7 @@ VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2y
 
 My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2      
 Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - [Epic Video](https://www.facebook.com/BenClaremont/videos/10154759655514041/) 
-![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13151724_1734481360142060_804251812644105480_n.jpg?oh=b6ca1e957dfc15fbec346e1de660997d&oe=59D6B058)
+![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-0/p480x480/13237620_1734462903477239_8353597626402452190_n.jpg?oh=6f15bec8f9b436069aecf8fcd5c0c644&oe=59E5200B)
 
 # Concept Basique
 ## Les bases de la photographie
@@ -122,7 +122,9 @@ Quelle caméra choisir: [Video](https://www.facebook.com/lifein360photo/videos/1
 # Divers
 
 ## LOL
-Colgate 360: https://youtu.be/12otR342ijc      
+Colgate 360: https://youtu.be/12otR342ijc  
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13151724_1734481360142060_804251812644105480_n.jpg?oh=b6ca1e957dfc15fbec346e1de660997d&oe=59D6B058)
+    
 Orange 360: https://www.youtube.com/watch?v=i29ITMfLVU0       
 Van Damme 360:     
 Drone 360: [1](https://www.youtube.com/watch?v=uHAysQ7nVok) [2](https://youtu.be/aMc-_Z8mj4s?t=2m46s) [3](https://www.youtube.com/watch?v=YIeYj2OhSxo)
