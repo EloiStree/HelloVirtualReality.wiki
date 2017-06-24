@@ -1,3 +1,9 @@
+# Slide
+Access to the Slide: AR & MR
+http://www.welikela.com/wp-content/uploads/2016/01/vrla-expo-2016.jpg
+
+
+# Draft
 
 
 Medical AR/VR: https://youtu.be/dWf7oEwZKbs    
