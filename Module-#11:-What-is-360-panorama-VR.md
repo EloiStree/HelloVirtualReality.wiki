@@ -11,7 +11,7 @@ In Game 360:  https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4
 VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
 
 My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2      
-Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - Video 
+Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - [Epic Video](https://www.facebook.com/BenClaremont/videos/10154759655514041/) 
 ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13151724_1734481360142060_804251812644105480_n.jpg?oh=b6ca1e957dfc15fbec346e1de660997d&oe=59D6B058)
 
 # Concept Basique
