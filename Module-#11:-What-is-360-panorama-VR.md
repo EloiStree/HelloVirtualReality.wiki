@@ -10,8 +10,9 @@ VR Stereo 180 : https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa
 In Game 360:  https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4Z7cdiG    
 VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
 
-My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2       
-![](https://www.vrheads.com/sites/vrheads.com/files/styles/larger/public/field/image/2017/01/gear-vr-youtube-3d.jpg?itok=TcB47Ycw)
+My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2      
+Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - Video 
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13151724_1734481360142060_804251812644105480_n.jpg?oh=b6ca1e957dfc15fbec346e1de660997d&oe=59D6B058)
 
 # Concept Basique
 ## Les bases de la photographie
@@ -107,6 +108,7 @@ Meilleur vidéo de poneys: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 
 # Acheter un caméra
+Quelle caméra choisir: [Video](https://www.facebook.com/lifein360photo/videos/1941526622770865/)
 - Xiaomi Mijia 360 :[226€](http://www.gearbest.com/action-cameras/pp_621510.html?vip=1015677&gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6E32tsuifrKSMCEZU6y8fqtKZo6dp5UC7fvZcCUr6YRoCU1Dw_wcB) [Video](https://www.youtube.com/watch?v=lbBuF__nGQI)     
 - Theta S: [350€](https://www.videocamerashop.be/product/671148/ricoh-theta-s.html?tid=pla-281394579331&ref=350310&label=22727-AGI-42002908227-ASI-281394579331-671148&gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6VrVwgnKtXs5LyHeeMhNegkewALX0NwKnpaL0fzHEJBoCFQjw_wcB)    
 - Gear 360: [333€](https://www.artencraft.be/nl/samsung-gear-360-camera-415938.html?gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6DGA0ErZLDO-aK2-HNfUXirpueuBzs0dVxircqnpbBhoCoynw_wcB)
@@ -126,9 +128,9 @@ Van Damme 360:
 Drone 360: [1](https://www.youtube.com/watch?v=uHAysQ7nVok) [2](https://youtu.be/aMc-_Z8mj4s?t=2m46s) [3](https://www.youtube.com/watch?v=YIeYj2OhSxo)
 360 Face:[FPS](https://www.youtube.com/watch?v=wmFRPM2Le5U) [Trump Meet-Up](https://youtu.be/t2rkBzc7VNE) 
 Robot 360: https://www.facebook.com/sho.nakanose/videos/1053785881396303/
-![](https://camo.githubusercontent.com/3d280aa7a9d0374bd37c967eb297d2091113719d/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f31333839323133365f31303231303332303236363637323732345f383739373637353135363539363437333138375f6e2e6a70673f6f683d6438346633336331373139346636356339643539633766343265333031346534266f653d3539353333443834)
-https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
-
+![](https://camo.githubusercontent.com/3d280aa7a9d0374bd37c967eb297d2091113719d/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f31333839323133365f31303231303332303236363637323732345f383739373637353135363539363437333138375f6e2e6a70673f6f683d6438346633336331373139346636356339643539633766343265333031346534266f653d3539353333443834)    
+https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI    
+360 TV : https://www.facebook.com/albo.rafi/videos/10154218545214518/   
 ## Visit
 White House: https://www.facebook.com/WhiteHouse/photos/a.1199645353456529.1073741828.1191441824276882/1259732414114489/?type=3&theater   
 Trump Election: https://theta360.com/s/jnGuC1JEd8rOJLV5Votk52YAC
