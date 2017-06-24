@@ -8,14 +8,14 @@
   - [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Introduction)
   - [État de la VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR)
 - Gear VR 
-  - [Gear & Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
+  - [Intro](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
   - [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android)
   - [Hello GearVR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D)
   - [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR)
 - Cardboard
-  - [Gear & Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
+  - [Intro](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
   - [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android)
-  - [Hello Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) 
+  - [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) 
 - Optimization 
   - [Possibility](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR)
   - [Debug](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler)
