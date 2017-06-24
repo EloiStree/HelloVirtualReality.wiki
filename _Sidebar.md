@@ -5,8 +5,8 @@
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 # Modules
 - History 
- 1. [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Introduction)
- 2. [État de la VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
+  - [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Introduction)
+  - [État de la VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR))
 - Gear VR (  [1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR))
 - Cardboard ( [1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) )
 - Optimization ([1](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR), [2](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler), [3](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2310:-Some-Tips-&-Tricks-to-optimize-your-scene) )
