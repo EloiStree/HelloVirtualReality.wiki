@@ -39,14 +39,18 @@ Imax belgique: https://www.facebook.com/vrscout/videos/1218524344869251/
 ## Cool App
 - Skate VR HTC https://www.facebook.com/uploadvr/videos/1305559742860461/
 - Atome AR : https://www.facebook.com/lucasrizzotto/videos/639104309623991/
+- SoundStage : https://www.facebook.com/RealiteVirtuelle360/videos/1141794762508214/
 
 # Hacking
 - ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/14358694_10210694283462910_7945703920807921181_n.jpg?oh=20c35e5099e02057d0beafb82f5ac47b&oe=5A11CDFD)
+- https://www.producthunt.com/posts/mimesys#comment-278908
 
 ## Important Video
 - http://uploadvr.com/valve-shows-cheaper-smaller-lighter-next-generation-base-station-prototype/
 - Facebook Vision: https://www.facebook.com/zuck/videos/10103154531425531/
 - https://www.youtube.com/watch?v=MhpxXPr4SY8&feature=youtu.be&t=4m58s
+- https://www.facebook.com/BenClaremont/videos/10154759655514041/
+- https://vimeo.com/141380662
 ### Amazing
 - https://www.facebook.com/vrscout/videos/1043822639006090/
 ## Design
@@ -61,5 +65,12 @@ Imax belgique: https://www.facebook.com/vrscout/videos/1218524344869251/
 ## Zoo Machines
 ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/14716354_577909649060907_2765341481806581098_n.jpg?oh=68723c68109bcf2824cba130a0949f6a&oe=59C72CFD)
 
-## Back Pack MSI
-- https://www.facebook.com/MSIGermany/videos/10154043244563073/
+## Back Pack
+- MSI: https://www.facebook.com/MSIGermany/videos/10154043244563073/
+- Alienware AMD: http://www.tweaktown.com/news/52526/alienware-amd-teamed-up-vr-backpack/index.html
+
+# Hope
+- DloDlo https://www.cnet.com/products/dlodlo-glass-v1/preview/
+
+# Make your own 360
+- ![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/13336013_10209399025830443_7997887457381383969_n.jpg?oh=ae34e725f82840dd255a1cdeacec816b&oe=59E9066F)
