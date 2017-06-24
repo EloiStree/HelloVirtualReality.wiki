@@ -8,5 +8,6 @@ Sport & AR: http://9gag.com/gag/aopAVdx?ref=fb.s
 
 AR Hole: https://twitter.com/DannyBittman/status/817928562657394688
 
+Mixed reality Home: https://youtu.be/c7y9ZTPzJwU
 Mixed Reality: https://www.facebook.com/vrscout/videos/1075579212497099/
 VRT: https://youtu.be/-YJBoZ8zGn8?t=43m2s
