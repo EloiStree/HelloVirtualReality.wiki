@@ -1,8 +1,20 @@
+
 # Gear VR
 
 # Cardboard
+- Reality Hacker ([Download]())
+- Youtube ([Download]())
+- Cardboard ([Download]())
+- Cardboard Camera ([Download]())
+- Cardboard Design Lab ([Download]())
+
+- THETA + ([Download]())
+- Sideload VR ([Download]())
 
 # Oculus
+
+# Android
+- QR Droid ([Download]())
 ## DK1
 
 (WIP)
