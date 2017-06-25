@@ -113,7 +113,7 @@ Vidéo à 180° Stéréo VR: [Watch](https://www.youtube.com/playlist?list=PLN_4
 
 
 
-# Acheter un caméra
+# Acheter une caméra
 Quelle caméra choisir: [Video](https://www.facebook.com/lifein360photo/videos/1941526622770865/)
 - Xiaomi Mijia 360 :[226€](http://www.gearbest.com/action-cameras/pp_621510.html?vip=1015677&gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6E32tsuifrKSMCEZU6y8fqtKZo6dp5UC7fvZcCUr6YRoCU1Dw_wcB) [Video](https://www.youtube.com/watch?v=lbBuF__nGQI)     
 - Theta S: [350€](https://www.videocamerashop.be/product/671148/ricoh-theta-s.html?tid=pla-281394579331&ref=350310&label=22727-AGI-42002908227-ASI-281394579331-671148&gclid=CjwKEAjw-LLKBRCdhqmwtYmX93kSJAAORDM6VrVwgnKtXs5LyHeeMhNegkewALX0NwKnpaL0fzHEJBoCFQjw_wcB)    
