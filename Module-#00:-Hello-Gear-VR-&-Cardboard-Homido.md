@@ -32,8 +32,9 @@ Si vous possédez un Galaxy S 6/7/8, votre téléphone est compatible avec les n
 
 
 ## Application & Démo
-Voir le module ["Let's Play"](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Let's-Play).
+Voir le module ["Let's Play"](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play).
 ## Cardboards & headsets
+![](https://i.ytimg.com/vi/JWayxeg-k4c/maxresdefault.jpg)
 Voir les [slides](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing)
 
 ### Acheter
