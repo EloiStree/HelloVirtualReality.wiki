@@ -57,53 +57,83 @@ Requis: "Configuer Unity pour une application Mobile"
 - Concept à pratiquer et appréhender:
 	- Afficher les frames par seconde
 	- Pas faire confiance à l'ordinateur
-	- Unity profiler par Wi-Fi
+	- Unity profiler par Wi-Fi(Manuel:[1](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/)[2](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game-continued), [Blog](https://forums.oculus.com/developer/discussion/21703/how-can-i-profile-my-app-while-its-connected-to-the-gearvr))
 	- Drawcall: Nombre d'objets à rendre
 	- Mesh static et l'Occlusion Culling
 	- Lowpoly: Limiter les nombres de triangles
 	- Level of Detail (LOD)
-	- Désimation de triangles
+	- Décimation de triangles
 	- Lumière et ombrage
 	- Transparence des objets
 	- Les shaders et la VR
-	- Le fusionnage des meshs.
+	- La fusion des meshs.
 	- Bonus: Groupe d'objects animés
 	- Bonus: Le Pool Design Patern et le Garbedge Collector
 ## Atelier libre d'optimisation de scène
-Requis: "Configuer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"
-	- Créer ou importer une scène brute pour PC trop lourd de l'Unity Asset store ou d'un vieux projet.
-	- Lier l'application au profiler Wi-Fi de Unity.
-	- Ajouter l'interface d'affichage des FPS
-	- Pratiquer les concepts vu précédemment sur la scène
+Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"
+	- Créez ou importez une scène brute pour PC trop lourd de l'Unity Asset store ou d'un vieux projet.
+	- Liez l'application au profiler Wi-Fi de Unity.
+	- Ajoutez l'interface d'affichage des FPS
+	- Pratiquez les concepts vus précédemment sur la scène
 	
 	
-# Atelier d'apprentisage de la capture et l'utilisation des photos panoaramiques
-Requis: "Configuer Unity pour une application Mobile" 
+# Atelier d’apprentissage de la capture et l'utilisation des photos panoaramiques
+Requis: "Configurer Unity pour une application Mobile" 
 
 ## Créer une photo 360 avec Samsung image
-- Lancer l'application "Camera" du téléphone Note 4-5 ou S6-8.
-- Télécharger le module "Surround Shot" dans le menu des modes
-- Répartisez vous dans le batiment
-- Créer une première photo 360 avec votre téléphone
-- Observer la photo et le "Stiching"
-- Utiliser un maintenant un baton ou tripode et recommencer.
-- Enregistre la photo de votre image sur votre ordinateur de travail
+- Lancez l'application "Camera" du téléphone Note 4-5 ou S6-8.
+- Téléchargez le module "Surround Shot" dans le menu des modes
+- Répartissez vous dans le bâtiment
+- Créez une première photo 360 avec votre téléphone
+- Observez la photo et le "Stiching"
+- Utilisez un maintenant un bâton ou tripode et recommencer.
+- Enregistrez la photo de votre image sur votre ordinateur de travail
 
 ## Créer une photo 360 avec Google cardboard
-- Télécharger et lancer l'application "Cardboard Camera"
-- Prendre une photo panoramique avec l'application
-- Observer avec le cardboard l'effet stéréoscopique
-- Télécharger la photo de votre image sur votre ordinateur de travail
+- Téléchargez et lancer l'application "Cardboard Camera"
+- Prenez une photo panoramique avec l'application
+- Observez avec le cardboard l'effet stéréoscopique
+- Téléchargez la photo de votre image sur votre ordinateur de travail
 
-## Créer un enchainement 360 avec Pano2VR Free License
-- Télécharger la license d...
-## Créer un jeu de tire 360
-....
+## Créer un enchaînement 360 avec Pano2VR la version d'essai
+Requis: "Créer une photo 360 avec Samsung image"
+- Téléchargez la License de [Pano2VR](http://ggnome.com/pano2vr#downloads)
+- Installez l'application et créer un projet
+- Importez les photos 360
+- Créez des points de liaison 
+- Créez des médias
+- Compilez le siteweb
 
-# Exercice Day-5: AR Vuforia
- Après avoir vu comment Vuforia fonction en réalité augmentée pour un image simple.
- Vous allez créer un cube pour controller votre jeu avec de la réalité mixe.
- Manuel d'utilisation Vuforia - Cube à imprimer et découper - Images du cube
+## Créer une application d'images 360 avec Unity3D 
+- Créez un nouveau projet Unity3D
+- Importez le mesh d'une [sphère 360](https://sketchfab.com/models/a4ae557105534d97ab942ab6310f0876)
+- Importez vos photos 360 ou [des photos du web](https://www.google.be/search?q=photo+360+16+ko+photo&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiXks-0y9nUAhXJJVAKHaI4DHcQ_AUICigB&biw=1366&bih=651#q=photo+360&tbs=isz:l&tbm=isch)
+- Vous pouvez les appliquez sur la sphère
+- Créez un script de changement d'image
+
+# Créer un portail en réalité mixe
+Tutorial: [Vidéo](https://www.youtube.com/watch?v=Je4YCCKXYoY)
+- Créez un nouveau projet vide
+- Créez un compte sur https://developer.vuforia.com/
+- Télécharger l'asset Vuforia pour Unity sur https://developer.vuforia.com/downloads/sdk
+- Créez un licence pour votre application https://developer.vuforia.com/targetmanager/licenseManager/licenseListing
+- Créez un une base de donnée de source: https://developer.vuforia.com/targetmanager/project/checkDeviceProjectsCreated?dataRequestedForUserId=
+- Choisissez un image complexe à imprimer comme cible
+- Créez une cible de type "Simple Image": https://developer.vuforia.com/targetmanager/project/deviceTargetListing
+- Sélectionnez la base de donnée créer et télécharger là
+- Importez l'asset dans Unity et puis importer la base de données
+- Suivez le tutoral sur la méthode classique: https://www.youtube.com/watch?v=4u177CpPbp8
+- Placez la camera de la réalité virtuelle sur le contrôleur de Vuforia
+- Remplacez l'image cible par un portail
+- Vous voilà avec une application de réalité mixe ou l'image 
+- Bonus: Utilisez la caméra comme fond d'écran
+
+# Créer un outil de contrôle à partir d'un cube
+Requis: "Créer un portail en réalité mixe"
+Après avoir vu comment Vuforia fonction en réalité augmentée pour un image simple.
+Vous allons créer un cube de six images pour faire de la réalité mixe.
+Le fonctionnement est exactement le même que pour créer un image simple mais en utilisant six images de référence dans Vuforia et en choisissant la cible comme étant un cube.
+Tutorial: [Vidéo](https://www.youtube.com/watch?v=pv0u8ClfGi4)
 
  
  ## Challenge Optionnel: Sickness Battle !
