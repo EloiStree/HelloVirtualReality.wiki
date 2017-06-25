@@ -1,4 +1,4 @@
-# Exercice Day-1: Gear VR
+
 ## Configurer Unity pour une application Mobile
 - Installez Android Studio
 - Installez Java SE 8 JDK
@@ -41,7 +41,7 @@ Requis: "Configurer Unity pour une application Mobile"
 - Observez un crash du à la version du manifeste -__-
 - Changez le manifeste aux versions adéquates.
 
-## Atelier libre de création d'application Gear VR
+## Atelier libre de création d'application cardboard
 Requis: "Configurer Unity pour une application Mobile" 
 - Créez une fonctionnalité basé de jeu sur le "Regard" d'un Collider
 - Créez une fonctionnalité basé de jeu sur le "Regard" d'un UI Unity
@@ -69,6 +69,7 @@ Requis: "Configurer Unity pour une application Mobile"
 	- La fusion des meshs.
 	- Bonus: Groupe d'objets animés
 	- Bonus: Le Pool Design Patern et le Garbedge Collector
+
 ## Atelier libre d'optimisation de scène
 Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"
 	- Créez ou importez une scène brute pour PC trop lourd de l'Unity Asset store ou d'un vieux projet.
@@ -77,7 +78,7 @@ Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène br
 	- Pratiquez les concepts vus précédemment sur la scène
 	
 	
-# Atelier d’apprentissage de la capture et l'utilisation des photos panoaramiques
+# Atelier d’apprentissage de la capture et l'utilisation des photos panoramiques
 Requis: "Configurer Unity pour une application Mobile" 
 
 ## Créer une photo 360 avec Samsung image
