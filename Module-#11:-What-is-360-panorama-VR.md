@@ -41,12 +41,16 @@ Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](ht
 Voir: [Slide](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing)
 
 ## Image Brûlée
-La photo parfaite n'existe pas ! [1](https://cloud.panono.com/p/HArVvWVrVGxV) [2](https://cloud.panono.com/p/ivtgrwLYxS72) [3](https://cloud.panono.com/p/V8OUQMZp0U4v)[4](https://cloud.panono.com/p/y4jJXYvRO46R) [5](https://cloud.panono.com/p/O3YbmmUJbOOX) [6](https://theta360.com/s/p439ywMd2m54J3ucWdSJZzu8O)
+La photo parfaite n'existe pas ! [1](https://cloud.panono.com/p/HArVvWVrVGxV) [2](https://cloud.panono.com/p/ivtgrwLYxS72)  [3](https://cloud.panono.com/p/V8OUQMZp0U4v)[4](https://cloud.panono.com/p/y4jJXYvRO46R) [5](https://cloud.panono.com/p/O3YbmmUJbOOX) [6](https://theta360.com/s/p439ywMd2m54J3ucWdSJZzu8O)
 Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 
-## Prendre de la hauteur
-[1](https://cloud.panono.com/p/0YYJhMrQsds8) [2](https://cloud.panono.com/p/y4jJXYvRO46R) [3](https://cloud.panono.com/p/KpjS5oTSKEjW) [4](https://cloud.panono.com/p/gS4R8vxmDVSx) [5:UnityDay](https://theta360.com/s/k6lvXNKNPl6uho6XeIyo3P1gu)     
-Time Lapse: https://www.facebook.com/littleplanet.be/videos/571822596323335/
+## Et en hauteur ?
+- [1](https://cloud.panono.com/p/0YYJhMrQsds8)    
+- [2](https://cloud.panono.com/p/y4jJXYvRO46R)    
+- [3](https://cloud.panono.com/p/KpjS5oTSKEjW)     
+- [4](https://cloud.panono.com/p/gS4R8vxmDVSx)    
+- [5](https://theta360.com/s/k6lvXNKNPl6uho6XeIyo3P1gu)        
+Time Lapse: [Watch](https://www.facebook.com/littleplanet.be/videos/571822596323335/)   
 # Créer les votre
 ## Avec un Samsung
 ![](https://camo.githubusercontent.com/b9174969b292066b1601c81069e4fc7ca0d9c214/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f3934363133375f31303230383731353734333132303633385f363639383434383838313630313334393139345f6e2e6a70673f6f683d6130343330666539336366663234656132636637623666356563643963613830266f653d3539393643314234)
@@ -56,24 +60,22 @@ Step by step ...
 GigaPixel Panoramique: http://360gigapixels.com/nyc-skyline-photo-panorama/ 
 ![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/GigaPixel.png?raw=true)  
 ## Avec un appareil photo 360
-- Demonstration avec Chrome Cast
-(Prévoir des photos de rechange)
+- Démonstration avec Chrome Cast
 ## Avec Unity3D
-- Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
-- Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
-- Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
-Video: https://www.youtube.com/watch?v=DnDnPA4zrIo
+- Capture 360 Image (free): [More Info](https://www.assetstore.unity3d.com/en/#!/content/38755)
+- Record 360 video (free): [More Info](https://www.assetstore.unity3d.com/en/#!/content/53264)
+- Record 360 video (45€): [More Info](https://www.assetstore.unity3d.com/en/#!/content/35102)
 
 # Modifier un image 360
 ## À l'aveugle
 ### Logo & Horizontal
-Voir slide
+![](http://pedrofe.com/wp-content/uploads/2015/04/LatLong.png)
 ## Avec Photoshop
-- Blog sur l'édition: https://360-drawing.com/
-- Démo sur l'édition: https://www.youtube.com/watch?v=qCoaAWMCq1w
-- Explication sur l'édition: https://www.youtube.com/watch?v=_cfb8u9wCC8
-- Exemple d'édition d'image: https://www.facebook.com/JamsCenter/videos/690135307838340/  
-- Exemple de photo: https://www.facebook.com/simonscat/videos/10154748981634523/
+- Blog sur l'édition: [Info](https://360-drawing.com/
+- Démo sur l'édition: [Watch](https://www.youtube.com/watch?v=qCoaAWMCq1w
+- Explication sur l'édition: [Watch](https://www.youtube.com/watch?v=_cfb8u9wCC8
+- Exemple d'édition d'image: [Watch](https://www.facebook.com/JamsCenter/videos/690135307838340/  
+- Exemple de photo: [Watch](https://www.facebook.com/simonscat/videos/10154748981634523/)
 
  
 # Créer du contenu
@@ -106,7 +108,9 @@ Comme le dit un adage:
 - « In the tech world, Pony quietly leads the way »
 - « If it exists, there is Pony of it »
 
-Meilleur vidéo de poneys: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Meilleur vidéo de poneys: ['(.)(.)']https://www.youtube.com/watch?v=dQw4w9WgXcQ      
+Vidéo à 180° Stéréo VR: [Watch](https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp)
+
 
 
 # Acheter un caméra
