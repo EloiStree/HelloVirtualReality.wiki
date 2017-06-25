@@ -4,7 +4,7 @@
 - Screen Recorder ([Download]())
 - Play Cardboard on Gear VR([Download](https://play.google.com/store/apps/details?id=com.kunkunsoft.cardboardappforgearvr))
 - Gear VR Cardboard ([Downoad(R)](https://play.google.com/store/apps/details?id=com.bartslab.gearvrcardboard))
-- THETA + (Download:[Image](https://play.google.com/store/apps/details?id=com.thetaplus) - [Image](https://play.google.com/store/apps/details?id=com.thetaplusvideo))
+- THETA + (Download: [Image](https://play.google.com/store/apps/details?id=com.thetaplus) - [Video](https://play.google.com/store/apps/details?id=com.thetaplusvideo))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 
 
