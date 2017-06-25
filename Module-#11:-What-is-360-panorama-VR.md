@@ -108,7 +108,7 @@ Comme le dit un adage:
 - « In the tech world, Pony quietly leads the way »
 - « If it exists, there is Pony of it »
 
-Meilleur vidéo de poneys: ['(.)(.)']https://www.youtube.com/watch?v=dQw4w9WgXcQ      
+Meilleur vidéo de poneys: ['(.)(.)'](https://www.youtube.com/watch?v=dQw4w9WgXcQ)     
 Vidéo à 180° Stéréo VR: [Watch](https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp)
 
 
