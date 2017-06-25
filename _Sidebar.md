@@ -18,7 +18,7 @@
   - [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android)
   - [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) 
 - Optimization 
-  - [Possibility](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR)
+  - [Must Know !](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR)
   - [Debug](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler)
   - [Tips & Trick](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2310:-Some-Tips-&-Tricks-to-optimize-your-scene) 
 - 360 Panorama 
