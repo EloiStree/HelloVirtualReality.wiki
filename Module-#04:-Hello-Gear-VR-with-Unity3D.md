@@ -1,4 +1,16 @@
-# Draft
+## Créer une première application Gear VR
+Requis: "Configuer Unity pour une application Mobile" 
+- Installez "[Sideload VR](http://sideloadvr.com/)" / Récupérez votre identifiant de téléphone
+- Créez et récupéez un OSig File depuis Oculus.com
+- Importez les fichiers dans Unity
+- Créez une scène de base
+- Configurez Unity pour la réalité virtuelle par défault
+- Compilez et installez l'application
+- Téléchargez l'asset Unity pour le Gear VR
+- Prendrez connaissance du code et des fonctionnalités
+- Compilez et installez l'application
+
+# Brouillons du cours
 Lien du précédent atelier: [Atelier](https://docs.google.com/presentation/d/1hQhG6xe42Bv8Gtsjmp3rCOJlItnUJTEEnedEwO-v1Hs/edit?usp=sharing) - [Code](https://github.com/JamsCenter/2016_09_20_HelloVR/tree/master/Unity/HelloCardboard/HelloCardboard)
 
 
