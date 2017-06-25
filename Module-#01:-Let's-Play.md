@@ -1,4 +1,4 @@
-# Tools
+## Tools
 - Elixir ([Download](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en))
 - Slideload VR ([Downlaod](https://play.google.com/store/apps/details?id=com.sideloadvr.market))
 - Screen Recorder ([Download]())
@@ -7,7 +7,7 @@
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - #LMGTFY : [VR](https://play.google.com/store/search?q=vr&c=apps&price=1&rating=1) [360](https://play.google.com/store/search?q=360&c=apps&price=1&rating=1) [AR](https://play.google.com/store/search?q=ar&c=apps&price=1&rating=1) [MR](https://play.google.com/store/search?q=mr&c=apps&price=1&rating=1)
 
-# Gear VR
+## Gear VR
 - Matterport Vr ([Download](https://www.oculus.com/experiences/gear-vr/811670972252145/))
 - Oculus 360 Photos ([Download](https://www.oculus.com/experiences/gear-vr/922519877806282/))
 - Jaunt VR ([Download](https://www.oculus.com/experiences/gear-vr/908725425874327/))
@@ -27,7 +27,7 @@
 
 [250+ Note4 Gear VR App](https://vrjam.devpost.com/submissions)
 
-# Cardboard
+## Cardboard
 - Reality Hacker ([Download](https://play.google.com/store/apps/details?id=com.visor.visionhacker&hl=en))
 - Youtube ([Download](https://play.google.com/store/apps/details?id=com.google.android.youtube))
 - Cardboard ([Download](https://play.google.com/store/apps/details?id=com.google.samples.apps.cardboarddemo))
@@ -39,26 +39,25 @@
 ## App
 - THETA + ([Download]())
 - Sideload VR ([Download]())
-# Oculus
+## Oculus
 
-# Android
-- QR Droid ([Download]())
-## DK1
-
-(WIP)
-## DK2
-
-# Oculus Touch
-(Pas dans le cours)
-# HTC Vive
+### DK1
 (Pas dans le cours)
 
+### DK2
+(Pas dans le cours)
 
-#Youtube 
+### CV1
+(Pas dans le cours)
 
-- Video 360: https://www.youtube.com/watch?v=MKWWhf8RAV8&list=PLPu93GmeWJv6t4xGZd6XY3Ynv4SBCOB9m
-- Stereo VR Game: 
+### Oculus Touch
+(Pas dans le cours)
 
-# My experiment
+### HTC Vive
+(Pas dans le cours)
+
+
+
+## 2 A.M. Let's play VR
 - Oculus DK1 VR: https://www.youtube.com/playlist?list=PLKcSSmQbKpCkv5WagW3-zeIhgpIOkTPoE
 - 360 Recording: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
