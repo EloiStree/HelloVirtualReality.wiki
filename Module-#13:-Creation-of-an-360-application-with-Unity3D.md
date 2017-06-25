@@ -4,3 +4,9 @@
 - Importez vos photos 360 ou [des photos du web](https://www.google.be/search?q=photo+360+16+ko+photo&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiXks-0y9nUAhXJJVAKHaI4DHcQ_AUICigB&biw=1366&bih=651#q=photo+360&tbs=isz:l&tbm=isch)
 - Vous pouvez les appliquez sur la sphère
 - Créez un script de changement d'image
+
+
+
+
+### Brouillons du cours
+None
