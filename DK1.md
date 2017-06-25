@@ -1,1 +1,3 @@
-https://youtu.be/Fvw1tD_wAaU?t=11m45s  
+- https://youtu.be/Fvw1tD_wAaU?t=11m45s  
+- https://www.youtube.com/watch?v=o9Paw0yNXA8
+- https://developer.oculus.com/downloads/package/oculus-runtime-for-windows/0.8.0.0-beta/
