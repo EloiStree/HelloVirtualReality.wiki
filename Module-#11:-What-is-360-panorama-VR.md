@@ -71,10 +71,10 @@ GigaPixel Panoramique: http://360gigapixels.com/nyc-skyline-photo-panorama/
 ### Logo & Horizontal
 ![](http://pedrofe.com/wp-content/uploads/2015/04/LatLong.png)
 ## Avec Photoshop
-- Blog sur l'édition: [Info](https://360-drawing.com/
-- Démo sur l'édition: [Watch](https://www.youtube.com/watch?v=qCoaAWMCq1w
-- Explication sur l'édition: [Watch](https://www.youtube.com/watch?v=_cfb8u9wCC8
-- Exemple d'édition d'image: [Watch](https://www.facebook.com/JamsCenter/videos/690135307838340/  
+- Blog sur l'édition: [Info](https://360-drawing.com/)
+- Démo sur l'édition: [Watch](https://www.youtube.com/watch?v=qCoaAWMCq1w)
+- Explication sur l'édition: [Watch](https://www.youtube.com/watch?v=_cfb8u9wCC8)
+- Exemple d'édition d'image: [Watch](https://www.facebook.com/JamsCenter/videos/690135307838340)   
 - Exemple de photo: [Watch](https://www.facebook.com/simonscat/videos/10154748981634523/)
 
  
@@ -94,13 +94,13 @@ Exemple: http://jams.center/app/bifff/index.html
 
 
 # Asset Store: 360
-- Capture 360 Image (free): https://www.assetstore.unity3d.com/en/#!/content/38755
-- Record 360 video (free): https://www.assetstore.unity3d.com/en/#!/content/53264
-- Record 360 video (45€): https://www.assetstore.unity3d.com/en/#!/content/35102
+- Capture 360 Image (free): [Access](https://www.assetstore.unity3d.com/en/#!/content/38755)
+- Record 360 video (free): [Access](https://www.assetstore.unity3d.com/en/#!/content/53264)
+- Record 360 video (45€): [Access](https://www.assetstore.unity3d.com/en/#!/content/35102)
 
-- 360 Player (25€): https://www.assetstore.unity3d.com/en/#!/content/61067
-- 360 Player (25€): https://www.assetstore.unity3d.com/en/#!/content/86778
-- 360 VR Tour (200€): https://www.assetstore.unity3d.com/en/#!/content/75266
+- 360 Player (25€): [Access](https://www.assetstore.unity3d.com/en/#!/content/61067)
+- 360 Player (25€): [Access](https://www.assetstore.unity3d.com/en/#!/content/86778)
+- 360 VR Tour (200€): [Access](https://www.assetstore.unity3d.com/en/#!/content/75266)
 
   [#LMGTFY](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=relevance/query=360)
 # Poney VR
@@ -133,7 +133,7 @@ Colgate 360: [Watch 360](https://youtu.be/12otR342ijc)
 Orange 360: [See 360](https://www.youtube.com/watch?v=i29ITMfLVU0)          
 Van Damme 360:  [See 360]()        
 Drone 360: [1](https://www.youtube.com/watch?v=uHAysQ7nVok) [2](https://youtu.be/aMc-_Z8mj4s?t=2m46s) [3](https://www.youtube.com/watch?v=YIeYj2OhSxo)       
-360 Face:[FPS](https://www.youtube.com/watch?v=wmFRPM2Le5U) [Trump Meet-Up](https://youtu.be/t2rkBzc7VNE)       
+360 Face: [FPS](https://www.youtube.com/watch?v=wmFRPM2Le5U) [Trump Meet-Up](https://youtu.be/t2rkBzc7VNE)       
 Robot 360: [See 360](https://www.facebook.com/sho.nakanose/videos/1053785881396303/)      
 ![](https://camo.githubusercontent.com/3d280aa7a9d0374bd37c967eb297d2091113719d/68747470733a2f2f73636f6e74656e742d616d74322d312e78782e666263646e2e6e65742f762f74312e302d392f31333839323133365f31303231303332303236363637323732345f383739373637353135363539363437333138375f6e2e6a70673f6f683d6438346633336331373139346636356339643539633766343265333031346534266f653d3539353333443834)    
 [See 360](https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI)       
