@@ -8,6 +8,8 @@
 - Cardboard Design Lab ([Download](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en))
 - Theater VR ([Download](https://play.google.com/store/apps/details?id=it.couchgames.apps.cardboardcinema))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
+- [Enter the Rift](http://www.etr.fr/apps/#device_15) 
+
 #### App Android
 - Elixir ([Download](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en))
 - Slideload VR ([Downlaod](https://play.google.com/store/apps/details?id=com.sideloadvr.market))
@@ -17,7 +19,7 @@
 - Titans of space ([Download ](https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb))
 - Top VR APP ([Download](https://play.google.com/store/apps/details?id=com.ionicframework.todo479866))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-- [Enter the Rift](http://www.etr.fr/apps/#device_15) 
+
 ### Gear VR
 - Jaunt VR ([Download](https://www.oculus.com/experiences/gear-vr/908725425874327/))
 - The Blu VR ([Download](https://www.oculus.com/experiences/gear-vr/684014421708964/))
