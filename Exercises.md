@@ -57,7 +57,7 @@ Requis: "Configuer Unity pour une application Mobile"
 - Concept à pratiquer et appréhender:
 	- Afficher les frames par seconde
 	- Pas faire confiance à l'ordinateur
-	- Unity profiler par Wi-Fi(Manuel:[1](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/)[2](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game-continued), [Blog](https://forums.oculus.com/developer/discussion/21703/how-can-i-profile-my-app-while-its-connected-to-the-gearvr))
+	- Unity profiler par Wi-Fi(Manuel:[1](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/) [2](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game-continued), [Blog](https://forums.oculus.com/developer/discussion/21703/how-can-i-profile-my-app-while-its-connected-to-the-gearvr))
 	- Drawcall: Nombre d'objets à rendre
 	- Mesh static et l'Occlusion Culling
 	- Lowpoly: Limiter les nombres de triangles
