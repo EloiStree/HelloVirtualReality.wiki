@@ -2,15 +2,15 @@
 ![Humm](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/18342513_10213124834785174_3312131627210791050_n.jpg?oh=d513cd40201e0573ea27c4dac1772352&oe=59D536F1)
 Slide: [ici](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing) - Atelier précédent: [ici](https://github.com/JamsCenter/2017_04_11_HowToUse360Camera/wiki)
 
-Video Stereo: https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB     
-VR 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK          
-VR Stereo 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLnlfJaSbkejFpRaZ4ilALl      
-VR Stereo 180 : https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp       
+Video Stereo: [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB)     
+VR 360 : [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK)          
+VR Stereo 360 : [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SLnlfJaSbkejFpRaZ4ilALl)      
+VR Stereo 180 : [Watch](https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp)       
 
-In Game 360:  https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4Z7cdiG    
+In Game 360:  [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4Z7cdiG)    
 VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
 
-My experiment 360 : https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2      
+My experiment 360 : [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2)      
 
 [![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/15171309_1823690197887842_3541307998274003360_n.jpg?oh=9f017b9cd1a6dd6bdc6d8a6006a2b2b6&oe=59DD7597) ](https://www.facebook.com/BenClaremont/videos/10154759655514041/)     
 Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](https://www.facebook.com/lifein360photo/photos/a.1734480880142108.1073741828.1734068026850060/1742668242656705/?type=3&theater) - [Epic Video](https://www.facebook.com/BenClaremont/videos/10154759655514041/) 
@@ -38,6 +38,7 @@ Life in 360: [FB Blog](https://www.facebook.com/pg/lifein360photo/),  [Photo](ht
 
 ## Stiching / Couture
 ![](http://leatherfx.com.au/wp-content/uploads/2015/02/double-stitch.jpg)
+Voir: [Slide](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing)
 
 ## Image Brûlée
 La photo parfaite n'existe pas ! [1](https://cloud.panono.com/p/HArVvWVrVGxV) [2](https://cloud.panono.com/p/ivtgrwLYxS72) [3](https://cloud.panono.com/p/V8OUQMZp0U4v)[4](https://cloud.panono.com/p/y4jJXYvRO46R) [5](https://cloud.panono.com/p/O3YbmmUJbOOX) [6](https://theta360.com/s/p439ywMd2m54J3ucWdSJZzu8O)
