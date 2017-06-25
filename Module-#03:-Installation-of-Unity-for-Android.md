@@ -11,13 +11,9 @@
 ### Download
 Java Developer Kit (JDK): [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)     
 Download Android Studio/SDK (1Go+): [Download](https://developer.android.com/studio/index.html#win-bundle)     
-Installation of Android SDK: [Download](https://developer.android.com/studio/install.html)     
-Android Installation manual from Unity: [Download](https://docs.unity3d.com/Manual/android-sdksetup.html)     
+Installation of Android SDK: [Manual](https://developer.android.com/studio/install.html)     
+Android Installation manual from Unity: [Manual](https://docs.unity3d.com/Manual/android-sdksetup.html)     
 
-
-#### Tutorial
-- https://docs.unity3d.com/Manual/android-sdksetup.html
-- https://developer.android.com/studio/install.html
 
 ### Bouillon du cours
 None
