@@ -1,73 +1,73 @@
 # Exercice Day-1: Gear VR
 ## Configurer Unity pour une application Mobile
-- Installer Android Studio
-- Installer Java SE 8 JDK
-- Ajouter les données dans les préférences Unity3D
-- Changer de Platforme
-- Changer l'identifiant de l'application
-- Ouvrir et configurer le mode développeur du téléphone
-- Permettre le mode débugague USB
-- Compiler et installer l'application
+- Installez Android Studio
+- Installez Java SE 8 JDK
+- Ajoutez les données dans les préférences Unity3D
+- Changez de Plateforme
+- Changez l'identifiant de l'application
+- Ouvrez et configurez le mode développeur du téléphone
+- Permettrez le mode débogage USB
+- Compilez et installer l'application
 
 ## Créer une première application Gear VR
 Requis: "Configuer Unity pour une application Mobile" 
-- Installer "Sideload VR" / Récupérer votre identifiant de téléphone
-- Créer et récupéer un OSig File depuis Oculus.com
-- Importer les fichiers dans Unity
-- Créer une scène de base
-- Configuer Unity pour la réalité virtuelle par défault
-- Compiler et installer l'application
-- Télécharger l'asset Unity pour le Gear VR
-- Prendre connaissance du code et des fonctionnalitées
-- Compiler et installer l'application
+- Installez "[Sideload VR](http://sideloadvr.com/)" / Récupérez votre identifiant de téléphone
+- Créez et récupéez un OSig File depuis Oculus.com
+- Importez les fichiers dans Unity
+- Créez une scène de base
+- Configurez Unity pour la réalité virtuelle par défault
+- Compilez et installez l'application
+- Téléchargez l'asset Unity pour le Gear VR
+- Prendrez connaissance du code et des fonctionnalités
+- Compilez et installez l'application
 
 ## Atelier libre de création d'application Gear VR
-Requis: "Configuer Unity pour une application Mobile" 
-Votre ojectif est de vous familiarizer avec le Gear VR et les applications mobiles.
-- Créer une fonctionnalité de jeu basé sur la détection du "Swipe"
-- Créer une fonctionnalité de jeu basé sur le bouton "Escape"
-- Créer une fonctionnalité de jeu basé sur le "Touch Pad"
-- Créer une fonctionnalité de jeu basé sur le "Gyroscope"
-- Bonus: Créer une fonctionnalité de jeu basé sur le "Regard"
+Requis: "Configurer Unity pour une application Mobile" 
+Votre objectifs est de vous familiariser avec le Gear VR et les applications mobiles.
+- Créez une fonctionnalité de jeu basé sur la détection du "Swipe"
+- Créez une fonctionnalité de jeu basé sur le bouton "Escape"
+- Créez une fonctionnalité de jeu basé sur le "Touch Pad"
+- Créez une fonctionnalité de jeu basé sur le "Gyroscope"
+- Bonus: Créez une fonctionnalité de jeu basé sur le "Regard"
 
 
 ## Créer une première application Cardboard
-Requis: "Configuer Unity pour une application Mobile"
-- Lancer et tester l'application "[Cardboard Design Lab]()" 
-- Télécharger l'asset Unity pour Cardboard depuis le Git de Google
-- Importer les fichiers dans Unity3D
-- Créer un scène de base
-- Configurer Unity pour la réalité virtuel sous Cardboard
-- Observer un crash du à la version du manifest -__-
-- Changer le manifest aux vesrsions adequat.
+Requis: "Configurer Unity pour une application Mobile"
+- Lancez et testez l'application "[Cardboard Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)" 
+- Téléchargez l'asset Unity pour Cardboard depuis le Git de Google
+- Importez les fichiers dans Unity3D
+- Créez un scène de base
+- Configurez Unity pour la réalité virtuel sous Cardboard
+- Observez un crash du à la version du manifeste -__-
+- Changez le manifeste aux versions adéquates.
 
 ## Atelier libre de création d'application Gear VR
-Requis: "Configuer Unity pour une application Mobile" 
-- Créer une fonctionnalité basé de jeu sur le "Regard" d'un Collider
-- Créer une fonctionnalité basé de jeu sur le "Regard" d'un UI Unity
-- Créer une fonctionnalité basé de jeu sur l'accéléromètre du téléphone
-- Bonus: Créer une fonctionnalité basé sur le "bouton interactif" du cardboard
-- Bonus: Lier un controlleur bluetooth à votre jeu
+Requis: "Configurer Unity pour une application Mobile" 
+- Créez une fonctionnalité basé de jeu sur le "Regard" d'un Collider
+- Créez une fonctionnalité basé de jeu sur le "Regard" d'un UI Unity
+- Créez une fonctionnalité basé de jeu sur l'accéléromètre du téléphone
+- Bonus: Créez une fonctionnalité basé sur le "bouton interactif" du cardboard
+- Bonus: Liez un contrôleur bluetooth à votre jeu
 - Challenge: 
-  - Créer une scène lourd en assets et complète (20-40FPS) 
-  - essayer de l'optimiser sans retirer les éléments 
+  - Créez une scène lourd en assets et complète (20-40FPS) 
+  - Essayez de l'optimiser sans retirer les éléments 
 
   
 ## Optimiser un scène brute pour le mobile
 - Concept à pratiquer et appréhender:
 	- Afficher les frames par seconde
-	- Pas faire confiance à l'ordinateur
+	- Ne pas faire confiance à l'ordinateur
 	- Unity profiler par Wi-Fi(Manuel:[1](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game/) [2](https://developer.oculus.com/blog/squeezing-performance-out-of-your-unity-gear-vr-game-continued), [Blog](https://forums.oculus.com/developer/discussion/21703/how-can-i-profile-my-app-while-its-connected-to-the-gearvr))
 	- Drawcall: Nombre d'objets à rendre
 	- Mesh static et l'Occlusion Culling
-	- Lowpoly: Limiter les nombres de triangles
+	- Lowpoly: Limiter le nombre de triangles
 	- Level of Detail (LOD)
 	- Décimation de triangles
 	- Lumière et ombrage
 	- Transparence des objets
 	- Les shaders et la VR
 	- La fusion des meshs.
-	- Bonus: Groupe d'objects animés
+	- Bonus: Groupe d'objets animés
 	- Bonus: Le Pool Design Patern et le Garbedge Collector
 ## Atelier libre d'optimisation de scène
 Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"
@@ -139,9 +139,9 @@ Tutorial: [Vidéo](https://www.youtube.com/watch?v=pv0u8ClfGi4)
  
  ## Challenge Optionnel: Sickness Battle !
 Requis: un saut, des mouchoirs, être en forme, signature décharge de problème médical suite à ce challenge.
- - Créer l'application la plus gerbande possible.
- - Créer un résumer de pourquoi l'application à des aptitudes à vous rendre malade.
- - Créer des sources avec des articles qui parlent de ces aptitudes.
- - Tester l'application de votre voisins.
- - Le dernier de la classe à tenir debout gagne un Arduino Uno.
+ - Créez l'application la plus gerbante possible
+ - Créez un résumer de pourquoi l'application à des aptitudes à vous rendre malade
+ - Créez des sources avec les articles qui parlent de ces aptitudes
+ - Testez l'application de votre voisins
+ - Le dernier de la classe à tenir debout gagne un Arduino Uno
 
