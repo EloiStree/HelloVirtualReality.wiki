@@ -45,11 +45,8 @@ La photo parfaite n'existe pas ! [1](https://cloud.panono.com/p/HArVvWVrVGxV) [2
 Ou presque pas, Exemple: [1](https://cloud.panono.com/p/P96kGL2TGCX8)
 
 ## Et en hauteur ?
-- [1](https://cloud.panono.com/p/0YYJhMrQsds8)    
-- [2](https://cloud.panono.com/p/y4jJXYvRO46R)    
-- [3](https://cloud.panono.com/p/KpjS5oTSKEjW)     
-- [4](https://cloud.panono.com/p/gS4R8vxmDVSx)    
-- [5](https://theta360.com/s/k6lvXNKNPl6uho6XeIyo3P1gu)        
+
+- [1](https://cloud.panono.com/p/0YYJhMrQsds8) [2](https://cloud.panono.com/p/y4jJXYvRO46R)[3](https://cloud.panono.com/p/KpjS5oTSKEjW) [4](https://cloud.panono.com/p/gS4R8vxmDVSx) [5](https://theta360.com/s/k6lvXNKNPl6uho6XeIyo3P1gu)        
 Time Lapse: [Watch](https://www.facebook.com/littleplanet.be/videos/571822596323335/)   
 # Créer les votre
 ## Avec un Samsung
