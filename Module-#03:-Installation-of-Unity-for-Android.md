@@ -1,4 +1,14 @@
-# Draft
+## Configurer Unity pour une application Mobile
+- Installez Android Studio
+- Installez Java SE 8 JDK
+- Ajoutez les données dans les préférences Unity3D
+- Changez de Plateforme
+- Changez l'identifiant de l'application
+- Ouvrez et configurez le mode développeur du téléphone
+- Permettrez le mode débogage USB
+- Compilez et installer l'application
+
+# Bouillon du cours
 Java Developer Kit (JDK): 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
