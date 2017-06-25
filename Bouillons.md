@@ -84,3 +84,7 @@ https://youtu.be/v1-Ip4bzAdo
 # Weird game
 - https://youtu.be/46kVxnCFNWQ
 - https://iwa.itch.io/atomiumisation
+
+
+# Oculus DK1
+ Démontage: https://www.ifixit.com/Teardown/Oculus+Rift+DK1+Teardown/13682
