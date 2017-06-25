@@ -8,7 +8,8 @@ Introduction à la réalité virtuelle: [Slide](https://docs.google.com/presenta
 
 # Future
 [![](http://vrnia.com/wp-content/uploads/2016/07/vr-main.jpg)]((https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit#slide=id.g228db831f6_0_84)
-)[Slide](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit#slide=id.g228db831f6_0_84)
+)
+La réalité virtuelle a-t-elle un future: [Slide](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit#slide=id.g228db831f6_0_84)
 
 
 # Tear Down
