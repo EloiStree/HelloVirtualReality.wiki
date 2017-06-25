@@ -1,7 +1,7 @@
 Lexique: http://imm3rsive.com/fr/lexique/   
 Cardboard to VR: https://www.vrheads.com/google-cardboard-apps-work-great-your-gear-vr-now  
 
-#Blogs 👍 
+# Blogs 👍 
 - [Upload VR](https://www.facebook.com/uploadvr/?ref=br_rs)
 - [Scout VR](https://www.facebook.com/vrscout/?fref=nf)
 - [Enter the rift](http://www.etr.fr/)
