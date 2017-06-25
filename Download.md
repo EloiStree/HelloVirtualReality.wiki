@@ -5,20 +5,23 @@ Download [Android Studio](https://developer.android.com/studio/index.html#win-bu
 
 Download [Cardboard Unity3D Plug-in](https://developers.google.com/vr/unity/download)   
 Download [Gear VR Unity3D Plug-in](https://developer.oculus.com/downloads/package/oculus-utilities-for-unity-5/)   
+Download [Vuforia](https://developer.vuforia.com/downloads/sdk)
 
-Download/Install [Oculus DK1 for Unity3D](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Install-Oculus-DK1-on-Window10)   
-Download/Install [Oculus DK2 Unity3D Plug-In](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Install-Oculus-DK2-on-Window10)   
+
+Download/Install [Oculus DK1/DK2 for Unity3D](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/DK1)   
   
+Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)     
+Model Sphere 360: [Download](https://sketchfab.com/models/a4ae557105534d97ab942ab6310f0876)   
 
-Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)
 
-# Android App 
-## Tools
-- Elexir 2: https://goo.gl/L3lfj7 
+## Android App 
+### Tools
+- Elixir 2: https://goo.gl/L3lfj7 
 
-# Git Interface
+## Git Interface
 Source Tree: https://www.sourcetreeapp.com/     
 GitHub: https://desktop.github.com/   
 
-# GitIgnore
+## GitIgnore
 - Unity3D: https://www.gitignore.io/api/unity
+
