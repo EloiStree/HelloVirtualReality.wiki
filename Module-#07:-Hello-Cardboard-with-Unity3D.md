@@ -1,10 +1,14 @@
-Lien du précédent atelier: [Atelier](https://docs.google.com/presentation/d/1hQhG6xe42Bv8Gtsjmp3rCOJlItnUJTEEnedEwO-v1Hs/edit?usp=sharing) - [Code](https://github.com/JamsCenter/2016_09_20_HelloVR/tree/master/Unity/HelloCardboard/HelloCardboard)   
+## Créer une première application Cardboard
+Requis: "Configurer Unity pour une application Mobile"
+- Lancez et testez l'application "[Cardboard Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)" 
+- Téléchargez l'asset Unity pour Cardboard depuis le Git de Google
+- Importez les fichiers dans Unity3D
+- Créez un scène de base
+- Configurez Unity pour la réalité virtuel sous Cardboard
+- Observez un crash du à la version du manifeste -__-
+- Changez le manifeste aux versions adéquates.
+ 
 
 
-# Draft 
-- Download
-- Manual
-- Use
-- Need to know
-- Manifest
-- Exercice
+### Brouillons du cours
+None
