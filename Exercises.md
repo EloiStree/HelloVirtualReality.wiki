@@ -112,7 +112,8 @@ Requis: "Créer une photo 360 avec Samsung image"
 - Créez un script de changement d'image
 
 # Créer un portail en réalité mixe
-Tutorial: [Vidéo](https://www.youtube.com/watch?v=Je4YCCKXYoY)
+Tutorial: [Vidéo](https://www.youtube.com/watch?v=Je4YCCKXYoY) - Exemple:[1](https://www.youtube.com/watch?v=Je4YCCKXYoY)
+ [2](https://www.youtube.com/watch?v=_kD6tr8P3dY)
 - Créez un nouveau projet vide
 - Créez un compte sur https://developer.vuforia.com/
 - Télécharger l'asset Vuforia pour Unity sur https://developer.vuforia.com/downloads/sdk
@@ -143,3 +144,4 @@ Requis: un saut, des mouchoirs, être en forme, signature décharge de problème
  - Créer des sources avec des articles qui parlent de ces aptitudes.
  - Tester l'application de votre voisins.
  - Le dernier de la classe à tenir debout gagne un Arduino Uno.
+
