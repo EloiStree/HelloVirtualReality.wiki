@@ -22,3 +22,8 @@ Requis: "Créer une photo 360 avec Samsung image"
 - Créez des points de liaison 
 - Créez des médias
 - Compilez le siteweb
+
+
+
+### Brouillons du cours
+None
