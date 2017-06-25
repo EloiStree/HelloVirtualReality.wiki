@@ -3,10 +3,11 @@
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
+- [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 # Modules
 - History 
   - [Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Home)
-  - [État de la VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR)
+  - [VR Sate](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR)
 - Gear VR 
   - [Intro](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
   - [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android)
