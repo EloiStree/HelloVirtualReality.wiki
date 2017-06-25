@@ -16,7 +16,8 @@
 - Cardboard
   - [Intro](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido)
   - [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android)
-  - [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D) 
+  - [Hello Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D)
+  - [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Cardoard) 
 - Optimization 
   - [Must Know !](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR)
   - [Debug](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler)
