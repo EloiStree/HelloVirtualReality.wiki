@@ -18,6 +18,7 @@ L'idée était de montrer qu'avec 1/4 des utilisateurs qui possèdent un télép
 la réalité virtuelle est accessible à tous pour seulement 3-15€ de matériel :).
 https://vr.google.com/cardboard/
  
+## Compatibilité
 > Mon téléphone est-il compatible avec les cardboards ?   
 
 Si votre écran fait de 5-7 cm de longueur et possède un Gyroscope. Oui.      
