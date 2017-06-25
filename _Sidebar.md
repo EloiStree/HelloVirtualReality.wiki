@@ -40,4 +40,4 @@
 - [FAQ]((https://docs.google.com/spreadsheets/d/1FmHUPtvN5LHDdQ5W_KWMMZwQDXT7W4h5emLFxsufS2w/edit?usp=sharing))
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
-- [WIP / TMP](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Brouillons)  
+- [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Brouillons)  
