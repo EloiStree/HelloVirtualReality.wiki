@@ -8,7 +8,7 @@
 - Permettrez le mode débogage USB
 - Compilez et installer l'application
 
-# Bouillon du cours
+### Bouillon du cours
 Java Developer Kit (JDK): 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
@@ -21,6 +21,6 @@ Android Installation manual from Unity:
  https://docs.unity3d.com/Manual/android-sdksetup.html
 
 
-## Tutorial
+#### Tutorial
 - https://docs.unity3d.com/Manual/android-sdksetup.html
 - https://developer.android.com/studio/install.html
