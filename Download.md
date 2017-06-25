@@ -12,6 +12,9 @@ Download/Install [Oculus DK1/DK2 for Unity3D](https://github.com/JamsCenter/2017
   
 Pano2VR: [Free Version](http://ggnome.com/pano2vr#downloads)     
 Model Sphere 360: [Download](https://sketchfab.com/models/a4ae557105534d97ab942ab6310f0876)   
+Gimp : [Download](https://www.gimp.org/)    
+Photoshop/Pixlr : [Download](https://pixlr.com/editor/)
+
 
 
 ## Android App 
