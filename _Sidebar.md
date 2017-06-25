@@ -36,7 +36,7 @@
 - [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/eloistree/)
 - [Participants](https://docs.google.com/spreadsheets/d/1FmHUPtvN5LHDdQ5W_KWMMZwQDXT7W4h5emLFxsufS2w/edit?usp=sharing)
-
+- [FAQ]((https://docs.google.com/spreadsheets/d/1FmHUPtvN5LHDdQ5W_KWMMZwQDXT7W4h5emLFxsufS2w/edit?usp=sharing))
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
 - [WIP / TMP](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/WIP)  
