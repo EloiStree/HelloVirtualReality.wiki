@@ -4,8 +4,9 @@
 - Screen Recorder ([Download]())
 - Play Cardboard on Gear VR([Download](https://play.google.com/store/apps/details?id=com.kunkunsoft.cardboardappforgearvr))
 - Gear VR Cardboard ([Downoad(R)](https://play.google.com/store/apps/details?id=com.bartslab.gearvrcardboard))
+- THETA + (Download:[Image](https://play.google.com/store/apps/details?id=com.thetaplus) - [Image](https://play.google.com/store/apps/details?id=com.thetaplusvideo))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-- #LMGTFY : [VR](https://play.google.com/store/search?q=vr&c=apps&price=1&rating=1) [360](https://play.google.com/store/search?q=360&c=apps&price=1&rating=1) [AR](https://play.google.com/store/search?q=ar&c=apps&price=1&rating=1) [MR](https://play.google.com/store/search?q=mr&c=apps&price=1&rating=1)
+
 
 ## Gear VR
 - Matterport Vr ([Download](https://www.oculus.com/experiences/gear-vr/811670972252145/))
@@ -36,9 +37,8 @@
 - Theater VR ([Download](https://play.google.com/store/apps/details?id=it.couchgames.apps.cardboardcinema))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Enter the Rift](http://www.etr.fr/apps/#device_15) 
-## App
-- THETA + ([Download]())
-- Sideload VR ([Download]())
+- #LMGTFY : [VR](https://play.google.com/store/search?q=vr&c=apps&price=1&rating=1) [360](https://play.google.com/store/search?q=360&c=apps&price=1&rating=1) [AR](https://play.google.com/store/search?q=ar&c=apps&price=1&rating=1) [MR](https://play.google.com/store/search?q=mr&c=apps&price=1&rating=1)
+
 ## Oculus
 
 ### DK1
