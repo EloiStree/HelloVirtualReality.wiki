@@ -12,10 +12,10 @@
 
 #### App Android
 - Elixir ([Download](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en))
-- Slideload VR ([Downlaod](https://play.google.com/store/apps/details?id=com.sideloadvr.market))
+- Slideload VR ([Download](https://play.google.com/store/apps/details?id=com.sideloadvr.market))
 - Screen Recorder ([Download]())
 - Play Cardboard on Gear VR([Download](https://play.google.com/store/apps/details?id=com.kunkunsoft.cardboardappforgearvr))
-- Gear VR Cardboard ([Downoad(R)](https://play.google.com/store/apps/details?id=com.bartslab.gearvrcardboard))
+- Gear VR Cardboard ([Download(R)](https://play.google.com/store/apps/details?id=com.bartslab.gearvrcardboard))
 - Titans of space ([Download ](https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb))
 - Top VR APP ([Download](https://play.google.com/store/apps/details?id=com.ionicframework.todo479866))
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
