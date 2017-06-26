@@ -2,7 +2,7 @@
 Requis: "Configuer Unity pour une application Mobile" 
 - Installez "[Sideload VR](http://sideloadvr.com/)" / Récupérez votre identifiant de téléphone
 - Créez et récupéez un OSig File depuis Oculus.com
-- Importez les fichiers dans Unity
+- Importez les fichiers dans Unity à "Project/Assets/Plugins/Android/assets/”
 - Créez une scène de base
 - Configurez Unity pour la réalité virtuelle par défault
 - Compilez et installez l'application
