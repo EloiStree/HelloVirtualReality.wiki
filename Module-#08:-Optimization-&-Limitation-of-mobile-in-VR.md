@@ -26,3 +26,21 @@
 - https://docs.unity3d.com/Manual/MobileOptimizationPracticalScriptingOptimizations.html
 - https://docs.unity3d.com/Manual/OptimizingGraphicsPerformance.html
 None
+
+## Tips and Tricks
+
+Draw big, opaque meshes last
+Dynamically change your CPU / GPU throttling settings
+Update render targets infrequently
+Lower the target eye resolution
+Compress your textures
+Use texture atlases
+
+
+## Code Tips
+
+Cache references to GetComponent<> calls. Don’t use it in Update, save it in a variable and call it in Start.
+Don’t use FindObjectbyName, Type or anything similar.
+Don’t use SendMessage or BroadcastMessage
+Use Generics, and don’t use LINQ. (Language Integrated Query)
+Raycasts and Distance checks are super cheap. Use them liberally
