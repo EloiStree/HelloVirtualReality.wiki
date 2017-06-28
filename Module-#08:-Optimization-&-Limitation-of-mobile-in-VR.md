@@ -19,13 +19,13 @@
 
 
 
-
 ### Brouillons du cours
-
 - https://docs.unity3d.com/Manual/MobileOptimizationPracticalGuide.html
 - https://docs.unity3d.com/Manual/MobileOptimizationPracticalScriptingOptimizations.html
 - https://docs.unity3d.com/Manual/OptimizingGraphicsPerformance.html
-None
+
+### Wi-Fi Profiler: 
+- https://docs.unity3d.com/Manual/ProfilerWindow.html
 
 ## Tips and Tricks
 
