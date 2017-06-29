@@ -11,5 +11,5 @@ Tutorial: [Vidéo](https://www.youtube.com/watch?v=pv0u8ClfGi4)
 
 
 ### Brouillons du cours
-
+![](https://img-new.cgtrader.com/items/625928/1fc11fcea2/time-cube-3d-model-low-poly-max-fbx.png)
 https://infinityleap.com/wp-content/uploads/2016/06/You-Can-Now-Use-AR-To-Solve-A-Rubiks-Cube.gif
