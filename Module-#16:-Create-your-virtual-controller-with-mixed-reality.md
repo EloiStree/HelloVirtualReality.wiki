@@ -11,4 +11,5 @@ Tutorial: [Vidéo](https://www.youtube.com/watch?v=pv0u8ClfGi4)
 
 
 ### Brouillons du cours
-None
+
+https://infinityleap.com/wp-content/uploads/2016/06/You-Can-Now-Use-AR-To-Solve-A-Rubiks-Cube.gif
