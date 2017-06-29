@@ -1,5 +1,6 @@
 # Créer un outil de contrôle à partir d'un cube
 Requis: "Créer un portail en réalité mixe"     
+![](https://cnet4.cbsistatic.com/img/7ilPOubh0Ux0jGNO6Jcp2VlwN1Y=/770x578/2017/01/05/bf480df9-8371-465c-8b45-abff208287bf/img6367.jpg)
 Après avoir vu comment Vuforia fonction en réalité augmentée pour un image simple.     
 Vous allons créer un cube de six images pour faire de la réalité mixe.   
        
