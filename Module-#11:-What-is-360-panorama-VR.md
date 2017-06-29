@@ -1,4 +1,5 @@
 # La 360 c'est quoi et par où aller ?
+[Download 360 Sphere](https://sketchfab.com/models/a4ae557105534d97ab942ab6310f0876#)
 ![Humm](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.0-9/18342513_10213124834785174_3312131627210791050_n.jpg?oh=d513cd40201e0573ea27c4dac1772352&oe=59D536F1)
 Slide: [ici](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing) - Atelier précédent: [ici](https://github.com/JamsCenter/2017_04_11_HowToUse360Camera/wiki)
 
