@@ -3,7 +3,7 @@ Je serai votre guide à la découvert ce nouveau monde !
 
 ## Objectifs
 Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons sur la réalité virtuelle de manière très régulière.      
-- Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai peu accumulées.
+- Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai accumulées.
 - L'objectif la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
 ## Plan de cours
