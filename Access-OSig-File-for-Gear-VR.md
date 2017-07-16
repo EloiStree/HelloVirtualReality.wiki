@@ -60,11 +60,11 @@ Requis: _Récupérer l'identifiant de votre téléphone_
   
 ### Je suis le développeur... Que dois-je faire ?
 Si vous êtes développeur d'une application Unity3D.         
-Il vous suffit de placer ce fichier dans le dossier suivant:        
+Il vous suffit de placer ce fichier dans le dossier suivant        
 Project/Assets/Plugins/Android/assets/       
-Et de recompiler l'application ;)    
+ensuite de recompiler l'application ;)    
 
-PS: Si vous ne voulez pas recompiler,je vous invite à lire le lien suivant:
+PS: Si vous ne voulez pas recompiler, je vous invite à lire le lien suivant:
 https://headjack.io/tutorial/distribute-gear-vr-app-outside-oculus-store/
 
 
