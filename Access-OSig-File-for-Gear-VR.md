@@ -9,7 +9,7 @@ _Bonjour à vous visiteur_
 
 # C'est quoi histoire derrière ?
 
-## Un OSig quoi ?
+## Un OSig quoi !?
 Si vous êtes ici, c'est parce que vous aimeriez avoir accès à une application GearVR pour la réalité virtuelle qui est en développement. La personne en charge du projet a accepté mais elle vous demande maintenant votre identifiant pour générer un autorisation.
 
 Pas de crainte c'est totalement normal.    
