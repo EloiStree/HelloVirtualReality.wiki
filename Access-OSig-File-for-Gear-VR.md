@@ -30,8 +30,8 @@ https://dashboard.oculus.com/tools/osig-generator/
 
 #### Si vous n'y connaissez rien à informatique.
 1. Allez sur le lien suivant depuis votre téléphone: http://goo.gl/C87WCq
-2. Installer et ouvrer l'application
-3. Copier le code afficher et envoyé le à la personne en charge du projet ;)
+2. Installez et ouvrez l'application
+3. Copiez le code afficher et envoyez le à la personne en charge du projet ;)
 
 #### Si vous êtes bidouilleur
 1. Installez le SDK Android  (0) 
