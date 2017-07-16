@@ -42,8 +42,7 @@ _Si votre téléphone n'est pas dans la liste, n'hésitez pas à le débrancher 
 
 
 ### Comment puis-je créer l'Osig file ?
-Requis:
-- Récupérer l'identifiant de votre téléphone
+Requis: _Récupérer l'identifiant de votre téléphone_
 
 0. Créez ou connectez vous à votre compte sur https://www.oculus.com/     
 1. Connectez vous à https://dashboard.oculus.com/tools/osig-generator/
@@ -53,7 +52,7 @@ Requis:
   
 ### Je suis le développeur... Que dois-je faire ?
 Si vous êtes développeur d'une application Unity3D,
-Il vous suffit de placer ce fichier dans le dossier suivant:      
+Il vous suffit de placer ce fichier dans le dossier suivant:    
 Project/Assets/Plugins/Android/assets/
 Et de recompiler l'application ;)
 
