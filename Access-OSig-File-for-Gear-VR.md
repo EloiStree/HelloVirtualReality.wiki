@@ -27,7 +27,7 @@ https://dashboard.oculus.com/tools/osig-generator/
 
 #### Si vous êtes bidouilleur
 1. Installez le SDK Android  (0) 
-2. Ajouter au “Path” window l’outil ADB.exe 
+2. Ajoutez au “Path” window l’outil ADB.exe 
 (Installé par défaut à ce ici: C:\Users\[username]\AppData\Local\Android\sdk\platform-tools)
 3. Tapez au clavier “Window+R”   
 4. Ecrivez “cmd” et validez.     
@@ -48,7 +48,7 @@ Requis:
 0. Créez ou connectez vous à votre compte sur https://www.oculus.com/     
 1. Connectez vous à https://dashboard.oculus.com/tools/osig-generator/
 2. Entrez l’identifiant du téléphone dont vous voulez générer l'autorisation.
-3. Télécharger l'Osig file généré.
+3. Téléchargez l'Osig file généré.
 4. Envoyez le fichier au développeur en charge du projet ;)
   
 ### Je suis le développeur... Que dois-je faire ?
