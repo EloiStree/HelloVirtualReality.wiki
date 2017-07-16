@@ -3,7 +3,7 @@ _Bonjour à vous visiteur_
 
 # Je suis pressé !
 
-1. Installer l'application [InstaVR]( http://goo.gl/C87WCq) :  http://goo.gl/C87WCq
+1. Installez l'application [InstaVR]( http://goo.gl/C87WCq) :  http://goo.gl/C87WCq
 2. Lancez l'application et copiez le numéro affiché.
 3. Envoyez le numéro à la personne en charge qui vous l'a demandé.
 
