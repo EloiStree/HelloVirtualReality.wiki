@@ -50,3 +50,8 @@
 - Day, 4: (In progress)
 - Day, 5: (In progress)
 - [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
+
+### Outils pour navigateur
+#### URL to QR
+- Chrome: https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb/related?hl=en
+- Firefox: https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/
