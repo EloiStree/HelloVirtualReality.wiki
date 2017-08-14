@@ -53,5 +53,5 @@
 
 ### Outils pour navigateur
 #### URL to QR
-- Chrome: https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb/related?hl=en
-- Firefox: https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/
+- Chrome: [Installer](https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb/related?hl=en)
+- Firefox: [Installer](https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/)
