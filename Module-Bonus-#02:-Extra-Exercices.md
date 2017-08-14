@@ -10,5 +10,5 @@
 
 
 ### Précédent workshop
-#### How to use 360 camera
-- https://github.com/JamsCenter/2017_04_11_HowToUse360Camera
+#### Comment utiliser une caméra 360
+- https://github.com/JamsCenter/2017_04_11_HowToUse360Camera/wiki
