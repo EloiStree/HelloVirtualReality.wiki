@@ -21,20 +21,19 @@ Ainsi que les codes d’exemples pour les ateliers.
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 ### Module
 Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujets divers de la réalité virtuelle. N'hésitez pas à y jeter un coup d’œil.
-- History ([Actuality](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2302:-Past,-present-and-future-of-VR)),
-- Gear VR ([Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido),  [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [Hello GearVR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2304:-Hello-Gear-VR-with-Unity3D), [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Gear-VR))
-- Cardboard ([Introduction](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2300:-Hello-Gear-VR-&-Cardboard-Homido), [Install](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2303:-Installation-of-Unity-for-Android), [Hello Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2307:-Hello-Cardboard-with-Unity3D), [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2305:-Simple-Game-with-Cardoard) )
-- Optimization ([Must Know !](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2308:-Optimization-&-Limitation-of-mobile-in-VR), [Debug](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2309:-Debug-&-Wi-Fi-Profiler), [Tips & Trick](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2310:-Some-Tips-&-Tricks-to-optimize-your-scene) )
-- 360 Panorama ([What is 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2311:-What-is-360-panorama-VR), [Pano2VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2312:-Creation-of-an-360-website-with-Pano2VR), [360 & Unity3D](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2313:-Creation-of-an-360-application-with-Unity3D))
-- AR & Vuforia ([AR & MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2314:-What-is-augmented-and-mixed-reality), [Hello Vuforia](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2315:-Mixed-Reality-with-Vuforia), [Exercice](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2316:-Create-your-virtual-controller-with-mixed-reality))
-- [See more](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus)
+
+- [Modules à voir](https://trello.com/b/KMALyFAA)
+- [Index des modules](https://docs.google.com/spreadsheets/d/1i9dgsHQcxzIwCY9vQprOJRcqICNCLtRerT28ggzC1H4/edit?usp=sharing)
 
 ### Extra
 Vous pouvez trouver ici les hors pistes supplémentaires sur le cours. 
 Une liste d'applications à tester, des exercices du webs, des challenges, des informations sur les compagnies liées à la réalité virtuelle en Belgique... N'hésitez pas à me contacter en classe ou par mail pour compléter ces sections. 
-- [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
-- [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
+
+- [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
+- [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
+- [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
 - [Who am I ?](http://jams.center/eloistree/)
+- [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
 
 ### Un problème ?
 Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.    
