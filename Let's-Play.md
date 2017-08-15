@@ -39,25 +39,9 @@
 - [Enter the Rift](http://www.etr.fr/apps/#device_15) 
 - #LMGTFY : [VR](https://play.google.com/store/search?q=vr&c=apps&price=1&rating=1) [360](https://play.google.com/store/search?q=360&c=apps&price=1&rating=1) [AR](https://play.google.com/store/search?q=ar&c=apps&price=1&rating=1) [MR](https://play.google.com/store/search?q=mr&c=apps&price=1&rating=1)
 
-## Oculus
-
-### DK1
-(Pas dans le cours)
-
-### DK2
-(Pas dans le cours)
-
-### CV1
-(Pas dans le cours)
-
-### Oculus Touch
-(Pas dans le cours)
-
-### HTC Vive
-(Pas dans le cours)
-
-
 
 ## 2 A.M. Let's play VR
 - Oculus DK1 VR: https://www.youtube.com/playlist?list=PLKcSSmQbKpCkv5WagW3-zeIhgpIOkTPoE
 - 360 Recording: https://www.youtube.com/playlist?list=PLfOULzCct2SLsuwm-3FAqmAYYwq83e3e2
+
+
