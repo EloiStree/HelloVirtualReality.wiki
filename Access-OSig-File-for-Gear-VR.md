@@ -2,12 +2,14 @@ Hello to you visitor :)
 _Bonjour à vous visiteur_
 
 # Je suis pressé !
-
+_Si vous n'avez pas le temps de comprendre ce qu'est un OSig file, 
+Vous pouvez suivre ces étapes:_
 1. Installez l'application [InstaVR]( http://goo.gl/C87WCq) :  http://goo.gl/C87WCq
 2. Lancez l'application et copiez le numéro affiché.
 3. Envoyez le numéro à la personne en charge qui vous l'a demandé.
 
-# C'est quoi histoire derrière ?
+
+# C'est quoi l'histoire derrière ?
 
 ## Un OSig quoi !?
 Si vous êtes ici, c'est parce que vous aimeriez avoir accès à une application GearVR pour la réalité virtuelle qui est en développement. La personne en charge du projet a accepté mais elle vous demande maintenant votre identifiant pour générer un autorisation.
