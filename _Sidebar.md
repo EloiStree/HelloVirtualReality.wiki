@@ -15,8 +15,8 @@ _Liens temporaires à la formation actuelle_
 - WIP
 - WIP
 # Extra
-- [Who am I ?](http://jams.center/eloistree/)
 - [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
+- [Who am I ?](http://jams.center/eloistree/)
+- [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Brouillons) 
 # Bug & Report 
-- [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
-- [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Brouillons)  
+- [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
