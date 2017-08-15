@@ -13,10 +13,36 @@ _Liens temporaires à la formation actuelle_
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)
 
 # Modules
-- WIP
-- WIP
+- [Un peut d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
+- [Créer une app pour mobile](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230007)
+- [Gear VR vs Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003)
+- [Access OSig File](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
+- [Bonjour Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238005)
+- [Bonjour Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238004)
+- [Optimisation](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238006)
+- [Profiler Wi-Fi](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230008)
+
+### Panoramique 360
+- [Les photos 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238007)
+- [[Générer/Utiliser les photos 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
+### AR/VR
+- [La réalité mixte](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238009)
+
+## Exercices
+- [Créer un app Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237001)
+- [Créer un app GearVR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237002)
+- [Créer un app 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
+- [Créer un app en AR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237005)
+
+- 
+## Challenges
+- [Control à distance](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230001)
+- [Créer un contrôleur en MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237006)
+
 # Extra
+
 - [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
+- [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
 - [Who am I ?](http://jams.center/eloistree/)
 - [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
 # Bug & Report 
