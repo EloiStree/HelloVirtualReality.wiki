@@ -1,4 +1,4 @@
-* # Menu
+# Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
@@ -16,6 +16,7 @@ _Liens temporaires à la formation actuelle_
 - [Un peut d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
 - [Créer une app pour mobile](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230007)
 - [Gear VR vs Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003)
+- [Gyroscope](https://github.com/JamsCenter/2AM/wiki/M%230005)
 - [Access OSig File](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
 - [Bonjour Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238005)
 - [Bonjour Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238004)
@@ -43,7 +44,13 @@ _Liens temporaires à la formation actuelle_
 
 - [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
 - [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
+- [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
 - [Who am I ?](http://jams.center/eloistree/)
+- [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
 - [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
+
+## Projects
+- [Stereo Viewer](https://github.com/JamsCenter/2AM/wiki/P%230069)
+
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
