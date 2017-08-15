@@ -37,6 +37,7 @@ _Liens temporaires à la formation actuelle_
 ## Challenges
 - [Control à distance](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230001)
 - [Créer un contrôleur en MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237006)
+- [My first LED](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238010)
 
 # Extra
 
