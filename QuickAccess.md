@@ -43,13 +43,9 @@
 - VR Stereo 8K: [Watch](https://www.youtube.com/watch?v=C1iAi2yvSZE)     
 - [Access Workshop](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2311:-What-is-360-panorama-VR)
 
-## Exercice
-- Day, 1:  [Hello VR]() - [Mobile App]() - [Gear VR App]()
-- Day, 2: (In progress)
-- Day, 3: (In progress)
-- Day, 4: (In progress)
-- Day, 5: (In progress)
-- [Access All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
+## Exercices
+- Planning: [Here](https://trello.com/b/KMALyFAA)    
+- Tous les modules: [Here](https://docs.google.com/spreadsheets/d/1i9dgsHQcxzIwCY9vQprOJRcqICNCLtRerT28ggzC1H4/edit?usp=sharing)    
 
 ### Outils pour navigateur
 #### URL to QR
