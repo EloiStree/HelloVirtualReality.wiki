@@ -1,6 +1,6 @@
 * # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
-- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
+- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
 - [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
