@@ -34,7 +34,6 @@ _Liens temporaires à la formation actuelle_
 - [Créer un app 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
 - [Créer un app en AR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237005)
 
-- 
 ## Challenges
 - [Control à distance](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230001)
 - [Créer un contrôleur en MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237006)
