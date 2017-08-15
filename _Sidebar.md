@@ -51,6 +51,7 @@ _Liens temporaires à la formation actuelle_
 
 ## Projects
 - [Stereo Viewer](https://github.com/JamsCenter/2AM/wiki/P%230069)
+- [One Mesh](https://github.com/JamsCenter/2017_07_11_S8_OneMesh/tree/master/Assets)
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
