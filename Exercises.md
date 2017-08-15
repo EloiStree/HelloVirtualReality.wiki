@@ -71,11 +71,11 @@ Requis: "Configurer Unity pour une application Mobile"
 	- Bonus: Le Pool Design Patern et le Garbedge Collector
 
 ## Atelier libre d'optimisation de scène
-Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"
-	- Créez ou importez une scène brute pour PC trop lourd de l'Unity Asset store ou d'un vieux projet.
-	- Liez l'application au profiler Wi-Fi de Unity.
-	- Ajoutez l'interface d'affichage des FPS
-	- Pratiquez les concepts vus précédemment sur la scène
+Requis: "Configurer Unity pour une application Mobile" , "Optimiser un scène brute pour mobile"	
+- Créez ou importez une scène brute pour PC trop lourd de l'Unity Asset store ou d'un vieux projet.	
+- Liez l'application au profiler Wi-Fi de Unity.	
+- Ajoutez l'interface d'affichage des FPS	
+- Pratiquez les concepts vus précédemment sur la scène
 	
 	
 # Atelier d’apprentissage de la capture et l'utilisation des photos panoramiques
