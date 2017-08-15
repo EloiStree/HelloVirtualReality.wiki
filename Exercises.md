@@ -1,14 +1,3 @@
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
-
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
-
-
 
 ## Configurer Unity pour une application Mobile
 - Installez Android Studio
@@ -20,7 +9,7 @@ Content in the first column | Content in the second column
 - Permettrez le mode débogage USB
 - Compilez et installer l'application
 
-## Créer une première application Gear VR <div id="GearVR"></div>
+## Créer une première application Gear VR
 Requis: "Configuer Unity pour une application Mobile" 
 - Installez "[Sideload VR](http://sideloadvr.com/)" / Récupérez votre identifiant de téléphone
 - Créez et récupéez un OSig File depuis Oculus.com
@@ -42,7 +31,7 @@ Votre objectifs est de vous familiariser avec le Gear VR et les applications mob
 - Bonus: Créez une fonctionnalité de jeu basé sur le "Regard"
 
 
-## Créer une première application Cardboard
+## Créer une première application Cardboard <div id="GearVR"></div>
 Requis: "Configurer Unity pour une application Mobile"
 - Lancez et testez l'application "[Cardboard Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)" 
 - Téléchargez l'asset Unity pour Cardboard depuis le Git de Google
