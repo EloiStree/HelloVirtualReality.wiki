@@ -15,11 +15,8 @@ _Liens temporaires à la formation actuelle_
 - WIP
 - WIP
 # Extra
-- [More exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-Bonus-%2302:-Extra-Exercices)
-- [VR in Beligum](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/BeJobsAndEvents)
 - [Who am I ?](http://jams.center/eloistree/)
-- [Participants](https://docs.google.com/spreadsheets/d/1FmHUPtvN5LHDdQ5W_KWMMZwQDXT7W4h5emLFxsufS2w/edit?usp=sharing)
-- [FAQ](https://docs.google.com/spreadsheets/d/1BxJoKumg7caoiP3kQJyv-2Qbf8RowSnpBAz1r6Ns7to/edit?usp=sharing)
+- [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
 - [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Brouillons)  
