@@ -31,7 +31,7 @@ Votre objectifs est de vous familiariser avec le Gear VR et les applications mob
 - Bonus: Créez une fonctionnalité de jeu basé sur le "Regard"
 
 
-## Créer une première application Cardboard <div id="GearVR"></div>
+## Créer une première application Cardboard 
 Requis: "Configurer Unity pour une application Mobile"
 - Lancez et testez l'application "[Cardboard Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)" 
 - Téléchargez l'asset Unity pour Cardboard depuis le Git de Google
