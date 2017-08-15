@@ -10,8 +10,7 @@ Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons
 Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Outline/CoursInitationVR_Technocit%C3%A9.pdf).
 
 ### Virtual reality is amazing !
-- https://www.facebook.com/vrscout/videos/1043822639006090/
-- https://www.facebook.com/vrscout/videos/1034175209970833/
+[![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/VRIsAwesome.PNG?raw=true)](https://www.facebook.com/vrscout/videos/1043822639006090/)
 
 ### Menu
 Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivants.
