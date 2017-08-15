@@ -15,10 +15,11 @@ Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https:/
 ### Menu
 Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivants.
 Ainsi que les codes d’exemples pour les ateliers.  
+- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
+- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)
-- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Module-%2301:-Let's-Play)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
+- [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
 ### Module
 Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujets divers de la réalité virtuelle. N'hésitez pas à y jeter un coup d’œil.
 
