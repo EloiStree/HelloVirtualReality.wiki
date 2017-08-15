@@ -24,7 +24,7 @@ _Liens temporaires à la formation actuelle_
 
 ### Panoramique 360
 - [Les photos 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238007)
-- [[Générer/Utiliser les photos 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
+- [Créer/Utiliser panorama](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
 ### AR/VR
 - [La réalité mixte](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238009)
 
