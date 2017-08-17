@@ -12,7 +12,7 @@ _Liens temporaires à la formation actuelle_
 - [Shared Dropbox H2G2](https://www.dropbox.com/sh/zab6ho0k0pggz4w/AAAhaKrWdvRI1w-QqTNb8A7fa?dl=0)
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)
 
-- [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday)
+=> [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
 
 # Modules
 - [Un peut d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
