@@ -4,6 +4,7 @@
 - Savoir créer un application Gear VR
 - Savoir créer une application Cardboard
 - Savoir switcher entre les deux
+- Savoir utiliser Git sur la même scène
 
 ## Challenge / Exercice
 Par groupe de deux choisissez un challenge sur les sujets du:
