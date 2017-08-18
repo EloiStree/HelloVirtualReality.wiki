@@ -13,6 +13,7 @@ _Liens temporaires à la formation actuelle_
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)
 
 => [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
+=> [**Fun With VR**](https://github.com/JamsCenter/2017_08_16_I3_FunWithVR) <=
 
 # Modules
 - [Un peut d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
