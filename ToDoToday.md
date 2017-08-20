@@ -9,11 +9,11 @@
 ## Aujourd'hui
 - Lister les comportements possible avec le Gear VR
 - Créer un système de téléportation (Object & UI)
-- Créer un mini-jeu très simple en 1H sur un Gear VR
-  - Tirer un balle de Basket
-  - Conduit une voiture
+- Créer un mini-jeu très simple en 1H sur un Gear VR:
+  - Tirer un balle de basket
+  - Conduire une voiture
   - Tirer des rockets 
-  - Utiliser un laser pour bruler des ballon
+  - Utiliser un laser pour brûler des ballons
   - ... 
 - Initation à l'optimization de resources
 - [Bonus]: 1H de VRTK ^^
