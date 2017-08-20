@@ -1,13 +1,25 @@
 # Que faisons nous aujourd'hui
 ## Objectif: 
+### Dernier cours
 - ~~Savoir créer une application mobile~~
-- Savoir créer un application Gear VR
-- Savoir créer une application Cardboard
+- ~~Savoir créer un application Gear VR~~
+- ~~Savoir créer une application Cardboard~~
 - Savoir switcher entre les deux
 - Savoir utiliser Git sur la même scène
+## Aujourd'hui
+- Lister les comportements possible avec le Gear VR
+- Créer un système de téléportation (Object & UI)
+- Créer un mini-jeu très simple en 1H sur un Gear VR
+  - Tirer un balle de Basket
+  - Conduit une voiture
+  - Tirer des rockets 
+  - Utiliser un laser pour bruler des ballon
+  - ... 
+- Initation à l'optimization de resources
+- [Bonus]: 1H de VRTK ^^
+- [Projet]: Préparation de l'atelier
 
 ## Challenge / Exercice
-Par groupe de deux choisissez un challenge sur les sujets du:
 - [Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237002) 
 - [Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237001) 
 
@@ -17,15 +29,9 @@ Vous avez 1 heure pour réaliser le challenge et 30 minutes pour le lier au game
        
 Amusez vous bien ;)     
 
-
-## Absence du matin
-Avant de vous donnez vous je dois m'absenter pour réglé des documents administratif.
-### A faire  ! 
-- Vérifier que tous les PC on bien Android Studio et  la version 2.3.3 et 5.x installé.
-- Assurez vous d'avoir bien toutes testées entièrement: [Cardboard Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=fr)
-
 ### L'HTC 
-- L'HTC est à disposition. Fait y très attention !
+- L'HTC est à disposition pendant les temps de pause. Fait y très attention !
 - N'y jouer pas sans surveillant d'une autre personne pour éviter de casser le matériel
 - Est installé [The Lab Steam](http://store.steampowered.com/app/450390/The_Lab/?l=french)
-- Est installé [Keep Talking Nobody Explode](http://www.keeptalkinggame.com/) ([Manuelle](https://steamcommunity.com/app/341800/discussions/0/481115363860614584/))
+- Est installé [Tilt Brush](http://store.steampowered.com/app/327140/Tilt_Brush/)
+[![]()](https://www.youtube.com/watch?v=n6uqpYgrE2E&index=3&list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc&autoplay=1)
