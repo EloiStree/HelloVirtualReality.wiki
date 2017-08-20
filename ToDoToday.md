@@ -1,6 +1,6 @@
 # Que faisons nous aujourd'hui
 ## Objectif: 
-- Savoir créer une applicaiton mobile
+- ~~Savoir créer une application mobile~~
 - Savoir créer un application Gear VR
 - Savoir créer une application Cardboard
 - Savoir switcher entre les deux
