@@ -1,13 +1,12 @@
 # Que faisons nous aujourd'hui
 ## Objectif: 
+
 ### Dernier cours
 - ~~Savoir créer une application mobile~~
 - ~~Savoir créer un application Gear VR~~
 - ~~Savoir créer une application Cardboard~~
-- Savoir switcher entre les deux
+- ~~Savoir switcher entre les deux~~
 - Savoir utiliser Git sur la même scène
-## Aujourd'hui
-- Listez les comportements possibles avec le Gear VR
 - ~~Créez un système de téléportation (Object & UI)~~
 - Créez un mini-jeu très simple en 1H sur un Gear VR:
   - Tirer un balle de basket
@@ -17,7 +16,11 @@
   - ... 
 - Initiation à l’optimisation de ressources
 - ~~[Bonus]: 1H de VRTK ^^~~
-- [Projet]: Préparation de l'atelier
+
+## Aujourd'hui
+- Lire les propositions d'atelier: [Propositions](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Documents/thematiques-projetsVR.pdf)
+- Former des groupes de 2-3 personnes sur les sujets données
+- Avoir un prototype fonctionnel de l'application
 
 ## Challenge / Exercice
 - [Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237002) 
