@@ -25,7 +25,7 @@ _Liens temporaires à la formation actuelle_
 - [Bonjour Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238004)
 - [Optimisation](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238006)
 - [Profiler Wi-Fi](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230008)
-
+- [VRTK](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%231006)    
 ### Panoramique 360
 - [Les photos 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238007)
 - [Créer/Utiliser panorama](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
