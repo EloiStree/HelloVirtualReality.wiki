@@ -8,7 +8,7 @@
 - Savoir utiliser Git sur la même scène
 ## Aujourd'hui
 - Listez les comportements possibles avec le Gear VR
-- Créez un système de téléportation (Object & UI)
+- ~~Créez un système de téléportation (Object & UI)~~
 - Créez un mini-jeu très simple en 1H sur un Gear VR:
   - Tirer un balle de basket
   - Conduire une voiture
@@ -16,7 +16,7 @@
   - Utiliser un laser pour brûler des ballons
   - ... 
 - Initiation à l’optimisation de ressources
-- [Bonus]: 1H de VRTK ^^
+- ~~[Bonus]: 1H de VRTK ^^~~
 - [Projet]: Préparation de l'atelier
 
 ## Challenge / Exercice
