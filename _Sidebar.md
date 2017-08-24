@@ -1,6 +1,3 @@
-#Tmp
-https://docs.google.com/spreadsheets/d/1-QK12SKF7m6NpUhCbnFf-pNiPVJXDv9_-3QWMSJN0Z8/edit?usp=sharing
-
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
