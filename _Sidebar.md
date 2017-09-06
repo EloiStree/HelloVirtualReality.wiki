@@ -16,7 +16,7 @@ _Liens temporaires à la formation actuelle_
 => [**Fun With VR**](https://github.com/JamsCenter/2017_08_16_I3_FunWithVR) <=     
 
 # Modules
-- [Un peut d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
+- [Un peu d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
 - [Créer une app pour mobile](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230007)
 - [Gear VR vs Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003)
 - [Gyroscope](https://github.com/JamsCenter/2AM/wiki/M%230005)
