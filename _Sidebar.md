@@ -9,7 +9,7 @@
 _Liens temporaires au workshop actuelle_
 - [Objectives](https://trello.com/b/KMALyFAA)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
-- [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)
+- [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 => [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
 
 # Modules
