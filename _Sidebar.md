@@ -5,8 +5,8 @@
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
-## Interface 3
-_Liens temporaires à la formation actuelle_
+## Technocité
+_Liens temporaires au workshop actuelle_
 - [Objectives](https://trello.com/b/KMALyFAA)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
 - [Shared Dropbox H2G2](https://www.dropbox.com/sh/zab6ho0k0pggz4w/AAAhaKrWdvRI1w-QqTNb8A7fa?dl=0)
