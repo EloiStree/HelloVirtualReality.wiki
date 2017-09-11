@@ -21,4 +21,8 @@
 Toutes mes expérimentations, brouillons et cours sont référencés ici:     
 http://jams.center/modules/    
 
+### Let's play
+- [Let's play VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
+- [Download tools](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
+
 
