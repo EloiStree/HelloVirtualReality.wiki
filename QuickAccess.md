@@ -1,5 +1,14 @@
 ## Télécharger les applications 
-### Les meilleurs
+#### Must try
+
+- Reality Hacker ([Download](https://play.google.com/store/apps/details?id=com.visor.visionhacker&hl=en))
+- Cardboard Design Lab ([Download](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en))
+- The Blu VR ([Download](https://www.oculus.com/experiences/gear-vr/684014421708964/))
+- VR Stereo 180 : [Watch](https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp)  
+- Keep Talking And Nobody Explodes ([Download](https://www.oculus.com/experiences/rift/818716001584299/))
+- Video 360 (Gear VR)
+  
+
 #### Cardboard
 - Reality Hacker ([Download](https://play.google.com/store/apps/details?id=com.visor.visionhacker&hl=en))
 - Youtube ([Download](https://play.google.com/store/apps/details?id=com.google.android.youtube))
