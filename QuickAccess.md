@@ -1,3 +1,7 @@
+## Objectif of the day
+[To Do Today](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) - [Slide access](https://docs.google.com/presentation/d/1bnoubk_OTe0xsOX5Hry9eEKFBwzrsI4VAcCn3jV5gN4/edit?usp=sharing) 
+    
+
 ## Télécharger les applications 
 #### Must try
 
