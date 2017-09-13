@@ -1,5 +1,6 @@
 # Que faisons nous aujourd'hui
 ## Objectif: 
+![](https://pbs.twimg.com/media/DJn8VySWsAINLPH.jpg:large)     
 - Prendre connaissance des nouveaux outils dessins spatialisés
 - Comprendre les potentiels niveaux de la vitesse de production
 - S'exercer à exporter les assets vers Unity3D
