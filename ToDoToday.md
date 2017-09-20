@@ -15,7 +15,7 @@
 ### Plus d'information
 - [Information and links](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238007)
 - [Challenge](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
-- [Draw with Photoshop](https://www.facebook.com/JamsCenter/videos/690135307838340/)
+- [Draw with Photoshop (7:34))](https://www.facebook.com/JamsCenter/videos/690135307838340/)
 - [Stereo Experiment](https://www.patreon.com/posts/p-0002-stereo-13711843)
 ### e-Modules (en construction)
 Toutes mes expérimentations, brouillons et cours sont référencés ici:     
