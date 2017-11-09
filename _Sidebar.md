@@ -8,10 +8,11 @@
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
 ## Technobel
 _Liens temporaires au workshop actuelle_
-- [Objectives](https://trello.com/b/KMALyFAA)
+- [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 => [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
+- [Skills](https://trello.com/b/KMALyFAA)
 
 # Modules
 - [Un peu d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
