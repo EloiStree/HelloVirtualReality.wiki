@@ -10,6 +10,7 @@
 _Liens temporaires au workshop actuelle_
 - [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)
 - [Questions 2 Redirection](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QTR%230001)
+- [Exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ExerciceAtelierVR)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 => [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
