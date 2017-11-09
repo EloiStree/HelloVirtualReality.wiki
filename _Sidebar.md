@@ -6,7 +6,7 @@
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
-## Technocité
+## Technobel
 _Liens temporaires au workshop actuelle_
 - [Objectives](https://trello.com/b/KMALyFAA)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
