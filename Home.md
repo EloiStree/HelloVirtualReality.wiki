@@ -2,12 +2,11 @@ Bienvenu à vous sur ce cours de réalité virtuelle :)
 Je serai votre guide à la découvert ce nouveau monde !
 
 ## Objectifs
-Cela fait quatre ans que je voyage entre les conférences, meet-up et hackathons sur la réalité virtuelle de manière très régulière.      
-- Mon objectif personnel est de vous partager et de vous offrir les connaissances que j'ai accumulées.
+- Mon objectif personnel est de vous convertir à la VR ;)
 - L'objectif de la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
 ## Plan de cours
-Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/Outline/CoursInitationVR_Technocit%C3%A9.pdf).
+Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives).
 
 ### Virtual reality is amazing !
 [![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/VRIsAwesome.PNG?raw=true)](https://www.facebook.com/vrscout/videos/1043822639006090/)
@@ -20,6 +19,7 @@ Ainsi que les codes d’exemples pour les ateliers.
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
+
 ### Module
 Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujets divers de la réalité virtuelle. N'hésitez pas à y jeter un coup d’œil.
 
