@@ -2,7 +2,7 @@ Bienvenu à vous sur ce cours de réalité virtuelle :)
 Je serai votre guide à la découvert ce nouveau monde !
 
 ## Objectifs
-![](https://www.cablelabs.com/wp-content/uploads/2016/10/Who_Will_Win_The_Race_For_Virtual_Reality_Content_Steve_Glennon.jpg)
+[![](https://www.cablelabs.com/wp-content/uploads/2016/10/Who_Will_Win_The_Race_For_Virtual_Reality_Content_Steve_Glennon.jpg)](https://youtu.be/u3u0Qq3yvAI)
 - Mon objectif personnel est de vous convertir à la VR ;)
 - L'objectif de la formation est de vous former pratiquement à travailler dans ce nouveau domaine technologique et vous familiarisez avec sa communauté.
 
