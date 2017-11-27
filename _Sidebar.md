@@ -1,11 +1,3 @@
-# Menu
-- [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
-- [Quick Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QuickAccess)
-- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
-- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
-- [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
-- [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
-- [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
 ## TechnoBel
 _Liens temporaires au workshop actuelle_
 - [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)
@@ -17,6 +9,16 @@ _Liens temporaires au workshop actuelle_
 - [Hello Oculus](#)
 - [Level Design en VR](#)
 - [Cardboard Viewer](#)
+----------------------------
+# Menu
+- [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
+- [Quick Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QuickAccess)
+- [App & Demo](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play)
+- [Code Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality)   
+- [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
+- [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
+- [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
+
 
 # Modules
 - [Un peu d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
@@ -34,6 +36,16 @@ _Liens temporaires au workshop actuelle_
 - [Créer/Utiliser panorama](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
 ### AR/VR
 - [La réalité mixte](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238009)
+------------------------------------
+
+# Extra
+
+- [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
+- [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
+- [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
+- [Who am I ?](http://jams.center/eloistree/)
+- [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
+- [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
 
 ## Exercices
 - [Créer un app Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237001)
@@ -45,15 +57,6 @@ _Liens temporaires au workshop actuelle_
 - [Control à distance](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230001)
 - [Créer un contrôleur en MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237006)
 - [My first LED to VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238010)
-
-# Extra
-
-- [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
-- [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
-- [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
-- [Who am I ?](http://jams.center/eloistree/)
-- [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
-- [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
 
 ## Projects
 - [Stereo Viewer](https://github.com/JamsCenter/2AM/wiki/P%230069)
