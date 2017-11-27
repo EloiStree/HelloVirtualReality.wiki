@@ -6,15 +6,17 @@
 - [Download](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Download)
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
-## Technobel
+## TechnoBel
 _Liens temporaires au workshop actuelle_
 - [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)
+=> [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
 - [Questions 2 Redirection](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QTR%230001)
-- [Exercices](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ExerciceAtelierVR)
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
-=> [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
-- [Skills](https://trello.com/b/KMALyFAA)
+### Challenges
+- [Hello Oculus](#)
+- [Level Design en VR](#)
+- [Cardboard Viewer](#)
 
 # Modules
 - [Un peu d'histoire](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
