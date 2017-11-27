@@ -64,3 +64,6 @@ _Liens temporaires au workshop actuelle_
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
+
+- [_Draft_](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/Draft)
+
