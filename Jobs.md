@@ -3,6 +3,7 @@ Vous pouvez trouver dans cette section des articles parlants de l'emploi dans la
 Ainsi que des liens vers des entreprises à la recherche de développeurs dans le domaine.
 
 ## Belgium
+### Créateur de contenu
 _La liste ne contient que des entreprises avec qui j'ai eu l’occasion de discuter ou travailler_
 - [Kraken Realtime](http://www.krakenrealtime.com/en)
 - [Vigo Universal](http://www.vigo-universal.com/)
@@ -12,7 +13,17 @@ _La liste ne contient que des entreprises avec qui j'ai eu l’occasion de discu
 - [DragonSlide](http://dragonslide.com/site/en/welcome/)
 - [Sonic Ville](http://www.sonicville.be/)
 
+### Arcade
+- [Livescope](http://www.livescope.be/en/)
+- [Terragame](http://www.terragamecenter.com/)
+- [Battle Kart](https://www.battlekart.eu/fr/accueil)
+- [Futurist Games](https://www.facebook.com/futuristgamesbrussels/?pnref=lhc)
+- [Raven](http://www.raven-zaventem.be/individuals)
+
 ## Article
 
 ### Linked-in
 -  https://www.linkedin.com/feed/update/urn:li:activity:6340983787232591872
+
+### Random
+- https://www.monster.com/career-advice/article/virtual-reality-tech-land-a-job
