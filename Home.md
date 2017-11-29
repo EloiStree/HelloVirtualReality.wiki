@@ -20,12 +20,11 @@ De très nombreuses personnes autour de vous n'hésiteront pas à vous affirmer 
 Ne vous y tromper pas, la réalité virtuelle et augmentée sont les prochaines étapes !        
 Et c'est justement pour cela qu'il y en a du boulot !          
 ![](https://www.digi-capital.com/news/wp-content/uploads/2017/11/Digi-Capital-ARVR-Deals-to-Q4-2018-to-date.jpg)
-Entre: 
 - la recherche
 - le prototypage
 - la production de contenu
-- les industries en tous genres
-- ...
+- les industries en tous genres       
+- ...    
 Ce n'est pas le travail qui manque 👍  
 
 
