@@ -53,18 +53,19 @@ _Liens temporaires au workshop actuelle_
 - [Créer un app 360](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238008)
 - [Créer un app en AR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237005)
 
-## Challenges
-- [Control à distance](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230001)
-- [Créer un contrôleur en MR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237006)
-- [My first LED to VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238010)
 
 ## Projects
 - [Stereo Viewer](https://github.com/JamsCenter/2AM/wiki/P%230069)
 - [One Mesh](https://github.com/JamsCenter/2017_07_11_S8_OneMesh/tree/master/Assets)
 
+## Manual
+- [Unity](https://docs.unity3d.com/Manual/index.html)
+- [Unity VR](https://docs.unity3d.com/Manual/VirtualReality.html)
+- [VRTK](https://vrtoolkit.readme.io/docs)
+
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
 
-- [_Draft_](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Draft)
 ---------------------------
-[Job Call](Jobs)
+- [Jobs](Jobs)
+- [_Draft_](Draft)
