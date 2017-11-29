@@ -3,12 +3,29 @@ Je serai votre guide à la découvert ce nouveau monde !
 
 ## Objectifs
 [![](https://www.cablelabs.com/wp-content/uploads/2016/10/Who_Will_Win_The_Race_For_Virtual_Reality_Content_Steve_Glennon.jpg)](https://youtu.be/u3u0Qq3yvAI)
-Avez-vous déjà rêver: de voler, de visiter le monde, d'expérimenter la zero gravité, de voir l'intérieur du corps humain, sculpter sans apprendre, de ralentir le temps, de rencontrer une personne de l'autre côté du monde,  voir l'univers, expérimenter l’effet d'un trou noir, faire de la plongée... ? Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, expériences et applications pour la réalité virtuelle ! 
+Avez-vous déjà rêver: 
+- de voler comme un oiseau? 
+- de voyager? 
+- d'expérimenter la zero gravité? 
+- d'explorer le corps humain?
+- de sculpter sans apprendre?
+- de ralentir le temps? 
+- voir l'univers?
+
+Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, expériences et applications pour la réalité virtuelle ! 
 
 ### Il y a 10 catégories de personnes...
 _..Celle-qui croit aveuglément en la réalité virtuelle et puis les autres ^^. _
-De très nombreuses personnes autour de vous n'hésiteront pas à vous affirmer que la réalité virtuelle n'est pas prête et que c'est qu'une mode... Ne vous y tromper pas, la réalité virtuelle et augmentée est la prochaine étape et y en a du boulot ! Entre la recherche, le prototypage, la production de contenu pour les casques, les industries en tous genres. Ce n'est pas le travail qui manque 👍  
+De très nombreuses personnes autour de vous n'hésiteront pas à vous affirmer que la réalité virtuelle n'est pas prête et que c'est qu'une mode...      
+Ne vous y tromper pas, la réalité virtuelle et augmentée est la prochaine étape et y en a du boulot !        
 ![](https://www.digi-capital.com/news/wp-content/uploads/2017/11/Digi-Capital-ARVR-Deals-to-Q4-2018-to-date.jpg)
+Entre: 
+- la recherche
+- le prototypage
+- la production de contenu
+- les industries en tous genres
+- ...
+Ce n'est pas le travail qui manque 👍  
 
 
 
