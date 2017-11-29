@@ -13,6 +13,7 @@
 - 10 homido-mini
 - le téléphone de participants
 
-
+### 
+Playlist: [Hello VR](https://www.youtube.com/playlist?list=PLFAQMlaJo92IrpIr3b-CqxaMEMvY3zXco) - [Hello AR](https://www.youtube.com/playlist?list=PLFAQMlaJo92K6p_lrYQsZaguEaydDXhu4)
 
 
