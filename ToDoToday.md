@@ -13,6 +13,10 @@
 - 10 homido-mini
 - le téléphone de participants
 
+### Liens
+
+- [QR CODE PLUGIN](https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb/related?hl=fr)
+
 ### 
 Playlist: [Hello VR](https://www.youtube.com/playlist?list=PLFAQMlaJo92IrpIr3b-CqxaMEMvY3zXco) - [Hello AR](https://www.youtube.com/playlist?list=PLFAQMlaJo92K6p_lrYQsZaguEaydDXhu4)
 
