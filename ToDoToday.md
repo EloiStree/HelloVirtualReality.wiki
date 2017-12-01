@@ -10,7 +10,7 @@
   - Un participant ayant déjà utilisé git dans son passé
   - Deux participants à talents diverse.
 - Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
-- Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/)
+- Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes
 
 
 # Hier
