@@ -11,8 +11,9 @@
   - Deux participants à talents diverse.
 - Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
 - Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes
-- En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs))- dans Unity.
+- En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.
 - Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))
+- git commit -m "Hello Git"
 
 
 # Hier
