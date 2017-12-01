@@ -1,4 +1,19 @@
+
+
+
+
 # Que faisons nous aujourd'hui
+
+## Objectif: 
+- Former un groupe de 4 personnes
+  - Un participant avec l'Oculus 
+  - Un participant ayant déjà utilisé git dans son passé
+  - Deux participants à talents diverse.
+- Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
+- Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/)
+
+
+# Hier
 ## Objectif: 
 - Expérimenter la réalité virtuelle pour PC
 - Expérimenter la réalité virtuelle pour Mobile
@@ -8,10 +23,10 @@
 - Apprendre à créer du contenu dans la réalité virtuelle.
 
 ## Matériel à disposition
-- Deux Oculus
+- Trois Oculus
 - Un Gear VR
-- 10 homido-mini
-- le téléphone de participants
+- 12 homido-mini
+- 12 Samsung S7
 
 ### Liens
 
