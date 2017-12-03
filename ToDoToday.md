@@ -4,28 +4,41 @@
 
 # Que faisons nous aujourd'hui
 
+## Objectif:
+- Créez un jeu utilisant toutes les touches de l'Oculus Touch
+- Importez les assets des membres de votre équipe depuis
+  - [Tilt Brush](https://www.tiltbrush.com/) (Voir [Tilt 2 unity](https://github.com/googlevr/tilt-brush-toolkit))
+  - [Block](https://vr.google.com/blocks/)
+  - [Medium](https://www.oculus.com/medium/) 
+- Prenez le temps de faire le tutoriel suivant en équipe: [Git Guide](http://rogerdudler.github.io/git-guide/),
+ [Git Course](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
+- créez une répertoire sur GitHub pour la classe
+- Créez un projet commun avec les assets créé précédemments.
 
+
+
+----------------------------------------
 # DAY-2
 ## Objectif: 
-- [x] Former un groupe de 4 personnes
-  - Un participant avec l'Oculus 
-  - Un participant ayant déjà utilisé git dans son passé
-  - Deux participants à talents diverse.
-- Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
-- Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes
-- En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.
-- Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))
-- git commit -m "Hello Git"
+- [x] ~~Former un groupe de 4 personnes~~
+  - [x] ~~Un participant avec l'Oculus~~
+  - [x]  Un participant ayant déjà utilisé git dans son passé
+  - [x]  Deux participants à talents diverse.
+- [x]  Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
+- [x]  Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes
+- []  En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.
+- []  Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))
+- []  git commit -m "Hello Git"
 
 
 # DAY-1
 ## Objectif: 
-- Expérimenter la réalité virtuelle pour PC
-- Expérimenter la réalité virtuelle pour Mobile
-- Expérimenter le vidéo pour le cinéma 360
-- S'assurer tout le monde à eu le temps de tester la réalité virtuelle
-- S'assurer d'avoir un base sur l'historique de la vague actuelle
-- Apprendre à créer du contenu dans la réalité virtuelle.
+- [x] Expérimenter la réalité virtuelle pour PC
+- [x] Expérimenter la réalité virtuelle pour Mobile
+- [x] Expérimenter le vidéo pour le cinéma 360
+- [x] S'assurer tout le monde à eu le temps de tester la réalité virtuelle
+- [ ] S'assurer d'avoir un base sur l'historique de la vague actuelle
+- [ ] Apprendre à créer du contenu dans la réalité virtuelle.
 
 ## Matériel à disposition
 - Trois Oculus
