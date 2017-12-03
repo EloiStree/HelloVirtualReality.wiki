@@ -7,7 +7,7 @@
 
 # DAY-2
 ## Objectif: 
-- [v] Former un groupe de 4 personnes
+- [x] Former un groupe de 4 personnes
   - Un participant avec l'Oculus 
   - Un participant ayant déjà utilisé git dans son passé
   - Deux participants à talents diverse.
