@@ -4,8 +4,10 @@
 
 # Que faisons nous aujourd'hui
 
+
+# DAY-2
 ## Objectif: 
-- Former un groupe de 4 personnes
+- [v] Former un groupe de 4 personnes
   - Un participant avec l'Oculus 
   - Un participant ayant déjà utilisé git dans son passé
   - Deux participants à talents diverse.
@@ -16,7 +18,7 @@
 - git commit -m "Hello Git"
 
 
-# Hier
+# DAY-1
 ## Objectif: 
 - Expérimenter la réalité virtuelle pour PC
 - Expérimenter la réalité virtuelle pour Mobile
