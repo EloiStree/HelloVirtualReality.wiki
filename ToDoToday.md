@@ -22,10 +22,10 @@
 ## Objectif: 
 - [x] ~~Former un groupe de 4 personnes~~
   - [x] ~~Un participant avec l'Oculus~~
-  - [x]  Un participant ayant déjà utilisé git dans son passé
-  - [x]  Deux participants à talents diverse.
-- [x]  Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)
-- [x]  Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes
+  - [x]  ~~Un participant ayant déjà utilisé git dans son passé~~
+  - [x]  ~~Deux participants à talents diverse~~
+- [x]  ~~Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)~~
+- [x]  ~~Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes~~
 - []  En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.
 - []  Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))
 - []  git commit -m "Hello Git"
@@ -33,10 +33,10 @@
 
 # DAY-1
 ## Objectif: 
-- [x] Expérimenter la réalité virtuelle pour PC
-- [x] Expérimenter la réalité virtuelle pour Mobile
-- [x] Expérimenter le vidéo pour le cinéma 360
-- [x] S'assurer tout le monde à eu le temps de tester la réalité virtuelle
+- [x] ~~Expérimenter la réalité virtuelle pour PC~~
+- [x] ~~Expérimenter la réalité virtuelle pour Mobile~~
+- [x] ~~Expérimenter le vidéo pour le cinéma 360~~
+- [x] ~~S'assurer tout le monde à eu le temps de tester la réalité virtuelle~~
 - [ ] S'assurer d'avoir un base sur l'historique de la vague actuelle
 - [ ] Apprendre à créer du contenu dans la réalité virtuelle.
 
