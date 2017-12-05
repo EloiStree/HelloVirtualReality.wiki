@@ -17,6 +17,12 @@
 - Demandé: les trucs et astuces pour le Unity Inpsector 
 - Demandé: l'utilisation des Quaternions et rotations dans Unity
 
+Post-mortem:
+- Préparer un scène pour travailler en groupe avec Git (Plus de résultat face à la difficulté de l'outil).
+- Il y eu beaucoup de pertes de fichiers dû à des bugs et des incompréhensions. 
+- Les serveurs GitHub et/ou le réseau ont du mal avec les push/pull constants d'un classe de 14 personnes.
+
+
 
 
 ----------------------------------------
