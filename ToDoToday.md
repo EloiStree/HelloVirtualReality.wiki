@@ -1,7 +1,7 @@
 
 
 # J-1: The Challenge
-![](http://m.memegen.com/tswty9.jpg)
+![](http://m.memegen.com/tswty9.jpg)     
 Be prepared !
 
 # Que faisons nous aujourd'hui
