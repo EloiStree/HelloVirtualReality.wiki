@@ -5,15 +5,15 @@
 # Que faisons nous aujourd'hui
 
 ## Objectif:
-- Créez un jeu utilisant toutes les touches de l'Oculus Touch
-- Importez les assets des membres de votre équipe depuis
+- ~~Créez un jeu utilisant toutes les touches de l'Oculus Touch~~
+- ~~Importez les assets des membres de votre équipe depuis~~
   - [Tilt Brush](https://www.tiltbrush.com/) (Voir [Tilt 2 unity](https://github.com/googlevr/tilt-brush-toolkit))
-  - [Block](https://vr.google.com/blocks/)
-  - [Medium](https://www.oculus.com/medium/) 
-- Prenez le temps de faire le tutoriel suivant en équipe: [Git Guide](http://rogerdudler.github.io/git-guide/) (Voir [plus](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004))
-- créez une répertoire sur GitHub pour la classe
+  - ~~[Block](https://vr.google.com/blocks/)~~
+  - ~~[Medium](https://www.oculus.com/medium/)~~ 
+- ~~Prenez le temps de faire le tutoriel suivant en équipe: [Git Guide](http://rogerdudler.github.io/git-guide/) (Voir [plus](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004))~~ 
+- ~~créez une répertoire sur GitHub pour la classe~~ 
 - Créez un projet commun avec les assets créé précédemments.
-- Apprendre à installer et découvrir VRTK
+- ~~ Apprendre à installer et découvrir VRTK~~ 
 
 
 
