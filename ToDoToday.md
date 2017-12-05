@@ -18,9 +18,10 @@
 - Demandé: l'utilisation des Quaternions et rotations dans Unity
 
 Post-mortem:
-- Préparer un scène pour travailler en groupe avec Git (Plus de résultat face à la difficulté de l'outil).
+- Travailler en groupe de 14 sur Git est possible mais cela demande une meilleur organisation créer un constate sur la puissance de l'outil face à ça difficulté de prise en main.
 - Il y eu beaucoup de pertes de fichiers dû à des bugs et des incompréhensions. 
 - Les serveurs GitHub et/ou le réseau ont du mal avec les push/pull constants d'un classe de 14 personnes.
+- L'importation d'asset créé avec la réalité virtuelle est un cours de 3 heures dû à la loi de Pi.
 
 
 
