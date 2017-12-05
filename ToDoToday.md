@@ -1,9 +1,20 @@
 
 
-
+# J-2: The Challenge
+ Hmouaauuaouaauahahhaha  !
+![](http://m.memegen.com/tswty9.jpg)
 
 # Que faisons nous aujourd'hui
 
+## Objectif:
+- Demandé: les trucs et astuces pour le Unity Inpsector 
+- Demandé: l'utilisation des Quaternions et rotations dans Unity
+- L'importation des Assets créé précédemment.
+- Création d'une application Android pour mettre en valeur vos assets
+- Création d'une skybox 360 de vos projets
+- Q&A et histoire de la VR
+
+# Day-3
 ## Objectif:
 - ~~Créez un jeu utilisant toutes les touches de l'Oculus Touch~~
 - ~~Importez les assets des membres de votre équipe depuis~~
@@ -14,8 +25,6 @@
 - ~~créez une répertoire sur GitHub pour la classe~~ 
 - Créez un projet commun avec les assets créé précédemments.
 - ~~Apprendre à installer et découvrir VRTK~~ 
-- Demandé: les trucs et astuces pour le Unity Inpsector 
-- Demandé: l'utilisation des Quaternions et rotations dans Unity
 
 Post-mortem:
 - Travailler en groupe de 14 sur Git est possible mais cela demande une meilleur organisation créer un constate sur la puissance de l'outil face à ça difficulté de prise en main.
