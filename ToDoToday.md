@@ -1,8 +1,8 @@
 
 
-# J-2: The Challenge
- Hmouaauuaouaauahahhaha  !
+# J-1: The Challenge
 ![](http://m.memegen.com/tswty9.jpg)
+Be prepared !
 
 # Que faisons nous aujourd'hui
 
