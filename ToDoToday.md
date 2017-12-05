@@ -1,8 +1,8 @@
 
 
 # J-1: The Challenge
-![](http://m.memegen.com/tswty9.jpg)     
-Be prepared !
+[![](http://m.memegen.com/tswty9.jpg)](https://youtu.be/IBHL_-biMrQ?t=142)     
+[Be prepared !](https://youtu.be/IBHL_-biMrQ?t=142)
 
 # Que faisons nous aujourd'hui
 
