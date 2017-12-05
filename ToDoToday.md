@@ -13,6 +13,7 @@
 - Prenez le temps de faire le tutoriel suivant en équipe: [Git Guide](http://rogerdudler.github.io/git-guide/) (Voir [plus](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004))
 - créez une répertoire sur GitHub pour la classe
 - Créez un projet commun avec les assets créé précédemments.
+- Apprendre à installer et découvrir VRTK
 
 
 
