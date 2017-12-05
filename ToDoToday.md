@@ -14,7 +14,8 @@
 - ~~créez une répertoire sur GitHub pour la classe~~ 
 - Créez un projet commun avec les assets créé précédemments.
 - ~~Apprendre à installer et découvrir VRTK~~ 
-- Bonus: Truc et astuces pour le Unity Inpsector 
+- Demandé: les trucs et astuces pour le Unity Inpsector 
+- Demandé: l'utilisation des Quaternions et rotations dans Unity
 
 
 
