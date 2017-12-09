@@ -12,6 +12,15 @@ _La liste ne contient que des entreprises avec qui j'ai eu l’occasion de discu
 - [Big Bad Wolf](http://www.bigbadwolf.be/en/)
 - [DragonSlide](http://dragonslide.com/site/en/welcome/)
 - [Sonic Ville](http://www.sonicville.be/)
+- 
+Emakina - Belgium
+invr.space - Germany
+Immersio - Belgium
+Nozon - Belgium
+Nirli - Belgium
+Softkinetic - Belgium & USA
+T-Groep - Belgium
+The Fridge - Belgium
 
 ### Arcade
 - [Livescope](http://www.livescope.be/en/)
