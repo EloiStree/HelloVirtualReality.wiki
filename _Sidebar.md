@@ -6,7 +6,7 @@ _Liens temporaires au workshop actuelle_
 - [Shared Code](https://codeshare.io/HelloVirtualReality)
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 ### Challenges
-- [Pocket Viewer](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ProcketViewer)
+- [Pocket Viewer](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/PocketViewer)
 
 ----------------------------
 # Menu
