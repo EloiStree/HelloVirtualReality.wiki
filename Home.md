@@ -31,7 +31,7 @@ Ce n'est pas le travail qui manque 👍
 
 
 ## Plan de cours
-Vous pouvez retrouvez le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives).
+Vous pouvez retrouver le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives).
 
 ### Virtual reality is amazing !
 [![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/VRIsAwesome.PNG?raw=true)](https://www.facebook.com/vrscout/videos/1043822639006090/)
