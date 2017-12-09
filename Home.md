@@ -78,7 +78,7 @@ N'oubliez pas que le but est de fournir des modules basiques pour les participan
 ![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)
 
 ## #RTFM & #LMGTFY
-Bien que je serais votre humble servant durant ce cours.     
+Bien que je suis votre humble servant durant ce cours.     
 N'oubliez pas que je ne suis pas le savoir ultime. Loin de là.   
 Deux notions sont donc très important #RTFM & #LMGTFY   
 
