@@ -24,7 +24,7 @@ Post-mortem:
 - Travailler en groupe de 14 sur Git est possible mais cela demande une meilleur organisation pour créer un constate sur la puissance de l'outil face à ça difficulté de prise en main.
 - Il y eu beaucoup de pertes de fichiers dû à des bugs et des incompréhensions. 
 - Les serveurs GitHub et/ou le réseau ont du mal avec les push/pull constants d'un classe de 14 personnes.
-- L'importation d'asset créé avec la réalité virtuelle est un cours de 3 heures dû à la loi de Pi.
+- L'importation d'asset créé avec la réalité virtuelle est un cours de 3-6 heures dû à la loi de Pi.
 
 
 
