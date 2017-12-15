@@ -1,10 +1,3 @@
-
-
-# J-1: The Challenge
-
-
-https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ProcketViewer
-
 # Que faisons nous aujourd'hui
 
 ## Objectif:
