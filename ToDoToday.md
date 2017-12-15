@@ -1,10 +1,10 @@
 # Que faisons nous aujourd'hui
 
 ## Objectif:
-- Demandé: les trucs et astuces pour le Unity Inpsector 
-- Demandé: l'utilisation des Quaternions et rotations dans Unity
-- L'importation des Assets créé précédemment.
-- Création d'une application Android pour mettre en valeur vos assets
+- ~~Demandé: les trucs et astuces pour le Unity Inpsector~~ 
+- ~~Demandé: l'utilisation des Quaternions et rotations dans Unity~~
+- ~~L'importation des Assets créé précédemment.~~
+- ~~Création d'une application Android~~ pour mettre en valeur vos assets
 - Création d'une skybox 360 de vos projets
 - Q&A et histoire de la VR
 
@@ -24,7 +24,7 @@ Post-mortem:
 - Travailler en groupe de 14 sur Git est possible mais cela demande une meilleur organisation pour créer un constate sur la puissance de l'outil face à ça difficulté de prise en main.
 - Il y eu beaucoup de pertes de fichiers dû à des bugs et des incompréhensions. 
 - Les serveurs GitHub et/ou le réseau ont du mal avec les push/pull constants d'un classe de 14 personnes.
-- L'importation d'asset créé avec la réalité virtuelle est un cours de 3-6 heures dû à la loi de Pi.
+- L'importation d'asset créé avec la réalité virtuelle est un cours de 3-8 heures dû à la loi de Pi.
 
 
 
@@ -39,8 +39,8 @@ Post-mortem:
 - [x]  ~~Découvrir les possibilités de la VR à partir de [The Lab](http://store.steampowered.com/app/450390/The_Lab/)~~
 - [x]  ~~Créer un asset avec [Tilt Brush](https://www.tiltbrush.com/), [Block](https://vr.google.com/blocks/), [Medium](https://www.oculus.com/medium/) par personnes~~
 - [x] ~~En groupe, découvrir l'[Oculus API](https://developer.oculus.com/downloads/package/oculus-utilities-for-unity-5/)~~
-- [ ]  En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.
-- [ ]  Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))
+- [ ]  ~~En groupe découvrir [VRTK](https://www.assetstore.unity3d.com/en/#!/content/64131)([Manual](https://vrtoolkit.readme.io/docs)) dans Unity.~~
+- [ ]  ~~Initiation aux méthodes de base en [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004) (Voir [guide](http://rogerdudler.github.io/git-guide/))~~
 - [ ]  git commit -m "Hello Git"
 
 
@@ -50,8 +50,8 @@ Post-mortem:
 - [x] ~~Expérimenter la réalité virtuelle pour Mobile~~
 - [x] ~~Expérimenter le vidéo pour le cinéma 360~~
 - [x] ~~S'assurer tout le monde à eu le temps de tester la réalité virtuelle~~
-- [ ] S'assurer d'avoir un base sur l'historique de la vague actuelle
-- [ ] Apprendre à créer du contenu dans la réalité virtuelle.
+- [ ] ~~S'assurer d'avoir un base sur l'historique de la vague actuelle~~
+- [ ] ~~Apprendre à créer du contenu dans la réalité virtuelle.~~
 
 ## Matériel à disposition
 - Trois Oculus
