@@ -3,8 +3,7 @@ _Liens temporaires au workshop actuelle_
 - [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)     
 => [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
 - [To know](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QTR%230001)
-- [Shared Code](https://codeshare.io/HelloVirtualReality)
-- [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
+- [Shared Code](https://codeshare.io/HelloVirtualReality)   
 ### Challenges
 - [Pocket Viewer](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/PocketViewer)
 
@@ -39,12 +38,14 @@ _Liens temporaires au workshop actuelle_
 
 # Extra
 
+- [__Workshop Participants__](Participants)
 - [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
 - [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
 - [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
 - [Who am I ?](http://jams.center/eloistree/)
 - [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
 - [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
+- [Students Registration](https://goo.gl/forms/jokceCGHYPCvnsz42)  
 
 ## Exercices
 - [Créer un app Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237001)
@@ -64,6 +65,7 @@ _Liens temporaires au workshop actuelle_
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
+
 
 ---------------------------
 - [Jobs](Jobs)
