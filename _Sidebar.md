@@ -1,13 +1,4 @@
-## TechnoBel
-_Liens temporaires au workshop actuelle_
-- [Objectives](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives)     
-=> [**To Do Today**](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ToDoToday) <=
-- [To know](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QTR%230001)
-- [Shared Code](https://codeshare.io/HelloVirtualReality)   
-### Challenges
-- [Pocket Viewer](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/PocketViewer)
 
-----------------------------
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Quick Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QuickAccess)
