@@ -19,6 +19,7 @@
 - 12 Mini Homido<sup>(1)</sup> + Samsung S6
 - 4 Oculus Rift
 - [Backpack MSI](http://vr.msi.com/Backpacks/vrone)<sup>(1)</sup> + [Mixed Reality Headset](https://www.amazon.com/gp/product/B077MF8TQ7/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)<sup>(1)</sup>
+- Oculus [DK1](https://www.youtube.com/watch?v=Fvw1tD_wAaU) & [DK2](https://www.youtube.com/watch?v=lv4rq34-md0)
 
 
 (1)_"Apporté par moi, soyez prudent avec le matériel"_
