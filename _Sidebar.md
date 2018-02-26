@@ -4,7 +4,7 @@ _Liens temporaires au workshop_
 - [ToDoTOday](ToDoToday)
   - [1: 26 Février](2018_02_26_ToDoToday)
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
-## Links
+## Participants
 - [__Workshop Participants__](Participants)
 - [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 
