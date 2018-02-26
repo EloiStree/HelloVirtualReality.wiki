@@ -1,3 +1,28 @@
+## Objectifs
+"Rechercher, expérimenter et apprendre les concepts de design en réalité virtuel mis en place par les pionniers de la réalité virtuelle."
+- Histoire de la VR
+- Différencier les casques 
+- Différencier la réalité augmentée, virtuelle et mixte
+
+## Planning
+27 Février: _"Never explain what is VR ! Show it._
+28 Février: _Why VR design is important?_
+1 Mars: _Level Design with Painting tool in VR_
+2 Mars: _When someone work for the community: VRTK_
+6 Mars: _Learn to write-up about VR Design_
+7 Mars: _Future of Virtual Reality_
+
+
+
+### Matériel à disposition
+- 12 Gear VR + Samsung S6
+- 12 Mini Homido + Samsung S6
+- 4 Oculus Rift
+- (1)[Backpack MSI](http://vr.msi.com/Backpacks/vrone) + [Mixed Reality Headset](https://www.amazon.com/gp/product/B077MF8TQ7/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+
+
+
+--------- Previous ---------
 # Atelier VR
 ## Description
 Le secteur du jeu vidéo à le vent en poupe ! Ce nouvel essor que connaissent les jeux vidéo, nous le devons entre autres à la multiplication des supports et des usages qui se veulent tantôt ludiques tantôt pédagogiques. La réalité virtuelle apporte par ailleurs son lot de changements et d'innovations qui contribuent eux aussi à la croissance du marché. La formation Atelier découverte VR de 19 jours vous permettra de vous initier au développement de jeux vidéo en réalité virtuelle ainsi que de découvrir le moteur de jeux Unity 3D.        
