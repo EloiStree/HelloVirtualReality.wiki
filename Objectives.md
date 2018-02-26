@@ -11,7 +11,7 @@
 - [ ] 28 Février: _Waves of the Virtual reality_
 - [ ] 1 Mars: _Level Design with Painting tool in VR._
 - [ ] 2 Mars: _When someone work for the community: VRTK._
-- [ ] 6 Mars: _Learn to write-up about VR Design._
+- [ ] 6 Mars: _Groupe write-up about VR Design._
 - [ ] 7 Mars: _Future of Virtual Reality._
 
 ### Matériel à disposition
