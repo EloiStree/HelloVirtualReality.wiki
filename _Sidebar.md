@@ -1,3 +1,8 @@
+# TechnoBel
+_Liens temporaires au workshop_
+- [Objectives](Objectives)     
+- [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
+
 
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
