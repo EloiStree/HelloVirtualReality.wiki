@@ -1,5 +1,6 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
 - Laboratory: [Oculus](https://www.oculus.com/experiences/rift/1217155751659625/) - [Steam VR](http://store.steampowered.com/app/450390/The_Lab/) - [Cardboard](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en) - [NVIDIA](http://store.steampowered.com/app/468700/NVIDIA_VR_Funhouse/)
 - AR Pass Through Camera: [Gear VR](https://www.youtube.com/watch?v=YBdejVp8A1U) - [Reality Hacker](https://play.google.com/store/apps/details?id=com.visor.visionhacker&hl=en)
 - Some Games: [Let's Play](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Let's-Play) - [Quick Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QuickAccess)
