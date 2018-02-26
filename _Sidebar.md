@@ -3,10 +3,18 @@ _Liens temporaires au workshop_
 - [Objectives](Objectives)     
 - [ToDoTOday](ToDoToday)
   - [1: 26 Février](2018_02_26_ToDoToday)
-- [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
+## Links
+- [__Workshop Participants__](Participants)
+- [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 
 ## Organized by
+
+
+[![](https://www.technobel.be/img/logo_technobel_web.png)](https://www.technobel.be/) 
+     
+-         
+[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)  
 
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
