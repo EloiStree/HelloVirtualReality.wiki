@@ -19,7 +19,6 @@ _Liens temporaires au workshop_
 
 ## Organized by
 
-
 [![](https://www.technobel.be/img/logo_technobel_web.png)](https://www.technobel.be/)           
 [![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)     
 
@@ -77,6 +76,8 @@ _Liens temporaires au workshop_
 - [Unity](https://docs.unity3d.com/Manual/index.html)
 - [Unity VR](https://docs.unity3d.com/Manual/VirtualReality.html)
 - [VRTK](https://vrtoolkit.readme.io/docs)
+# Work in progress
+- [Works reminder](Draft0001)
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
