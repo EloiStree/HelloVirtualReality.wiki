@@ -1,8 +1,8 @@
 # TechnoBel
 _Liens temporaires au workshop_
 - [Objectives](Objectives)     
-- [ToDoTOday](ToDoToday)
-  - [1: 26 Février](2018_02_26_ToDoToday)
+- [To Do Today](ToDoToday)
+  - ~~[1: 26 Février](2018_02_26_ToDoToday)~~
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 ## Participants
 - [__Workshop Participants__](Participants)
