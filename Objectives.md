@@ -16,10 +16,10 @@
 
 ### Matériel à disposition
 - 12 Gear VR + Samsung S6
-- 12 Mini Homido + Samsung S6
+- (1)12 Mini Homido + Samsung S6
 - 4 Oculus Rift
 - (1)[Backpack MSI](http://vr.msi.com/Backpacks/vrone) + [Mixed Reality Headset](https://www.amazon.com/gp/product/B077MF8TQ7/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
-
+(1)_"Apporté par moi, soyez prudent avec le matériel"_
 
 
 ------------------------------------------------------
