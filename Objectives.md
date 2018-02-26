@@ -5,12 +5,12 @@
 - Différencier la réalité augmentée, virtuelle et mixte
 
 ## Planning
-27 Février: _"Never explain what is VR ! Show it._
-28 Février: _Why VR design is important?_
-1 Mars: _Level Design with Painting tool in VR_
-2 Mars: _When someone work for the community: VRTK_
-6 Mars: _Learn to write-up about VR Design_
-7 Mars: _Future of Virtual Reality_
+- [] 27 Février: _"Never explain what is VR ! Show it._
+- [] 28 Février: _Why VR design is important?_
+- [] 1 Mars: _Level Design with Painting tool in VR_
+- [] 2 Mars: _When someone work for the community: VRTK_
+- [] 6 Mars: _Learn to write-up about VR Design_
+- [] 7 Mars: _Future of Virtual Reality_
 
 
 
