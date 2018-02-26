@@ -8,11 +8,11 @@
 
 ## Planning
 - [ ] 27 Février: _"Never explain what is VR ! Show it._
-- [ ] 28 Février: _Why VR design is important?_
-- [ ] 1 Mars: _Level Design with Painting tool in VR_
-- [ ] 2 Mars: _When someone work for the community: VRTK_
-- [ ] 6 Mars: _Learn to write-up about VR Design_
-- [ ] 7 Mars: _Future of Virtual Reality_
+- [ ] 28 Février: _Waves of the Virtual reality_
+- [ ] 1 Mars: _Level Design with Painting tool in VR._
+- [ ] 2 Mars: _When someone work for the community: VRTK._
+- [ ] 6 Mars: _Learn to write-up about VR Design._
+- [ ] 7 Mars: _Future of Virtual Reality._
 
 ### Matériel à disposition
 - 12 Gear VR + Samsung S6
