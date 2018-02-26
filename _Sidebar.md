@@ -11,10 +11,8 @@ _Liens temporaires au workshop_
 ## Organized by
 
 
-[![](https://www.technobel.be/img/logo_technobel_web.png)](https://www.technobel.be/) 
-     
--         
-[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)  
+[![](https://www.technobel.be/img/logo_technobel_web.png)](https://www.technobel.be/)           
+[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)     
 
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
