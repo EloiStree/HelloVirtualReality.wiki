@@ -1,2 +1,2 @@
 # Group write-up about VR Design.
-_Explorer les design appliqué à la réalité virtuelle créer par les pionnier maintenant sur le store._
+_Explorer les design appliqués à la réalité virtuelle créés par la communauté maintenant sur le store._
