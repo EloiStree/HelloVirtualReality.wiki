@@ -1,4 +1,4 @@
-# Initiation VR, Ciney
+# Initiation VR, Ciney, Novembre 2017
 
 ## Objectif:
 - ~~Demandé: les trucs et astuces pour le Unity Inpsector~~ 
