@@ -1,1 +1,1 @@
-# "Never explain what is VR ! Show it.
+# Never explain what is VR ! Show it.
