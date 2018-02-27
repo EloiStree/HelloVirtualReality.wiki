@@ -1,1 +1,2 @@
 # Level Design with Painting tool in VR.
+_La réalité virtuelle est maintenant assez mure que pour permettre de dessiner en réalité virtuelle. Mais elle permet aussi de prototyper les design des niveaux d'un jeu en équipe_
