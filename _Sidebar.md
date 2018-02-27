@@ -8,7 +8,6 @@ _Liens temporaires au workshop_
   - ~~[4: 2 Février](2018_03_02_ToDoToday)~~
   - ~~[5: 6 Février](2018_03_06_ToDoToday)~~
   - ~~[6: 7 Février](2018_03_07_ToDoToday)~~
-
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 - [Course Discord](https://discord.gg/mwmZM)
 ## Participants
