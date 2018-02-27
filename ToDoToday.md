@@ -1,5 +1,8 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+
+-> [Niveau général](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0) <-
+
 ![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
 - Laboratory: 
   - [Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/) 
@@ -15,6 +18,8 @@
 - [Course Discord](https://discord.gg/mwmZM)
 - [Registration](https://goo.gl/forms/jokceCGHYPCvnsz42)
 - [Discord of JamsCenter](https://discord.gg/U4PpdEj)
+
+- [Niveau de la classe](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit?usp=sharing)
 
 Check list:
  - Est enregistré sur la liste ?
