@@ -76,8 +76,6 @@ _Liens temporaires au workshop_
 - [Unity](https://docs.unity3d.com/Manual/index.html)
 - [Unity VR](https://docs.unity3d.com/Manual/VirtualReality.html)
 - [VRTK](https://vrtoolkit.readme.io/docs)
-# Work in progress
-- [Works reminder](Draft0001)
 
 # Bug & Report 
 - [Issues](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues) 
