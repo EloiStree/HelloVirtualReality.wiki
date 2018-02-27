@@ -5,7 +5,7 @@
   - [Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/) 
   - [Steam VR/ The Lab](http://store.steampowered.com/app/450390/The_Lab/) 
   - [Cardboard / The Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)     
-  - [NVIDIA](http://store.steampowered.com/app/468700/NVIDIA_VR_Funhouse/)
+  - [NVIDIA / Fun House](http://store.steampowered.com/app/468700/NVIDIA_VR_Funhouse/)
 - AR Pass Through Camera: 
   - [Gear VR](https://www.youtube.com/watch?v=YBdejVp8A1U) 
   - [Reality Hacker](https://play.google.com/store/apps/details?id=com.visor.visionhacker&hl=en)
