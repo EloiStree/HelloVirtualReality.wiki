@@ -7,4 +7,5 @@
 - [360 Playlist](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238007)
 - [VR Design Wiki](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
 - Slack
+- [Registration]()
 
