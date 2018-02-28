@@ -33,3 +33,6 @@
 
 ### Addition
 - [Infra red Oculus](https://youtu.be/iyc-2ujbmxQ)
+
+### Annonce
+[Blending Game Jam](http://jam.bbug.be/)
