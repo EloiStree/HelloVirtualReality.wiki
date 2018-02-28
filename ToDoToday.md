@@ -21,8 +21,8 @@
 - [Sketch Fab](http://steamcommunity.com/app/551370/)
 - [King Spray](http://store.steampowered.com/app/471660/Kingspray_Graffiti_VR/)
 - [Block](https://vr.google.com/blocks/) 
-- [Quill](https://www.quill.com/)
-- [Painting Jam](https://github.com/JamsCenter/PaintingJam/wiki/WriteUp)
+- [Quill](https://www.quill.com/)       
+[Painting Jam](https://github.com/JamsCenter/PaintingJam/wiki/WriteUp)
 
 
 ### VR Design
