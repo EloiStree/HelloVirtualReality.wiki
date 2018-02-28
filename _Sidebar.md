@@ -2,7 +2,7 @@
 _Liens temporaires au workshop_
 - [Objectives](Objectives)     
 - [To Do Today](ToDoToday)
-  - ~~[1: 27 Février](2018_02_27_ToDoToday)~~
+  - [1: 27 Février](2018_02_27_ToDoToday)
   - ~~[2: 28 Février](2018_02_28_ToDoToday)~~
   - ~~[3: 1 Février](2018_03_01_ToDoToday)~~
   - ~~[4: 2 Février](2018_03_02_ToDoToday)~~
