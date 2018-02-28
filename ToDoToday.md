@@ -7,12 +7,13 @@
   - [Arcade](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit?usp=sharing)
   - [Cardboard vs Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003) [(Slide)](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit#slide=id.p)
 - [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
-- [Install use OBS](https://obsproject.com/)
 
-- [Wiki]()
-  - Create GitHub account
-  - [Registration](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0)
-  - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
+
+### VR Design Wiki
+- [Create GitHub account](https://github.com/)
+- [Registration](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0)
+- [Install use OBS](https://obsproject.com/)
+- [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
 
 ### VR Design
 - [Search](https://www.youtube.com/results?search_query=vr+design+ux)
