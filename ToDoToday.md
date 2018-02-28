@@ -16,12 +16,13 @@
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
 
 ### Painting tool visit
-- [Tilt Brush]()
-- [Medium]()
-- [Sketch Fab]()
-- [King Spray]()
-- [Block]() 
-- [Quill]()
+- [Tilt Brush](http://steamcommunity.com/app/327140/)
+- [Medium](https://www.oculus.com/medium/)
+- [Sketch Fab](http://steamcommunity.com/app/551370/)
+- [King Spray](http://store.steampowered.com/app/471660/Kingspray_Graffiti_VR/)
+- [Block](https://vr.google.com/blocks/) 
+- [Quill](https://www.quill.com/)
+- [Painting Jam](https://github.com/JamsCenter/PaintingJam/wiki/WriteUp)
 
 
 ### VR Design
