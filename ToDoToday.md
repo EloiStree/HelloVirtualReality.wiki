@@ -1,6 +1,6 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
-
+- Register Gear VR ID
 - [Intro cours](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Histoire VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
   - [Intro](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit#slide=id.g191ad27d25_3_10)
