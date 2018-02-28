@@ -5,7 +5,16 @@
 - [Histoire VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
   - [Intro](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit#slide=id.g191ad27d25_3_10)
   - [Arcade](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit?usp=sharing)
-  - [Cardboard vs Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003)
+  - [Cardboard vs Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003) [(Slide)](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit#slide=id.p)
 - [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
 - [Install use OBS](https://obsproject.com/)
-- [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
+
+- [Wiki]()
+  - Create GitHub account
+  - [Registration](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0)
+  - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
+
+### VR Design
+- [Search](https://www.youtube.com/results?search_query=vr+design+ux)
+- [VR Design 2D/3D](https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa)
+- [Mike Alger](https://www.youtube.com/channel/UCdnvAn8YIcUs0XfUNiHKz0A) / [VR Interface](https://youtu.be/id86HeV-Vb8)
