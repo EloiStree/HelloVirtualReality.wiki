@@ -15,7 +15,20 @@
 - [Install use OBS](https://obsproject.com/)
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
 
+### Painting tool visit
+- [Tilt Brush]()
+- [Medium]()
+- [Sketch Fab]()
+- [King Spray]()
+- [Block]() 
+- [Quill]()
+
+
 ### VR Design
 - [Search](https://www.youtube.com/results?search_query=vr+design+ux)
 - [VR Design 2D/3D](https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa)
 - [Mike Alger](https://www.youtube.com/channel/UCdnvAn8YIcUs0XfUNiHKz0A) / [VR Interface](https://youtu.be/id86HeV-Vb8)
+
+
+### Addition
+- [Infra red Oculus](https://youtu.be/iyc-2ujbmxQ)
