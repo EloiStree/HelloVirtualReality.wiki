@@ -1,2 +1,18 @@
-# Level Design with Painting tool in VR.
-_La réalité virtuelle est maintenant assez mure que pour permettre de dessiner en réalité virtuelle. Mais elle permet aussi de prototyper les design des niveaux d'un jeu en équipe_
+# Que faisons-nous aujourd'hui
+## Objectifs
+"Premier découvert de Unity et de son interface"
+
+- Inteferce
+- Préférence
+  - Keys Binding
+  - Play mode color
+- InputManager (QUERTY to AZERTY)
+- Animation & Animator
+- Standard Package Unity
+  - Character Controler
+- Structure de dossier et nomenclature 
+- Empty point 
+  - > Component
+  - > Renderer 
+  - > Material
+  - > Shader
