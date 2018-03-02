@@ -25,6 +25,13 @@
 - Ballon
   - Physics Material: Donner du rebonds
   - Destroy(time): Donner une durée de vie 
+- Donner du rebond au ballon
+
+- Build for Android
+  - Bundler Identifier
+- Build for VR
+  - XR Setting
+#### Nice to have
 - Score
   - OnTriggerEnter
     - Tag
@@ -34,11 +41,6 @@
     - Police de Character
     - Couleur
     - String.Format()
-
-- Donner du rebond au ballon
-
-#### Nice to hvae
-
 - Menu redémarrage
 
 
