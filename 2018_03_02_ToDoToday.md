@@ -25,6 +25,16 @@
 - Ballon
   - Physics Material: Donner du rebonds
   - Destroy(time): Donner une durée de vie 
+- Score
+  - OnTriggerEnter
+    - Tag
+    - ScriptTag
+    - Layers / LayerMask
+  - Affichage
+    - Police de Character
+    - Couleur
+    - String.Format()
+
 - Donner du rebond au ballon
 
 #### Nice to hvae
