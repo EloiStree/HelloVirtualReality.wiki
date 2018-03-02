@@ -5,7 +5,6 @@
 
 - Core Game Play
 - Lean
-
 - Build Android application
 - Build Cardboard application
 - Build Gear VR application
