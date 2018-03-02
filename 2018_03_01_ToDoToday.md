@@ -12,7 +12,7 @@
   - Character Controler
 - Structure de dossier et nomenclature 
 - Empty point 
-  - > Component
-  - > Renderer 
-  - > Material
+  - Component
+  - Renderer 
+  - Material
   - > Shader
