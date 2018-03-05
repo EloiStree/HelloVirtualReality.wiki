@@ -5,7 +5,7 @@ _Liens temporaires au workshop_
   - [1: 27 Février](2018_02_27_ToDoToday)
   - [2: 28 Février](2018_02_28_ToDoToday)
   - [3: 1 Mars](2018_03_01_ToDoToday)
-  - ~~[4: 2 Mars](2018_03_02_ToDoToday)~~
+  - [4: 2 Mars](2018_03_02_ToDoToday)
   - ~~[5: 6 Mars](2018_03_06_ToDoToday)~~
   - ~~[6: 7 Mars](2018_03_07_ToDoToday)~~
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
