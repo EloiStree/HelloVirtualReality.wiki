@@ -1,4 +1,7 @@
 # Que faisons-nous aujourd'hui
+## Objectif de la semaine
+- [C# Learning](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
+
 ## Objectifs
 
 - Créer/avoir un [LinkedIn](https://be.linkedin.com/)
