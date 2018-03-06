@@ -3,7 +3,7 @@
 - [Minimum à savoir en C#](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
 - [Platinium Rift 2](https://www.codingame.com/multiplayer/bot-programming/platinum-rift-episode-2)
   - [IDE](https://www.codingame.com/ide/puzzle/platinum-rift-episode-2)
-- [Wiki Git: Learn by Playing](https://github.com/JamsCenter/2018_03_04_LearnByPlaying/wiki/)
+- Learn by Playing: [Wiki](https://github.com/JamsCenter/2018_03_04_LearnByPlaying/wiki/)
 
 ## Objectifs
 
