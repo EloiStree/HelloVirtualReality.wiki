@@ -1,4 +1,21 @@
 # Que faisons-nous aujourd'hui
+## Objectifs
+- Portez le jeu de basket sur Cardboard
+- Portez le jeu de basket sur Gear VR
+- Portez le jeu de basket sur Oculus
+- [Essayez d'avoir l'Oculus Start pack](https://developer.oculus.com/oculus-start-form/)
+
+### C# 
+- Delegate & Unity Event
+- Class et Variable Générique
+- Attribute Unity
+- "C'est quoi la différence entre (GameObject) MaClass et MaClass as (GamObject)?"
+- "C'est quoi un Destructeur ?"
+- "C'est quoi un garbage collector ?"
+
+
+----------------------------------------
+# Que faisons-nous aujourd'hui
 ## Objectif de la semaine
 - [Minimum à savoir en C#](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
 - [Platinium Rift 2](https://www.codingame.com/multiplayer/bot-programming/platinum-rift-episode-2)
