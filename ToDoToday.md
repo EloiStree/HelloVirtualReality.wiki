@@ -1,8 +1,9 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - Portez le jeu de basket sur Cardboard & Android store
+  - [Google SDK](https://docs.unity3d.com/Manual/VRDevices-GoogleVR.html)
 - Portez le jeu de basket sur Gear VR 
- - [OSig](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
+  - [OSig](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
 - [Essayez d'avoir l'Oculus Start pack](https://developer.oculus.com/oculus-start-form/)
 
 ### C# 
