@@ -1,8 +1,6 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
-- Portez le jeu de basket sur Cardboard
-- Portez le jeu de basket sur Gear VR
-- Portez le jeu de basket sur Oculus
+- Portez le jeu de basket sur Cardboard & Android store
 - [Essayez d'avoir l'Oculus Start pack](https://developer.oculus.com/oculus-start-form/)
 
 ### C# 
