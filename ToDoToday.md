@@ -52,7 +52,6 @@
 - ~~Asset store~~
 - ~~Standard Asset TPS~~ 
 - Challenge: ["Unity is so easy !"](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/M%237035)
-
 - Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
 - Create Level from a [Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) 
 
