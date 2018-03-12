@@ -6,6 +6,7 @@
 - Récapitulatif de Git pour Unity
 - [Unity Certification Introduction](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
   - [Progression de la classe](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
+- [Undo Last Week](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/2018_03_02_Week_ToDoToday)
 
 # Que faisons-nous aujourd'hui
 ## Objectifs
