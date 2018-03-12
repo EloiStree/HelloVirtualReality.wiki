@@ -52,9 +52,7 @@
 - ~~Asset store~~
 - ~~Standard Asset TPS~~ 
 - Challenge: ["Unity is so easy !"](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/M%237035)
-- Découvrir Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
-  - [Hello ProBuilder](https://www.youtube.com/playlist?list=PLFAQMlaJo92IR-Ys8wboRO1B378TtIyYA)
-  - [Tutorials Playlist](https://www.youtube.com/watch?v=Xn8YPCnnoDc&list=PLrJfHfcFkLM-b6_N-musBp4MFaEnxpF6y)
+
 - Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
 - Create Level from a [Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) 
 
@@ -72,6 +70,7 @@
   - Tutorials
     - [In 2 minutes](https://youtu.be/a8JOk8nuK0k)
     - [Quick Tuto](https://www.youtube.com/watch?v=f2ia28kSiLs)
+    - [Playlist](https://www.youtube.com/watch?v=Xn8YPCnnoDc&list=PLrJfHfcFkLM-b6_N-musBp4MFaEnxpF6y)
     - [Doom !](https://www.youtube.com/watch?v=f2ia28kSiLs)
 - [Vous avez 1 heure ;)](https://youtu.be/j0UfK2evqiU)
 
