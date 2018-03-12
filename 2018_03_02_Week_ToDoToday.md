@@ -3,9 +3,9 @@
 ![](http://infowebster.com/wp-content/uploads/2017/12/basketball_betting061417-1.jpg)
 
 
-- Core Game Play
+- ~~Core Game Play~~
 - Lean
-- Build Android application
+- ~~Build Android application~~
 - Build Cardboard application
 - Build Gear VR application
   - OSig File 
@@ -27,9 +27,9 @@
   - Destroy(time): Donner une durée de vie 
 
 
-- Build for Android
-  - Bundler Identifier
-- Build for VR
+- ~~Build for Android~~
+  - ~~Bundler Identifier~~
+- ~~Build for VR~~
   - XR Setting
 #### Nice to have
 - Score
@@ -45,11 +45,11 @@
 
 
 ### Ajouté
-- [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)
-- [Screen.width](https://docs.unity3d.com/ScriptReference/Screen-width.html)
+- ~~[Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)~~
+- ~~[Screen.width](https://docs.unity3d.com/ScriptReference/Screen-width.html)~~
 
 ### Download
-[Basket Ball Terrain model](https://poly.google.com/view/85FpUr2fHkH)
+~~[Basket Ball Terrain model](https://poly.google.com/view/85FpUr2fHkH)~~
 
 
 
