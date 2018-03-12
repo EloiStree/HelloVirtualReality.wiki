@@ -26,5 +26,5 @@
   - [Horizontal Layout](https://docs.unity3d.com/560/Documentation/Manual/script-HorizontalLayoutGroup.html)
 - [Créer un menu simple](https://youtu.be/8Z1rWm4B9eY)
 - [Créer un menu complexe](https://www.youtube.com/watch?v=54of3yxrEGI)
-- [Curved VR Canvas](https://assetstore.unity.com/packages/tools/gui/curved-ui-vr-ready-solution-to-bend-warp-your-canvas-53258)
+- [Curved VR Canvas](https://assetstore.unity.com/packages/tools/gui/curved-ui-vr-ready-solution-to-bend-warp-your-canvas-53258)([Live Demo](https://youtu.be/MISGNXYWcrQ), [360 Video](https://www.youtube.com/watch?v=POLjK1sM9KY))
 
