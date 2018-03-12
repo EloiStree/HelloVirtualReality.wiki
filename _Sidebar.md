@@ -3,10 +3,7 @@ _Liens temporaires au workshop_
 - [Objectives](Objectives)     
 - [To Do Today](ToDoToday)
   - [Week 1](2018_03_02_Week_ToDoToday)
-  - ~~[5: 6 Mars](2018_03_06_ToDoToday)~~
-  - ~~[6: 7 Mars](2018_03_07_ToDoToday)~~
-  - ~~[5: 8 Mars](2018_03_08_ToDoToday)~~
-  - ~~[6: 9 Mars](2018_03_09_ToDoToday)~~
+  - [Week 2](2018_03_13_Week_ToDoToday)
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 - [Course Discord](https://discord.gg/mwmZM)
 ## Participants
