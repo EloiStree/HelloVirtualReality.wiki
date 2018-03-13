@@ -1,6 +1,6 @@
 # Week Objectifs
 ## Blending Game Jam
-![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)
+[![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
 - Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
 - Oculus API 
 - Récapitulatif de Git pour Unity
