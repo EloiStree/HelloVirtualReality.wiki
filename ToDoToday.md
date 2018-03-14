@@ -1,6 +1,7 @@
 # Week Objectifs
 ## Blending Game Jam
 [![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
+[![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
 - Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
 - Oculus API 
 - Récapitulatif de Git pour Unity
