@@ -1,4 +1,15 @@
-# Week Objectifs
+# Que faisons-nous cette semaine
+## Blending Game Jam
+[![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
+[![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
+- Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
+- Oculus API 
+- Récapitulatif de Git pour Unity
+- [Unity Certification Introduction](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
+  - [Progression de la classe](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
+- [Undo Last Week](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/2018_03_02_Week_ToDoToday)
+
+# Que faisons-nous aujourd'hui
 ## Objectifs
 [![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
 - [GitHub](https://github.com/)
@@ -11,17 +22,7 @@
 
 
 
-## Blending Game Jam
-[![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
-[![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
-- Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
-- Oculus API 
-- Récapitulatif de Git pour Unity
-- [Unity Certification Introduction](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
-  - [Progression de la classe](https://docs.google.com/spreadsheets/d/1GB4TnVCccOn1ylBTqO3xDXtcyu_NRvX44sAz_b-MerI/edit?usp=sharing)
-- [Undo Last Week](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/2018_03_02_Week_ToDoToday)
-
-# Que faisons-nous aujourd'hui
+# Day 2
 ## Objectifs
 - Utiliser Git pour le project MIA;
   - Rassembler les Git du groupe
