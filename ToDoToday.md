@@ -2,6 +2,7 @@
 ## Blending Game Jam
 [![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
 [![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
+- [TMP: Students info](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit?usp=sharing)
 - Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
 - Oculus API 
 - Récapitulatif de Git pour Unity
