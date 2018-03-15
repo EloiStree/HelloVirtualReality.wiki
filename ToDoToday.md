@@ -20,7 +20,11 @@
   - [Openclass](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)
   - [My ref](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
 - Afficher les dossiers cachées / .Git
-
+- A voir:
+  - Commit / Stage
+  - Pull / Fetch
+  - Push
+  - Conflit
 
 # Day 2
 ## Objectifs
