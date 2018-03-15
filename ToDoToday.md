@@ -4,7 +4,6 @@
 - [GitHub](https://github.com/)
 - [GitHub Desktop](https://desktop.github.com/)
 - [Source Tree](https://www.sourcetreeapp.com/)
-- [Git Guide](http://rogerdudler.github.io/git-guide/)
 - Course
   - [Guide](http://rogerdudler.github.io/git-guide/)
   - [Openclass](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)
