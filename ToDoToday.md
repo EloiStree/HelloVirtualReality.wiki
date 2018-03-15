@@ -19,7 +19,7 @@
   - [Guide](http://rogerdudler.github.io/git-guide/)
   - [Openclass](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)
   - [My ref](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
-
+- Afficher les dossiers cachées / .Git
 
 
 # Day 2
