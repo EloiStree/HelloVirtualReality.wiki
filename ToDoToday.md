@@ -1,4 +1,13 @@
 # Week Objectifs
+## Objectifs
+[![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
+- [GitHub](https://github.com/)
+- [GitHub Desktop](https://desktop.github.com/)
+- [Source Tree](https://www.sourcetreeapp.com/)
+- [Git Guide](http://rogerdudler.github.io/git-guide/)
+
+
+
 ## Blending Game Jam
 [![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
 [![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
