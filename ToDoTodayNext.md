@@ -1,7 +1,9 @@
 
 -----------------------
-## Next / CheckUp
+## Asked / CheckUp
+- Comment Unity choisit quelle scène exécuté ?
 
+## Next / CheckUp
 - Texture vs Sprite vs Image
 - UV Map (Texture, Normal, Height) vs [Vertex Color](https://forum.unity.com/threads/standard-shader-with-vertex-colors.316529/)
 - Découvrir [Amplify Shader](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) | [Shader Toy](https://www.shadertoy.com/)
