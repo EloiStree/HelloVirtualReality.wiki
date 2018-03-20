@@ -10,9 +10,10 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
 [![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
-- Explorer l'outil VRTK
+- [Explorer l'outil VRTK](https://assetstore.unity.com/packages/tools/vrtk-virtual-reality-toolkit-vr-toolkit-64131)
 - Appliquer VRTK à un projet existant en groupe:
   - Bowling
   - Space Ship
   - Billard 
   - Basket Ball 
+- Learn to scope to the minimum (Lean)
