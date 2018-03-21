@@ -9,6 +9,26 @@
 
 # Que faisons-nous aujourd'hui
 ## Objectifs
+[![](https://camo.githubusercontent.com/e4f43b432c4e3660fdebc38c483bec68e8df0cfb/687474703a2f2f696d672e796f75747562652e636f6d2f76692f3962487a5444494a585f512f6d617872657364656661756c742e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014/_edit)
+- [Programmer and Design for the win](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
+  - Debug.DrawRay()
+  - Debug.DrawLine()
+  - [UnityEvent<T>](https://docs.unity3d.com/ScriptReference/Events.UnityEvent_1.html) ([Display them](https://answers.unity.com/questions/843388/how-to-expose-unityevent-in-editor.html))
+  - OnValidate()
+  - OnReset()
+  - [AddComponentMenu](https://youtu.be/pVCLfAkaBCc)
+  - HeaderAttribute 
+  - HelpURLAttribute 
+  - RangeAttribute 
+  - RequireComponent 
+  - SerializeField 
+  - TextAreaAttribute 
+  - TooltipAttribute 
+  - MenuItem 
+  - 
+
+# Day 1
+## Objectifs
  [Explorer l'outil VRTK](https://assetstore.unity.com/packages/tools/vrtk-virtual-reality-toolkit-vr-toolkit-64131)
 - Appliquer VRTK à un projet existant en groupe:
   - Bowling
