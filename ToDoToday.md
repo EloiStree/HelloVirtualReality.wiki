@@ -9,7 +9,7 @@
 
 # Que faisons-nous aujourd'hui
 ## Objectifs
-[![](https://camo.githubusercontent.com/e4f43b432c4e3660fdebc38c483bec68e8df0cfb/687474703a2f2f696d672e796f75747562652e636f6d2f76692f3962487a5444494a585f512f6d617872657364656661756c742e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014/_edit)
+[![](https://camo.githubusercontent.com/e4f43b432c4e3660fdebc38c483bec68e8df0cfb/687474703a2f2f696d672e796f75747562652e636f6d2f76692f3962487a5444494a585f512f6d617872657364656661756c742e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014/)
 - [Programmer and Design for the win](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
   - Debug.DrawRay()
   - Debug.DrawLine()
@@ -25,7 +25,7 @@
   - TextAreaAttribute 
   - TooltipAttribute 
   - MenuItem 
-  - 
+  - [...](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014/)
 
 # Day 1
 ## Objectifs
