@@ -8,6 +8,15 @@
 
 
 # Que faisons-nous aujourd'hui
+## Objectifs 
+- [https://developer.vuforia.com/](Vuforia Dev)  ([SDK](https://developer.vuforia.com/downloads/sdk))
+- Create a [licence](https://developer.vuforia.com/targetmanager/licenseManager/licenseListing)
+- Create some [targets](https://developer.vuforia.com/targetmanager/project/deviceTargetListing)
+
+- Code: [Core Samples](https://assetstore.unity.com/packages/templates/packs/vuforia-core-samples-99026) - [Vuforia AR/VR](https://assetstore.unity.com/packages/templates/packs/vuforia-ar-vr-sample-101547)
+
+
+# Day2
 ## Objectifs
 [![](https://camo.githubusercontent.com/e4f43b432c4e3660fdebc38c483bec68e8df0cfb/687474703a2f2f696d672e796f75747562652e636f6d2f76692f3962487a5444494a585f512f6d617872657364656661756c742e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014/)
 - [Programmer and Design for the win](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
