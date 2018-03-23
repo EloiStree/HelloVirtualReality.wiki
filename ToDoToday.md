@@ -9,7 +9,7 @@
 
 # Que faisons-nous aujourd'hui
 ## Objectifs 
-- [https://developer.vuforia.com/](Vuforia Dev)  ([SDK](https://developer.vuforia.com/downloads/sdk))
+- [Vuforia Dev](https://developer.vuforia.com/)  ([SDK](https://developer.vuforia.com/downloads/sdk))
 - Create a [licence](https://developer.vuforia.com/targetmanager/licenseManager/licenseListing)
 - Create some [targets](https://developer.vuforia.com/targetmanager/project/deviceTargetListing)
 
