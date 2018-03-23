@@ -15,6 +15,7 @@
 - Code: [Core Samples](https://assetstore.unity.com/packages/templates/packs/vuforia-core-samples-99026) - [Vuforia AR/VR](https://assetstore.unity.com/packages/templates/packs/vuforia-ar-vr-sample-101547)
 - [Pass Throught VR](https://library.vuforia.com/articles/Solution/Integrating-Cardboard-to-the-ARVR-Sample)
 - Add: [Virtual/Augmented reality](https://www.youtube.com/watch?v=4BzGfY6OuZY) - [Mixed reality Vuforia](https://www.youtube.com/watch?v=RdDAjgfj_Yw)
+- Exemple: [AR DECK](https://github.com/JamsCenter/2017_12_29_DeckAR)
 
 
 # Day2
