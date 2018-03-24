@@ -9,6 +9,9 @@
 
 # Que faisons-nous aujourd'hui
 ## Objectifs 
+-
+# Day 3
+## Objectifs 
 - [Vuforia Dev](https://developer.vuforia.com/)  ([SDK](https://developer.vuforia.com/downloads/sdk))
 - Create a [licence](https://developer.vuforia.com/targetmanager/licenseManager/licenseListing)
 - Create some [targets](https://developer.vuforia.com/targetmanager/project/deviceTargetListing)
