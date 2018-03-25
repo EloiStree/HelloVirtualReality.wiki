@@ -1,3 +1,8 @@
+/!\ Interruption pour cause d'étouffement. /!\
+(Preprise par Quentin de Little Big Monkey:
+- Créer une application Gear VR
+- Créer un path pour le jeu de basket
+
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - Portez le jeu de basket sur Cardboard & Android store
