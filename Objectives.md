@@ -1,4 +1,5 @@
-## Objectifs
+
+## Objectifs: Game Design VR
 "Rechercher, expérimenter et apprendre les concepts de design en réalité virtuel mis en place par les pionniers de la réalité virtuelle."
 - Histoire de la VR
 - Différencier les casques 
