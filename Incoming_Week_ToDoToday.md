@@ -24,10 +24,10 @@ Optimisation, débogage et publication du jeu
 - State Machine
 - Photon
 - Optimisation
- - Pool Design
- - Occulusion Culling
- - LOD
- - GPU Instancing
+  - Pool Design
+  - Occulusion Culling
+  - LOD
+  - GPU Instancing
 - Unity Editor Curve
 - Publish on the store
 
