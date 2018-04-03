@@ -18,3 +18,17 @@ Optimisation, débogage et publication du jeu
 - Unity Editor
 - Particles System
 - UNet
+
+ 
+- Jeu L'asymétrie
+- Audio Mixer
+- Nav Mesh Agent
+- Collab
+- State Machine
+- Photon
+- Optimisation
+ - Pool Design
+ - Occulusion Culling
+ - LOD
+ - GPU Instancing
+
