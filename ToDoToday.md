@@ -8,7 +8,7 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 - [Inverse Kinematics](#)
   - [Kyle](https://assetstore.unity.com/packages/3d/characters/robots/space-robot-kyle-4696) 
   - [Final IK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290)
-  - [Echo Areana](https://youtu.be/13osPjInXUw)
+  - [Echo Arena](https://youtu.be/13osPjInXUw)
 
 # Que faisons-nous aujourd'hui
 ## Objectifs:
