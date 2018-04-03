@@ -31,4 +31,5 @@ Optimisation, débogage et publication du jeu
  - Occulusion Culling
  - LOD
  - GPU Instancing
+- Unity Editor Curve
 
