@@ -17,9 +17,6 @@ Optimisation, débogage et publication du jeu
 - Snippet
 - Unity Editor
 - Particles System
-- UNet
-
- 
 - Jeu L'asymétrie
 - Audio Mixer
 - Nav Mesh Agent
