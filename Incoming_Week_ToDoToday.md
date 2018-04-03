@@ -32,4 +32,5 @@ Optimisation, débogage et publication du jeu
  - LOD
  - GPU Instancing
 - Unity Editor Curve
+- Publish on the store
 
