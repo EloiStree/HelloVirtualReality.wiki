@@ -1,18 +1,18 @@
-# Week 5
+## Week 5
 Gérer les mains et le corp du joueur
 
-# Week 6
+## Week 6
 Créer un jeu en réseaux
 
-# Week 7-8
+## Week 7-8
 Créer un jeu asymétrique
 
-# Week 9-10
+## Week 9-10
 Atelier de Création d'un jeu en groupe
-# Week 11-12
+## Week 11-12
 Optimisation débogage et publication du jeu
 
-# To see soon
+# To see when we can
 - Rotation
 - Snippet
 - Unity Editor
