@@ -11,8 +11,10 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 # Que faisons-nous aujourd'hui
 ## Objectifs:
 ### Jouer avec les détections physiques
-- [Physics.RayCast(https://docs.unity3d.com/ScriptReference/Physics.Raycast.html)]() / [All()](https://docs.unity3d.com/ScriptReference/Physics.RaycastAll.html)
-- [Physics.SphereCast(https://docs.unity3d.com/ScriptReference/Physics.SphereCast.html)](), [Physics.BoxCast()](https://docs.unity3d.com/ScriptReference/Physics.BoxCast.html) (https://docs.unity3d.com/ScriptReference/Physics.BoxCast.html)
+- [Physics.RayCast()](https://docs.unity3d.com/ScriptReference/Physics.Raycast.html)
+- [Physics.RayCastAll()](https://docs.unity3d.com/ScriptReference/Physics.RaycastAll.html)
+- [Physics.SphereCast()](https://docs.unity3d.com/ScriptReference/Physics.SphereCast.html)
+- [Physics.BoxCast()](https://docs.unity3d.com/ScriptReference/Physics.BoxCast.html) 
 - [GraphicsRaycaster](https://docs.unity3d.com/ScriptReference/UI.GraphicRaycaster.Raycast.html)
 - [Physics.OverlapSphere()](https://docs.unity3d.com/ScriptReference/Physics.OverlapSphere.html)
 - [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
