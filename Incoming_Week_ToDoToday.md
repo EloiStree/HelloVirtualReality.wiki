@@ -10,7 +10,7 @@ Créer un jeu asymétrique
 ## Week 9-10
 Atelier de Création d'un jeu en groupe
 ## Week 11-12
-Optimisation débogage et publication du jeu
+Optimisation, débogage et publication du jeu
 
 # To see when we can
 - Rotation
