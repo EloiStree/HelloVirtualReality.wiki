@@ -34,7 +34,7 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
   - [Transform.LookAt](https://docs.unity3d.com/ScriptReference/Transform.LookAt.html)
   - [TransfomrPoint](https://docs.unity3d.com/ScriptReference/Transform.TransformPoint.html)
   - [Transform.InverseTransformDirection](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)
-  - [Transform.InverseTransformPoint](Transform.InverseTransformPoint) 
+  - [Transform.InverseTransformPoint](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html) 
 - Quaternion != Commutatif
 - Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
