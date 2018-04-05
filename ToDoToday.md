@@ -39,6 +39,9 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 - Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
 
+# Question
+- After work: Blender ?
+
 
 # Day 1
 ## Objectifs:
