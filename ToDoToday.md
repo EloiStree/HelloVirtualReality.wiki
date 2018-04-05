@@ -39,7 +39,14 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 - Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
 
-# Question
+### Need
+- Tool to draw point positions throw time
+- Tool to draw rotation Cartesian coordinate system 
+- Gizmo
+- Script from rotation A to rotation B
+- 
+
+### Question
 - After work: Blender ?
 
 
