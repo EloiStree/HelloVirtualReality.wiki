@@ -44,7 +44,7 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 - Tool to draw rotation Cartesian coordinate system 
 - Gizmo
 - Script from rotation A to rotation B
-- 
+
 
 ### Question
 - After work: Blender ?
