@@ -10,7 +10,37 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
   - [Final IK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290)
   - [Echo Arena](https://youtu.be/13osPjInXUw)
 
+
 # Que faisons-nous aujourd'hui
+## Objectifs:
+- Rotation
+   - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
+   - [Euler & Gimbal Lock](https://www.youtube.com/watch?v=zc8b2Jo7mno)
+   - [Quaternion](https://www.youtube.com/watch?v=3BR8tK-LuB0)
+- Quaternion Utility
+   - [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion-identity.html)
+   - [Euler()](https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html)
+   - [Angle()](https://docs.unity3d.com/ScriptReference/Quaternion.Angle.html)
+   - [Dot()](https://docs.unity3d.com/ScriptReference/Quaternion.Dot.html)
+   - [FromToRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.FromToRotation.html)
+   - [Lerp()](https://docs.unity3d.com/ScriptReference/Quaternion.Lerp.html)
+   - [Inverse()](https://docs.unity3d.com/ScriptReference/Quaternion.Inverse.html)
+   - [LookRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.LookRotation.html)
+- Classic
+  - Transform.Rotate()
+  - Transform.forward
+  - [Quaternion * DirectionVector](https://answers.unity.com/questions/186252/multiply-quaternion-by-vector.html) 
+- Transform Utility
+  - [Transform.LookAt](https://docs.unity3d.com/ScriptReference/Transform.LookAt.html)
+  - [TransfomrPoint](https://docs.unity3d.com/ScriptReference/Transform.TransformPoint.html)
+  - [Transform.InverseTransformDirection](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)
+  - [Transform.InverseTransformPoint](Transform.InverseTransformPoint) 
+- Quaternion != Commutatif
+- Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
+- Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
+
+
+# Day 1
 ## Objectifs:
 ### Jouer avec les détections physiques
 - [Physics.RayCast()](https://docs.unity3d.com/ScriptReference/Physics.Raycast.html)
