@@ -45,6 +45,9 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
 - Gizmo
 - Script from rotation A to rotation B
 
+### Added
+- Vector3.ProjectOnPlane
+
 
 ### Question
 - After work: Blender ?
