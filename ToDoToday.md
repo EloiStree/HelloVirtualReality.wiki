@@ -3,8 +3,7 @@
 ![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)        
 Exemple: [Artery Battle VR](https://gitlab.com/JamsCenter/2018_01_23_ArteryBattleVR)      
 Manuals: [NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransform.html)- [Shoot Bullet in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting) - [Network.Spawning()](https://docs.unity3d.com/ScriptReference/Networking.NetworkServer.Spawn.html)
- 
-Demo: [Simple Button Example](https://github.com/JamsCenter/2017_01_23_SimpleButtonGame)       
+      
 - [NetworkManager](https://docs.unity3d.com/ScriptReference/Networking.NetworkManager.html) , [NetworkManagerHUD](https://docs.unity3d.com/ScriptReference/Networking.NetworkManagerHUD.html), [NetworkIdentity](https://docs.unity3d.com/ScriptReference/Networking.NetworkIdentity.html)
 - [SyncVar](https://docs.unity3d.com/ScriptReference/Networking.SyncVarAttribute.html), [hook](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/networking-player-health)
 - [UNet Action](https://docs.unity3d.com/Manual/UNetActions.html)
