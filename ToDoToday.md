@@ -9,6 +9,7 @@ Manuals: [NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransfo
 - [UNet Action](https://docs.unity3d.com/Manual/UNetActions.html)
   - [ClientRPC](https://docs.unity3d.com/ScriptReference/Networking.ClientRpcAttribute.html), [Command](https://docs.unity3d.com/ScriptReference/Networking.CommandAttribute.html)
   - [isServer](https://docs.unity3d.com/ScriptReference/Network-isServer.html), [isLocalPlayer](https://docs.unity3d.com/ScriptReference/Networking.NetworkBehaviour-isLocalPlayer.html)
+- [Lobby Scene](https://youtu.be/jklWlm5v21k)
 
 
 
