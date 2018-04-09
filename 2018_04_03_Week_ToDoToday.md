@@ -11,8 +11,14 @@ Apprendre à gérer les mains, le corps et la tête d'un joueur en VR d'un mani�
   - [Final IK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290)
   - [Echo Arena](https://youtu.be/13osPjInXUw)
 
+# Day 3
+- Merge Cube VR
+- Virutal reality & Augmented reality merge with Vuforia
+- Finish the two game of the fire truck jam
+- Publish the basketball game of Stephane
 
-# Que faisons-nous aujourd'hui
+
+# Day 2
 ## Objectifs:
 - Rotation
    - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
