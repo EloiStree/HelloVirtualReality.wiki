@@ -35,4 +35,19 @@ void CmdFire() {/*Excuted on client from client*/}
 
 NetworkServer.Spawn(bullet); // Spawn a prefab defined for network at start     
 
- 
+
+# Exercice
+- Créez un scène Unity en vue FPS avec UNET (Un simple modèle qui bouge)
+  - [NetworkManager](https://docs.unity3d.com/ScriptReference/Networking.NetworkManager.html)
+  - [NetworkManagerHUD](https://docs.unity3d.com/ScriptReference/Networking.NetworkManagerHUD.html)
+  - [NetworkIdentity](https://docs.unity3d.com/ScriptReference/Networking.NetworkIdentity.html)
+- Ajouter un cube qui instancie des balles. attacher le à la caméra du joueur
+  - [Shoot Bullet in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting)
+- Créer un script qui reconnait si vous êtes sur Oculus, Gear VR ou sans casque
+  - Créer un comportement de déplacement différent en fonction du casque
+- créer un script qui synchronise la position de la main du joueurs à travers le réseaux
+- Créer un scène de [Lobby](https://youtu.be/jklWlm5v21k) pour jouer à travers le web
+
+
+
+
