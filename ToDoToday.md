@@ -41,7 +41,7 @@ NetworkServer.Spawn(bullet); // Spawn a prefab defined for network at start
   - [NetworkManager](https://docs.unity3d.com/ScriptReference/Networking.NetworkManager.html)
   - [NetworkManagerHUD](https://docs.unity3d.com/ScriptReference/Networking.NetworkManagerHUD.html)
   - [NetworkIdentity](https://docs.unity3d.com/ScriptReference/Networking.NetworkIdentity.html)
-- Ajouter un cube qui instancie des balles. attacher le à la caméra du joueur
+- Ajouter un cube qui instancie des balles. Attacher le cube à la caméra du joueur
   - [Shoot Bullet in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting)
 - Créer un script qui reconnait si vous êtes sur Oculus, Gear VR ou sans casque
   - Créer un comportement de déplacement différent en fonction du casque
