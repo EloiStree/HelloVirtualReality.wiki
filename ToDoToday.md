@@ -51,3 +51,9 @@ NetworkServer.Spawn(bullet); // Spawn a prefab defined for network at start
 
 
 
+
+# To Do
+Ask for a Oculus Go to make an application with it:
+[https://developer.oculus.com/oculus-start/](https://developer.oculus.com/oculus-start/)
+
+
