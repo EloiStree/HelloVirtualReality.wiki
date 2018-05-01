@@ -19,6 +19,7 @@
 - Valider les hypthèses le plus rapidement possible.
 - [Fit Market reminder](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing)
 ## Pain
+![](https://maykan.files.wordpress.com/2009/12/pyramide_maslow.gif)
 - Counter Strike = Besoin de se sentir excellent à quelque chose
 - League of Legend = Besoin de se sentir talenteux
 - Flappy Bird = Besoin de faire partie de la masse
@@ -26,6 +27,8 @@
 - Fortnite = Besoin de reconnaissance
 - Star Wars BG2 = Besoin de "nostalgie"
 - Overwatch = Besoin de connaitre des courts moments de gloire
+- Jeu mobile = Faire passer le temps dans une situation mortellement ennuyeuse.
+
 
 ## Value Canvas
 ![Img Value Canvas](https://www.creatlr.com/media/workshops/canvas_img/bb04a27aee4942bd872ee947808eaa1b.png)
