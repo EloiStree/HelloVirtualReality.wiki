@@ -1,5 +1,6 @@
 # Que faisons-nous aujourd'hui
-"Pain" de la journée: 90% des jeunes startups échouent car elle créer sans savoir pour qui et pourquoi.
+1. _"90% des jeunes startups échouent car elles créent sans savoir pour qui et pourquoi."_
+2. _"85% of your financial success is due to your personality and ability to communicate, negotiate and lead. Shockingly, only 15% is due to technical knowledge."_
 
 ## Objectifs
 ### Principale
