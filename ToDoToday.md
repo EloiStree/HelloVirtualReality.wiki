@@ -4,13 +4,13 @@
 
 ## Objectifs
 ### Principale
-- [ ] Valider les groupes selon une peine
+- [x] Valider les groupes selon une peine
 ### Secondaire
-- [ ] Comprendre ce qu'est le terme "Market Fit"
-- [ ] Comprendre la phrase "No Pain, No gain"
-- [ ] Expérimenter le Pain-tonnary ou le Pain-Storming
-- [ ] Définir les future "startup" ou freelance de la classe
-- [ ] Définir une peine par startup
+- [v] Comprendre ce qu'est le terme "Market Fit"
+- [v] Comprendre la phrase "No Pain, No gain"
+- [x] Expérimenter le Pain-tonnary ou le Pain-Storming
+- [v] Définir les future "startup" ou freelance de la classe
+- [v] Définir une peine par startup
 
 
 # Que faisons-nous ce mois-ci
