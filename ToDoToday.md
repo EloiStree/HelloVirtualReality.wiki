@@ -1,4 +1,8 @@
 # Que faisons-nous aujourd'hui
+- [Check if you are not falling in a trap](https://docs.google.com/spreadsheets/d/1LDyeLgpXnsiMx80BRE7fnmUQvLpZSe8PShb7kyCYCbo/edit#gid=0)
+- [Build to ship](https://www.youtube.com/watch?v=JWbVDfMgdyg&t=258s)
+
+
 1. _"90% des jeunes startups échouent car elles créent sans savoir pour qui et pourquoi."_
 2. _"85% of your financial success is due to your personality and ability to communicate, negotiate and lead. Shockingly, only 15% is due to technical knowledge."_
 
