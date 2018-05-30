@@ -7,7 +7,7 @@
   - Une vidéo de 30 secondes de votre pitch
   - GCD actuelle au propre de votre projet
 
-- Êtes vous éligible pour un investissement ?
+- [Êtes vous éligible pour un investissement ?](https://docs.google.com/spreadsheets/d/1YFGMJScmG5vjuMotQSdKte2xGrosAn7uwVHnDCjlrq0/edit?usp=sharing)
 
   
  
