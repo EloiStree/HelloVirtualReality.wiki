@@ -1,4 +1,37 @@
 # Que faisons-nous aujourd'hui
+- Observer des inconnus jouer à votre jeu (11-12H)
+  - Discuter avec eux du projet
+- Pitcher votre jeu
+  - Quatre photos représentatives de votre projet
+  - Une vidéo de 30 secondes de votre jeu / application
+  - Une vidéo de 30 secondes de votre pitch
+  - GCD actuelle au propre de votre projet
+
+- Êtes vous éligible pour un investissement ?
+
+  
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------
+
+
 - [Check if you are not falling in a trap](https://docs.google.com/spreadsheets/d/1LDyeLgpXnsiMx80BRE7fnmUQvLpZSe8PShb7kyCYCbo/edit#gid=0)
 - [Build to ship](https://www.youtube.com/watch?v=JWbVDfMgdyg&t=258s)
 
