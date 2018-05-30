@@ -9,6 +9,7 @@
 
 - [Êtes vous éligible pour un investissement ?](https://docs.google.com/spreadsheets/d/1YFGMJScmG5vjuMotQSdKte2xGrosAn7uwVHnDCjlrq0/edit?usp=sharing)
 
+[![](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)
   
  
 
