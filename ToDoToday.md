@@ -18,8 +18,8 @@
 - 15 juin: Charte graphique et photo du proto
 - 22 juin: Vidéo du projet
 - 28 juin: Alpha du projet
-- 4 juillet: Deathline & présentation officiel aux jury
-_/!\ Mini présentation vidéo chaque semaine publier en ligne /!\_ 
+- 4 juillet: Deathline & présentation officiel aux jury         
+_/!\ Mini présentation vidéo chaque semaine publier en ligne /!\_
 
 
 
