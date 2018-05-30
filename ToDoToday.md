@@ -41,16 +41,6 @@
 1. _"90% des jeunes startups échouent car elles créent sans savoir pour qui et pourquoi."_
 2. _"85% of your financial success is due to your personality and ability to communicate, negotiate and lead. Shockingly, only 15% is due to technical knowledge."_
 
-## Objectifs
-### Principale
-- [x] Valider les groupes selon une peine
-### Secondaire
-- [v] Comprendre ce qu'est le terme "Market Fit"
-- [v] Comprendre la phrase "No Pain, No gain"
-- [x] Expérimenter le Pain-tonnary ou le Pain-Storming
-- [v] Définir les future "startup" ou freelance de la classe
-- [v] Définir une peine par startup
-
 
 # Que faisons-nous ce mois-ci
 ## Objectifs
