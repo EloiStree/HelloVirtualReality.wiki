@@ -15,10 +15,11 @@
 ## Milestone Play-Zone
 - 1 juin: Expliquer le concept du jeu 
 - 8 juin: Game Concept Document 
-- 15 juin: Charte graphique et photo du proto 15 juin
+- 15 juin: Charte graphique et photo du proto
 - 22 juin: Vidéo du projet
 - 28 juin: Alpha du projet
 - 4 juillet: Deathline & présentation officiel aux jury
+_/!\ Mini présentation vidéo chaque semaine publier en ligne /!\_ 
 
 
 
