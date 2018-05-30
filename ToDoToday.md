@@ -12,6 +12,13 @@
 [![](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)
   
  
+## Milestone Play-Zone
+- 1 juin: Expliquer le concept du jeu 
+- 8 juin: Game Concept Document 
+- 15 juin: Charte graphique et photo du proto 15 juin
+- 22 juin: Vidéo du projet
+- 28 juin: Alpha du projet
+- 4 juillet: Deathline & présentation officiel aux jury
 
 
 
