@@ -62,7 +62,7 @@ _Liens temporaires au workshop_
 - [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
 - [Bouillons](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bouillons) 
 - [Students Registration](https://goo.gl/forms/jokceCGHYPCvnsz42)  
-
+- [Cool VR video](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/CoolVideo)
 ## Exercices
 - [Créer un app Cardboard](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237001)
 - [Créer un app GearVR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%237002)
