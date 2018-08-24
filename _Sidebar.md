@@ -9,6 +9,7 @@ _Liens temporaires au workshop_
   - [Week 4](2018_03_27_Week_ToDoToday)
   - [Week 5](2018_04_03_Week_ToDoToday)
   - [Incoming](Incoming_Week_ToDoToday)
+  - [All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/2017_12_30_AllToDoToday)  
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 - [Course Discord](https://discord.gg/U4PpdEj)
