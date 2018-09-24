@@ -12,7 +12,7 @@ Avez-vous déjà rêver:
 - de ralentir le temps? 
 - voir l'univers?
 
-Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, expériences et applications pour la réalité virtuelle !  Car avec la réalité virtuelle tous ces rêves deviennent possible !
+Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, d'expériences et d'applications pour la réalité virtuelle !  Car avec la réalité virtuelle tous ces rêves deviennent possible !
 
 ### Il y a 10 catégories de personnes...
 _Celle-qui croit aveuglément en la réalité virtuelle et puis les autres ^^_      
