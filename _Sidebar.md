@@ -1,11 +1,15 @@
 # TechnoBel
 _Liens temporaires au workshop_
 - [Objectives](Objectives)     
+- [The Only Rule](TheRule)
+- [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
+
+## Let's experiment stuffs
 - [To Do Today](ToDoToday)
   - [Day 1](2018_02_26_Week_ToDoToday)
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
-- [The Only Rule](TheRule)
-- [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
+
+
 ## Contacts
 - [Formateurs](Formateurs) ([Discord](https://discord.gg/K9jCgCf))
 - [__Participants__](Participants)
