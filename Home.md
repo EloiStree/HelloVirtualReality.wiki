@@ -71,7 +71,8 @@ Le répertoire a pour but d'évoluer au fur et à mesure des Workshops.
 C'est pour moi la raison principale de le réaliser via Git.   
 
 N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. L'objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
-![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)
+![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)    
+D'ailleur, si vous voulez m'offrir un bière un jour: http://patreon.com/eloistree
 
 ## #RTFM & #LMGTFY
 Bien que je suis votre humble servant durant ce cours.     
