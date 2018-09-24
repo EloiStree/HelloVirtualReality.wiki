@@ -5,7 +5,8 @@ _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - [Intro cours](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
-- [Objectives](Objectives)
+- [Objectifs](Objectives)
+- [Planning](Scheduling)
 - [Histoire VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
   - [Intro](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit#slide=id.g191ad27d25_3_10)
   - [Arcade](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit?usp=sharing)
