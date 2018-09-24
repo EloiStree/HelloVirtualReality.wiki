@@ -48,11 +48,6 @@ Ainsi que les codes d’exemples pour les ateliers.
 - [Exercises](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Exercises)
 - [RTFM](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/RTFM)
 
-### Module
-Les modules suivant sont les notions qu'il m'est important de vous apprendre pour vous permettre de créer correctement des applications de réalité virtuelle pour mobile. D'autres modules appelé "Bonus" sont présents. Ils parlent de sujets divers de la réalité virtuelle. N'hésitez pas à y jeter un coup d’œil.
-
-- [Modules à voir](https://trello.com/b/KMALyFAA)
-- [Index des modules](https://docs.google.com/spreadsheets/d/1i9dgsHQcxzIwCY9vQprOJRcqICNCLtRerT28ggzC1H4/edit?usp=sharing)
 
 ### Extra
 Vous pouvez trouver ici les hors pistes supplémentaires sur le cours. 
@@ -61,8 +56,6 @@ Une liste d'applications à tester, des exercices du webs, des challenges, des i
 - [Bonus](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Bonus/)
 - [Tear Down](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238002)
 - [Unity Tips & Tricks](https://github.com/JamsCenter/2AM/wiki/M%230003)
-- [Who am I ?](http://jams.center/eloistree/)
-- [How to record Gear VR](https://github.com/JamsCenter/2AM/wiki/M%230001)
 
 ### Un problème ?
 Si vous rencontrez un lien brisé, un problème technique ou un bug à corriger.    
@@ -77,7 +70,7 @@ Ce cours est ouvert à tous, je vous invite à y participer.
 Le répertoire a pour but d'évoluer au fur et à mesure des Workshops.   
 C'est pour moi la raison principale de le réaliser via Git.   
 
-N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
+N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. L'objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
 ![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)
 
 ## #RTFM & #LMGTFY
