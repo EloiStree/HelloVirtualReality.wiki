@@ -1,7 +1,7 @@
 # Objectives de formation
 ## Familiarisation avec le développement VR (Sep-Dec 2018)
 ### Objectifs: 
-What participant publicly subscribe for [2017](https://www.technobel.be/blog/technobel-formation-developpement-realite-virtuelle/) - [2018"](https://www.technobel.be/blog/formation-developpeur-game-vr/#more-1584)
+Ce pourquoi vous vous êtes inscrit officiellement [2017](https://www.technobel.be/blog/technobel-formation-developpement-realite-virtuelle/) - [2018](https://www.technobel.be/blog/formation-developpeur-game-vr/#more-1584)
 
 "L’objectif de cette formation permettra aux participants de découvrir les subtilités techniques propres au développement de jeux utilisant la réalité virtuelle." 
 - S’initier aux métiers du jeu vidéo
