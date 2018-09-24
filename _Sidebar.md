@@ -2,20 +2,12 @@
 _Liens temporaires au workshop_
 - [Objectives](Objectives)     
 - [To Do Today](ToDoToday)
-  - [Week 0](2018_02_26_Week_ToDoToday)
-  - [Week 1](2018_03_06_Week_ToDoToday)
-  - [Week 2](2018_03_13_Week_ToDoToday)
-  - [Week 3](2018_03_20_Week_ToDoToday)
-  - [Week 4](2018_03_27_Week_ToDoToday)
-  - [Week 5](2018_04_03_Week_ToDoToday)
-  - [Incoming](Incoming_Week_ToDoToday)
-  - [All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/2017_12_30_AllToDoToday)  
+  - [Day 1](2018_02_26_Week_ToDoToday)
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 - [Course Discord](https://discord.gg/U4PpdEj)
 ## Participants
 - [__Workshop Participants__](Participants)
-- [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 
 ## Project de group
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
