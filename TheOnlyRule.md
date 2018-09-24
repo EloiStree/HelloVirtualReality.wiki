@@ -7,5 +7,9 @@ Pour ne pas citer [Perceval le Gallois](https://youtu.be/RIoXVE5roYU?t=97)
 
 ## Pourquoi ?
 Donner cours n'est pas seulement une question de vivre financièrement de mes recherches. Sinon, je n'en donnerai pas. 
-C'est une philosophie de vie et une envie de faire avancer la réalité virtuelle en groupe.     
-Je ne forme pas d'étudiants mais de future collèges.
+C'est une philosophie de vie et une envie de faire avancer la réalité virtuelle en groupe. Je ne forme pas d'étudiants mais de future collèges.
+
+_"Un jeune aventureux qui voulait apprendre alla trouver un maitre pour devenir son apprenti.
+Après de maintes demandes, l'homme continua de refuser! Mais il ajouta: "Je perde jamais mon temps à enseigner mais si tu veux, je peux te laisser m'accompagner."_
+
+ 
