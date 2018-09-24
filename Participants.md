@@ -16,8 +16,9 @@ Vincent	 | Leroy  |  https://www.linkedin.com/in/vincent-leroy-138a63151/
 Sophia	 | Ayache  |  https://www.linkedin.com/in/ayache-sophia-370599141/
 Basile | 	Accarain  |  https://www.linkedin.com/in/basile-accarain-b136b614b/
 Taphael | 	kuban  |  https://www.linkedin.com/in/raphael-kuban-74b50514a/
-Kévin	 | Grellier   | https://www.linkedin.com/in/guillaume-migeot-97550114a/
+Guillaume | Migeot | https://www.linkedin.com/in/guillaume-migeot-97550114a/
 Julien |  Malengret  |  https://www.linkedin.com/in/julien-malengret-2a08a114b/
+
 
 ## Interface 3, Hello VR 2017 (August)
 First Name | Name | Linked In      
