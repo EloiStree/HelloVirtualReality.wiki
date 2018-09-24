@@ -6,9 +6,9 @@ _Liens temporaires au workshop_
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 - [PlayZone](https://www.technobel.be/emplois/innovations.php#playzone) & [MakerHub](https://www.technobel.be/emplois/innovations.php#makerhub)
 - [Course Discord](https://discord.gg/U4PpdEj)
-## Participants
-- [__Workshop Participants__](Participants)
-
+## Contacts
+- [Formateurs](Formateurs)([Discord](https://discord.gg/K9jCgCf))
+- [__Participants__](Participants)
 ## Project de group
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
 
