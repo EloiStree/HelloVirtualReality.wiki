@@ -20,7 +20,7 @@ Ce pourquoi vous vous êtes inscrit officiellement [2017](https://www.technobel.
 - Gestion de projet-gaming (2 jours)
 - Atelier PlayGround (25 jours)      
 ### Planning proposez par les formateurs
-
+Voir [Scheduling](Scheduling)
 
 
 ------------------------------------------------------
