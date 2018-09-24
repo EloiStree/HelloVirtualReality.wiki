@@ -1,4 +1,11 @@
 # Planning
+Formateur: 
+- Guillaume Bouckaert ([sU’s mysteries](https://twitter.com/g_bouckaert))
+- Dylan Dewalle & Jérémy Leclef ([Hellion Cat](https://hellioncat.com/en/))
+- Bastien Gorissen & Thomas Stassin ([Team Panoptic](http://panopticgame.com/))
+- Strée Eloi ([Jams.Center](http://patreon.com/eloistree))
+- Fabrice Daniel & Laurent Grumiaux ([Fishing Cactus](http://www.fishingcactus.com/))
+
 ## Week 1: What is a video game
 "Qu'est ce que le jeu vidéo? Et les étapes pour devenir créateur de jeu vidéo."     
 Donné par: Guillaume Bouckaert     
@@ -17,7 +24,7 @@ Donné par: Jérémy Leclef
 
 ## Week 5: Virtual reality for low processing market
 "Exploration de la réalité virtuelle pour les appareilles à puissance réduite."    
-Donné par: Jérémy Leclef     
+Donné par: Eloi Strée & Panoptique Team
 
 ## Week 6: Virtual reality with Oculus
 
@@ -34,6 +41,5 @@ Donné par: Jérémy Leclef
 ## Week 12: "Show Me wath you got!"
 
 ## Week 13-16: Workshop
-
 
 
