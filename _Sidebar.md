@@ -6,9 +6,9 @@ _Liens temporaires au workshop_
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 
 ## Contacts
-- [Formateurs](Formateurs)([Discord](https://discord.gg/K9jCgCf))
+- [Formateurs](Formateurs) ([Discord](https://discord.gg/K9jCgCf))
 - [__Participants__](Participants)
-- [Eloi Strée](https://discord.gg/U4PpdEj)
+- [Eloi Strée](https://www.facebook.com/streeeloi) ([Discord](https://discord.gg/U4PpdEj))
 
 ## Project de group
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
