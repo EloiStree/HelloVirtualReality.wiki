@@ -18,6 +18,7 @@ _Liens temporaires au workshop_
 
 ## Project de group
 - [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
+- [Cool Video](CoolVideo)
 
 ## Organized by
 
