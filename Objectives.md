@@ -10,7 +10,7 @@ Ce pourquoi vous vous êtes inscrit officiellement [2017](https://www.technobel.
 - Développer un jeu en réalité virtuelle
 - Trucs et astuces pour publier un jeu en réalité virtuelle
 
-### Planning Officiel
+### Planning d'annonce
 - Univers du jeu (2 jours)
 - Game design (3 jours)
 - Game design VR (6 jours)
@@ -19,7 +19,8 @@ Ce pourquoi vous vous êtes inscrit officiellement [2017](https://www.technobel.
 - Création d’un jeu sous Unity 3D (40 jours)
 - Gestion de projet-gaming (2 jours)
 - Atelier PlayGround (25 jours)      
-Sur le terrain [Planning des formateurs](Scheduling)     
+### Planning proposez par les formateurs
+
 
 
 ------------------------------------------------------
