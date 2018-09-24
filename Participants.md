@@ -43,7 +43,7 @@ First Name | Name | Linked In
 Pascal	 | Decock | 
 Nicolas | 	Hannecart | 
 Nathan | 	Demortier | 
-Gilles | 	pinchart | 
+Gilles | 	Pinchart | 
 Veronique | 	Maboge | 
 Aurélie | 	Flament | 
 Kevin	 | Grellier | 
