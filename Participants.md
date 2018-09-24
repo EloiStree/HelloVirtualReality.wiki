@@ -15,7 +15,7 @@ Renaud	 | Pierrard  |  https://www.linkedin.com/in/renaud-pierrard-73a518160/
 Vincent	 | Leroy  |  https://www.linkedin.com/in/vincent-leroy-138a63151/
 Sophia	 | Ayache  |  https://www.linkedin.com/in/ayache-sophia-370599141/
 Basile | 	Accarain  |  https://www.linkedin.com/in/basile-accarain-b136b614b/
-raphael | 	kuban  |  https://www.linkedin.com/in/raphael-kuban-74b50514a/
+Taphael | 	kuban  |  https://www.linkedin.com/in/raphael-kuban-74b50514a/
 Kévin	 | Grellier   | https://www.linkedin.com/in/guillaume-migeot-97550114a/
 Julien |  Malengret  |  https://www.linkedin.com/in/julien-malengret-2a08a114b/
 
