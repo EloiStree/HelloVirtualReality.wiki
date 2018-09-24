@@ -1,5 +1,4 @@
 # Current Participants
-[Registration](https://docs.google.com/forms/d/e/1FAIpQLSemDILdFMcAoNbr8uXEgxqUP5SPKuXKCJGN-ihOIfYsdkyNcA/viewform)
 
 ## TechnoBel, VR Developer 2018 (Q3)
 Name | LinkedIn | Portfolio      
@@ -20,4 +19,5 @@ raphael | 	kuban  |  https://www.linkedin.com/in/raphael-kuban-74b50514a/
 Kévin	 | Grellier   | https://www.linkedin.com/in/guillaume-migeot-97550114a/
 Julien |  Malengret  |  https://www.linkedin.com/in/julien-malengret-2a08a114b/
 
-
+# Register here
+[Registration](https://docs.google.com/forms/d/e/1FAIpQLSemDILdFMcAoNbr8uXEgxqUP5SPKuXKCJGN-ihOIfYsdkyNcA/viewform)
