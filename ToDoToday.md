@@ -4,9 +4,9 @@ _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970
 [![](https://images-na.ssl-images-amazon.com/images/I/61zf7o7KpyL._SL1001_.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
 # Que faisons-nous aujourd'hui
 ## Objectifs
-- ~~[Intro cours](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)~~
-- ~~[Histoire VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)~~
-  - ~~[Intro](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit#slide=id.g191ad27d25_3_10)~~
+- [Intro cours](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
+- [Histoire VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238001)
+  - [Intro](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit#slide=id.g191ad27d25_3_10)
   - [Arcade](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit?usp=sharing)
   - [Cardboard vs Gear VR](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%238003) [(Slide)](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit#slide=id.p)
 - [Must know Headsets!](https://docs.google.com/presentation/d/12jUnK69IXJHHdJyTyVmaayfdgkEIuzoSXc8ULkvxNHY/edit?usp=sharing)
