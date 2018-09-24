@@ -7,7 +7,7 @@ _Liens temporaires au workshop_
 
 ## Let's experiment stuffs
 - [To Do Today](ToDoToday)
-  - [Day 1](2018_02_26_Week_ToDoToday)
+  - [25 Sept](2018_09_25_ToDoToday)
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 
 
