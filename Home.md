@@ -37,7 +37,7 @@ Vous pouvez retrouver le plan de cours détaillé de la formation: [ici](https:/
 [![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/VRIsAwesome.PNG?raw=true)](https://www.facebook.com/vrscout/videos/1043822639006090/)     
 - [VR Schout Video](https://www.facebook.com/vrscout/videos/1043822639006090/)
 - [What is VR: découvert](https://www.youtube.com/watch?v=wRCS2-AAyNM)
-- [What is VR: challenges][(https://www.youtube.com/watch?v=wRCS2-AAyNM)
+- [What is VR: challenges](https://www.youtube.com/watch?v=wRCS2-AAyNM)
 
 ### Menu
 Vous trouverez tout les documents et logiciels à installer pour ce cours dans les liens suivants.
