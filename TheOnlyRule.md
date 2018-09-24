@@ -6,6 +6,6 @@ Pour ne pas citer [Perceval le Gallois](https://youtu.be/RIoXVE5roYU?t=97)
 
 
 ## Pourquoi ?
-Donner cours n'est pas seulement qu'une question de vivre financièrement de mes recherches. Sinon, je n'en donnerai pas. 
+Donner cours n'est pas seulement une question de vivre financièrement de mes recherches. Sinon, je n'en donnerai pas. 
 C'est une philosophie de vie et une envie de faire avancer la réalité virtuelle en groupe.     
 Je ne forme pas d'étudiants mais de future collèges.
