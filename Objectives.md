@@ -18,7 +18,9 @@ Ce pourquoi vous vous êtes inscrit officiellement [2017](https://www.technobel.
 - ~~Création d’un jeu en HTML 5 (40 jours)~~
 - Création d’un jeu sous Unity 3D (40 jours)
 - Gestion de projet-gaming (2 jours)
-- Atelier PlayGround (25 jours)
+- Atelier PlayGround (25 jours)      
+Sur le terrain [Planning des formateurs](Scheduling)     
+
 
 ------------------------------------------------------
 # Previous Formation
