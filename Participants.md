@@ -1,12 +1,12 @@
 # Current Participants
 
 ## TechnoBel, VR Developer 2018 (Q3)
-Name | LinkedIn | Portfolio      
+First Name | Name | Linked In      
  --- | --- | ---     
 
 # Previous Participants
 ## TechnoBel, VR Developer 2018 (Q2)
-Name | LinkedIn | Portfolio      
+First Name | Name | Linked In      
  --- | --- | ---     
 Samy | 	Ben Beya  |  https://www.linkedin.com/in/samy-ben-beya-b9001714b/
 victoria | 	Devos   |  https://www.linkedin.com/in/victoria-devos-1506b814b/
@@ -18,6 +18,40 @@ Basile | 	Accarain  |  https://www.linkedin.com/in/basile-accarain-b136b614b/
 raphael | 	kuban  |  https://www.linkedin.com/in/raphael-kuban-74b50514a/
 Kévin	 | Grellier   | https://www.linkedin.com/in/guillaume-migeot-97550114a/
 Julien |  Malengret  |  https://www.linkedin.com/in/julien-malengret-2a08a114b/
+
+## Interface 3, Hello VR 2017 (August)
+First Name | Name | Linked In      
+ --- | --- | ---    
+Mounia | 	Senhaji | 
+Sherazade | 	Benmrah | 
+Nina	 | Mouhsine | 
+Florence	 | Dawagne | 
+Sarah	 | Laurent | 
+NAWAL	 | KARZAZI | 
+Hatice	 | Dasdelen | 
+Joëlle | 	Bourland | 
+Noemie | 	Scherer | 
+Patrycja | 	Skrzynska | 
+Camille | 	Cherchi | 
+Shania	 | Nseke-Nzinda | 
+Carole	 | De Brouwer | 
+
+
+## TechnoBel, Hello VR 2017 (December)
+First Name | Name | Linked In      
+ --- | --- | ---     
+Pascal	 | Decock | 
+Nicolas | 	Hannecart | 
+Nathan | 	Demortier | 
+Gilles | 	pinchart | 
+Veronique | 	Maboge | 
+Aurélie | 	Flament | 
+Kevin	 | Grellier | 
+Quentin	 | Mourrier | 
+Frédéric | 	Vorming | 
+Jérémy | 	Désiron | 
+Renaud | 	Pierrard | 
+
 
 # Register here
 [Registration](https://docs.google.com/forms/d/e/1FAIpQLSemDILdFMcAoNbr8uXEgxqUP5SPKuXKCJGN-ihOIfYsdkyNcA/viewform)
