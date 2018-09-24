@@ -12,12 +12,12 @@ Avez-vous déjà rêver:
 - de ralentir le temps? 
 - voir l'univers?
 
-Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, d'expériences et d'applications pour la réalité virtuelle !  Car avec la réalité virtuelle tous ces rêves deviennent possible !
+Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, d'expériences et d'applications pour la réalité virtuelle!  Car avec la réalité virtuelle tous ces rêves deviennent possible!
 
 ### Il y a 10 catégories de personnes...
 _Celle-qui croit aveuglément en la réalité virtuelle et puis les autres ^^_      
 De très nombreuses personnes autour de vous n'hésiteront pas à vous affirmer que la réalité virtuelle n'est qu'une mode.     
-Ne vous y tromper pas, la réalité virtuelle et augmentée sont les prochaines étapes !        
+Ne vous y tromper pas, la réalité virtuelle et augmentée sont les prochaines étapes!        
 Et c'est justement pour cela qu'il y en a du boulot !          
 ![](https://www.digi-capital.com/news/wp-content/uploads/2017/11/Digi-Capital-ARVR-Deals-to-Q4-2018-to-date.jpg)
 - la recherche
