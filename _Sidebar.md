@@ -1,6 +1,7 @@
 # TechnoBel
 _Liens temporaires au workshop_
 - [Objectives](Objectives)     
+- [Scheduling](Scheduling)
 - [The Only Rule](TheRule)
 - [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
 
