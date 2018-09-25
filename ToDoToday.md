@@ -1,3 +1,20 @@
+## Cardboard
+- [Design Lab Cardboard](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
+## 360 video 
+- Video Stereo: [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB)     
+- VR 360 : [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SL-Q0BELXYmpVPH0te6WhAK)          
+- VR Stereo 360 : [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SLnlfJaSbkejFpRaZ4ilALl)      
+- VR Stereo 180 : [Watch](https://www.youtube.com/playlist?list=PLN_4SqVDVM7jCAt9RPKNrOzpa8FDhFxWp)       
+
+- In Game 360:  [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SLMUY2ts3A_RDLDJ4Z7cdiG)    
+- VR Stereo 8K: [Watch Ghost In The Shell](https://www.youtube.com/watch?v=C1iAi2yvSZE)   
+
+
+## Oculus / Vive
+- [The Lab](https://store.steampowered.com/app/450390/The_Lab/)
+- [Medium](https://www.oculus.com/medium/)
+
+
 
 # Waves of the Virtual reality
 _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970 à nos jours_
