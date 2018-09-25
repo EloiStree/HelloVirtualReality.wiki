@@ -25,11 +25,10 @@ Voir [Scheduling](Scheduling)
 
 ------------------------------------------------------
 # Previous Formation
+## Atelier VR (Mars- Juin 2018)
+-
 
-
-
-## Atelier VR (Fev-Mars 2017)
-### Objectifs: Game Design VR (Mars 2018)
+### Game Design VR (Mars 2018)
 "Rechercher, expérimenter et apprendre les concepts de design en réalité virtuel mis en place par les pionniers de la réalité virtuelle."
 - Histoire de la VR
 - Différencier les casques 
@@ -38,12 +37,12 @@ Voir [Scheduling](Scheduling)
 - Utiliser la réalité virtuelle pour dessiner et designer un level de jeu.
 
 ### Planning
-- [ ] 27 Février: _"Never explain what is VR ! Show it._
-- [ ] 28 Février: _Waves of the Virtual reality_
-- [ ] 1 Mars: _Level Design with Painting tool in VR._
-- [ ] 2 Mars: _When someone work for the community: VRTK._
-- [ ] 6 Mars: _Group write-up about VR Design._
-- [ ] 7 Mars: _Future of Virtual Reality._
+- 27 Février: _"Never explain what is VR ! Show it._
+- 28 Février: _Waves of the Virtual reality_
+- 1 Mars: _Level Design with Painting tool in VR._
+- 2 Mars: _When someone work for the community: VRTK._
+- 6 Mars: _Group write-up about VR Design._
+- 7 Mars: _Future of Virtual Reality._
 
 ### Matériel à disposition
 - 12 Gear VR + Samsung S6
