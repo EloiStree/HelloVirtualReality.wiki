@@ -3,6 +3,15 @@
 ## TechnoBel, VR Developer 2018 (Q3)
 First Name | Name | Linked In      
  --- | --- | ---     
+Jonathan | 	Puelinckx | 
+Florian	Guebel | 
+Jimmy | 	De Saeger | 
+Nicolas | 	Hannecart | 
+Cyril	 | Matterne | 
+Frédéric | 	Fabreau | 
+
+
+
 
 # Previous Participants
 ## TechnoBel, VR Developer 2018 (Q2)
