@@ -1,3 +1,5 @@
+- [Add on Firefox QR](https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/)
+
 ## Cardboard
 - [Design Lab Cardboard](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
 ## 360 video 
