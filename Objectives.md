@@ -26,7 +26,7 @@ Voir [Scheduling](Scheduling)
 ------------------------------------------------------
 # Previous Formation
 ## Atelier VR (Mars- Juin 2018)
--
+_(Ha ha mystery... And it is not a bug in my documentation. It is a feature ! Totally wanted ;) )_
 
 ### Game Design VR (Mars 2018)
 "Rechercher, expérimenter et apprendre les concepts de design en réalité virtuel mis en place par les pionniers de la réalité virtuelle."
