@@ -42,7 +42,8 @@
 - Avoir un environnement stabe autour du joueur
 - [Fake Walk](https://youtu.be/o0e6APfE3X8)
 - Use a [Cockpit effect](https://youtu.be/C-GezPEqs_k?t=269)
-- Reduce "Vection"
+- deminuer la ["Vection"](https://youtu.be/y4-NF_JqCks?t=79)
+- Diminuer la rotation sur l'axe vertical 'yaw'
 
 ### User
 - Link: [1](https://www.youtube.com/watch?v=qJpl_uBNfBw)
@@ -71,6 +72,8 @@
 [![](https://img.youtube.com/vi/p1_K9Fe0ivs/maxresdefault.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
 [Video on the subject...](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9) 
 
+### GDC
+[![](https://img.youtube.com/vi/2UF-7BVf1zs/maxresdefault.jpg)](https://youtu.be/2UF-7BVf1zs)
 
 ## Link
 - https://en.wikipedia.org/wiki/Virtual_reality_sickness 
