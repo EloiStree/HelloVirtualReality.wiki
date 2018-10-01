@@ -4,6 +4,10 @@
 ![](https://gitlab.com/eloistree/randomimage/wikis/uploads/bf24e79252fe98db42501be4da1fd55f/image.png)    
 
 
+"Sickness is about to learn to the user about how you world is moving before making him sick."
+https://youtu.be/8rVnkWbLnk8?t=334
+
+
 ## How to make it happen
 
 ## How to make sick people
