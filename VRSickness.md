@@ -19,6 +19,9 @@
 - Be sleepy
 - Make the user move backward & laterals
 - [Looking around when moving](https://youtu.be/VA94LivUSE0?t=265)
+- Don't use G-Force when world would
+- Use full white ambiance
+- Use Plasebo effect to make the people ready for sickness
 
 ## Game 
 ### Good
@@ -28,6 +31,7 @@
 - [Rigs](https://youtu.be/HYkubMHG360?t=214)
 
 ## Stat
+- 2-3% will stop after 20 seconds
 - 80% Get motion sick
 - Most people get use to it
 
@@ -36,14 +40,18 @@
 - 70+ FPS
 - 'Tunnel view': Diminuer la vue du joueur quand il bouge.
 - Ne pas accéléré/ décéléré (Rotation et mouvement immédiat)
-- Keep the horizon Level
+- Keep the horizon Leveled / (Sea Sick)
 - "Virtual Nose"
+- Avoir un environnement stabe autour du joueur
+- [Fake Walk](https://youtu.be/o0e6APfE3X8)
+- Use a [Cockpit effect](https://youtu.be/C-GezPEqs_k?t=269)
 
 
 ### User
 - Link: [1](https://www.youtube.com/watch?v=qJpl_uBNfBw)
 - Configurer  'Eye to Eye Distance' [PSVR](https://youtu.be/9jtyqrzWd0Y?t=112)
 - Take a brake
+- Take time in solo to aclimate your brain to the game
 - "Get Use to it"
 - Médicament anti-vomitif: Dramamine 
 - (Manger du Gingembre... ?)
