@@ -42,7 +42,7 @@
 - Avoir un environnement stabe autour du joueur
 - [Fake Walk](https://youtu.be/o0e6APfE3X8)
 - Use a [Cockpit effect](https://youtu.be/C-GezPEqs_k?t=269)
-
+- Reduce "Vection"
 
 ### User
 - Link: [1](https://www.youtube.com/watch?v=qJpl_uBNfBw)
