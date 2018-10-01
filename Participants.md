@@ -4,7 +4,7 @@
 First Name | Name | Linked In      
  --- | --- | ---     
 Jonathan | 	Puelinckx | 
-Florian	Guebel | 
+Florian	| Guebel 
 Jimmy | 	De Saeger | 
 Nicolas | 	Hannecart | 
 Cyril	 | Matterne | 
