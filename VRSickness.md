@@ -4,8 +4,8 @@
 ![](https://gitlab.com/eloistree/randomimage/wikis/uploads/bf24e79252fe98db42501be4da1fd55f/image.png)    
 
 "Nausea is due to inconsistencies between rendered visual field and vestibular system" John Carmack
-
-[Playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd) 
+[![](https://img.youtube.com/vi/p1_K9Fe0ivs/maxresdefault.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
+[Playlist](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9) 
 
 ## How to make it happen
 
