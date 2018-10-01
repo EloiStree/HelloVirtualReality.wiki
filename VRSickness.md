@@ -3,9 +3,6 @@
 ![](http://img1.joyreactor.com/pics/post/comics-virtualshackles-oculus-rift-virtual-reality-665389.jpeg)       
 ![](https://gitlab.com/eloistree/randomimage/wikis/uploads/bf24e79252fe98db42501be4da1fd55f/image.png)    
 
-"Nausea is due to inconsistencies between rendered visual field and vestibular system" John Carmack
-[![](https://img.youtube.com/vi/p1_K9Fe0ivs/maxresdefault.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
-[Playlist](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9) 
 
 ## How to make it happen
 
@@ -68,6 +65,13 @@
 
 
 ----------------------------------
-# Source
+# Some Source
+## Video
+"Nausea is due to inconsistencies between rendered visual field and vestibular system" John Carmack
+[![](https://img.youtube.com/vi/p1_K9Fe0ivs/maxresdefault.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
+[Video on the subject...](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9) 
+
+
+## Link
 - https://en.wikipedia.org/wiki/Virtual_reality_sickness 
 - https://www.youtube.com/watch?v=qJpl_uBNfBw
