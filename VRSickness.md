@@ -2,20 +2,57 @@
 [![](http://cdn.mos.cms.futurecdn.net/e7425bc027e5e2f57c78e6d374262c76.jpg)](https://youtu.be/RR65HDOh_JA)         
 ![](http://img1.joyreactor.com/pics/post/comics-virtualshackles-oculus-rift-virtual-reality-665389.jpeg)       
 ![](https://gitlab.com/eloistree/randomimage/wikis/uploads/bf24e79252fe98db42501be4da1fd55f/image.png)    
+
+"Nausea is due to inconsistencies between rendered visual field and vestibular system" John Carmack
+
+[Playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd) 
+
 ## How to make it happen
 
 ## How to make sick people
 - Use a low frame rate under 60 FPS
 - Move camera of the users against him will.
--
+- Freeze the camera sudently
+- [Use latency on the environment](https://youtu.be/BznbIlW8iqE?t=33)
+- [Make a jumping game ^^](https://youtu.be/ZgkxLEXPqqY?t=67)
+- Drink Beer
+- Be sleepy
+- Make the user move backward & laterals
+- [Looking around when moving](https://youtu.be/VA94LivUSE0?t=265)
 
-## Possible counter attack
+## Game 
+### Good
+- [Here they lie](https://www.youtube.com/watch?v=jjqvGG2pvxY)
+### Bad 
+- https://youtu.be/yczrE08LJ-0?t=30
+- [Rigs](https://youtu.be/HYkubMHG360?t=214)
+
+## Stat
+- 80% Get motion sick
+- Most people get use to it
+
+## Counter attack
+### Developer
+- 70+ FPS
+- 'Tunnel view': Diminuer la vue du joueur quand il bouge.
+- Ne pas accéléré/ décéléré (Rotation et mouvement immédiat)
+- Keep the horizon Level
+- "Virtual Nose"
+
+
+### User
 - Link: [1](https://www.youtube.com/watch?v=qJpl_uBNfBw)
-- Setting the Eye to Eye Distance
-- (Eat Ginger ?)
-- (Eat Candy?)
+- Configurer  'Eye to Eye Distance' [PSVR](https://youtu.be/9jtyqrzWd0Y?t=112)
+- Take a brake
+- "Get Use to it"
+- Médicament anti-vomitif: Dramamine 
+- (Manger du Gingembre... ?)
+- (Manger des bonbons...?)
+- [Eau de mer...](https://youtu.be/z0BJSluQOtE)
 ## Possible Effect
-
+- Nausée (1H-24 Heures)
+- Mal de tête 
+- Déséquilibre 
 
 
 ## Unity Optimization
