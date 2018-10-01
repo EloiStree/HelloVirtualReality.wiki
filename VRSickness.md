@@ -19,6 +19,8 @@
 - Don't use G-Force when world would
 - Use full white ambiance
 - Use Plasebo effect to make the people ready for sickness
+- Add flickering light
+- Allow user to look in any direction
 
 ## Game 
 ### Good
@@ -44,6 +46,7 @@
 - Use a [Cockpit effect](https://youtu.be/C-GezPEqs_k?t=269)
 - deminuer la ["Vection"](https://youtu.be/y4-NF_JqCks?t=79)
 - Diminuer la rotation sur l'axe vertical 'yaw'
+- 20ms latency max by using predicting tracking
 
 ### User
 - Link: [1](https://www.youtube.com/watch?v=qJpl_uBNfBw)
