@@ -57,6 +57,7 @@
 - (Manger du Gingembre... ?)
 - (Manger des bonbons...?)
 - [Eau de mer...](https://youtu.be/z0BJSluQOtE)
+- Bouger en jouant dans le "sens du jeu"
 ## Possible Effect
 - Nausée (1H-24 Heures)
 - Mal de tête 
