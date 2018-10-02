@@ -1,6 +1,6 @@
 
 # To Do Today
-- Info sur la nausée en réalité virtuelle     
+- Info sur la nausée en réalité virtuelle  :[VRSickness](VRSickness)
 - FAQ/Tour de table sur l'Oculus Quest
 - Une bataille sans pitié          
 - Utiliser GitHub Fork & Push
