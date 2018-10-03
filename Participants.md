@@ -9,6 +9,8 @@ Jimmy | 	De Saeger |
 Nicolas | 	Hannecart | 
 Cyril	 | Matterne | 
 Frédéric | 	Fabreau | 
+Felix | 	 | 
+Nathan| 	 | 
 
 
 
