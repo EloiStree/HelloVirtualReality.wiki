@@ -6,8 +6,8 @@ First Name | Name | Linked In
 Jonathan | 	Puelinckx | 
 Florian	| Guebel 
 Jimmy | 	De Saeger | 
-Nicolas | 	Hannecart | 
-Cyril	 | Matterne | 
+Nicolas | 	Hannecart | https://www.linkedin.com/in/nicolas-hannecart-8409a210a/
+Cyril	 | Matterne | https://www.linkedin.com/in/cyril-matterne/
 Frédéric | 	Fabreau | 
 Felix | 	 | 
 Nathan| 	 | 
