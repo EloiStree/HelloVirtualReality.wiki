@@ -1,6 +1,6 @@
 [![https://youtu.be/TYyGNXcQ5wQ](https://img.youtube.com/vi/TYyGNXcQ5wQ/maxresdefault.jpg)](https://youtu.be/TYyGNXcQ5wQ)
-[Solution](https://gitlab.com/eloistree/2018_10_08_bokingquaternion) - 
-[Video](https://youtu.be/TYyGNXcQ5wQ)
+[Video](https://youtu.be/TYyGNXcQ5wQ) - [Solution](https://gitlab.com/eloistree/2018_10_08_bokingquaternion)
+
 ## Objectifs:
 - Rotation
    - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
