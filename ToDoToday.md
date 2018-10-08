@@ -9,6 +9,7 @@
    - [Euler()](https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html)
    - [Angle()](https://docs.unity3d.com/ScriptReference/Quaternion.Angle.html)
    - [Dot()](https://docs.unity3d.com/ScriptReference/Quaternion.Dot.html)
+   - [Cross()](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
    - [FromToRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.FromToRotation.html)
    - [Lerp()](https://docs.unity3d.com/ScriptReference/Quaternion.Lerp.html)
    - [Inverse()](https://docs.unity3d.com/ScriptReference/Quaternion.Inverse.html)
