@@ -1,4 +1,4 @@
-## Lean about Fork Sync & Pull Request
+## Lean about Fork Sync & Pull Reques
 1. [Fork Project Sync](https://help.github.com/articles/fork-a-repo/)
 2. A [Pull Request](https://git-scm.com/docs/git-request-pull) - [Post](https://stackoverflow.com/questions/4037928/can-you-issue-pull-requests-from-the-command-line-on-github)
 2. B [Merge Request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html) 
@@ -13,9 +13,9 @@ https://github.com/JamsCenter/2018_10_09_GroupDesignVR
 
 ![Humanitarianism](https://i.kym-cdn.com/photos/images/original/001/123/257/128.gif)         
 
-A. Fork the Group Design VR project
-B. Sync the project to the original project
-C. Find all hardware you identify:
+A. Fork the Group Design VR project      
+B. Sync the project to the original project      
+C. Find all hardware you identify:      
 1. Find the name of it
 2. Find some images and photos of it
 3. Identify why we could use it 
