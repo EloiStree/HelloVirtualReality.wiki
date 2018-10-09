@@ -15,8 +15,8 @@ https://github.com/JamsCenter/2018_10_09_GroupDesignVR
 
 A. Fork the Group Design VR project      
 B. Sync the project to the original project      
-C. Find all hardware you can identify:
-__Kinect, Myo, TapWithUs, Leap Motion...__      
+C. Find all hardware you can identify:       
+__Kinect, Myo, TapWithUs, Leap Motion...__           
 1. Find the name of it
 2. Find some images and photos of it
 3. Identify why we could use it 
