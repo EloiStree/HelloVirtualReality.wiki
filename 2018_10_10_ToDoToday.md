@@ -3,7 +3,9 @@
 2. A [Pull Request](https://git-scm.com/docs/git-request-pull) - [Post](https://stackoverflow.com/questions/4037928/can-you-issue-pull-requests-from-the-command-line-on-github)
 2. B [Merge Request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html) 
 
-
+### Shared Album:
+- [Design VR: Hardware](https://photos.app.goo.gl/8jwiVyXvxczcXbR49)
+- [Design VR: In Game](https://photos.app.goo.gl/zsu8atLUtioiHazs5)
 
 ## Game Design VR: Harware
 In 5 years of virtual reality & augmented reality development. The sensors to track the body have immerge from crownfunding in all direction. In a time where trans-humanism has become an almost reality. What can we use on the field for our clients.
