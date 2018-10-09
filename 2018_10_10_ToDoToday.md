@@ -8,10 +8,27 @@
 ## Game Design VR: Harware
 In 5 years of virtual reality & augmented reality development. The sensors to track the body have immerge from crownfunding in all direction. In a time where trans-humanism has become an almost reality. What can we use on the field for our clients.
 
-In group, try to identify what can we use to track the human body information and play with them in virtual reality.
+In group, try to identify what can we use to track the human body information and play with them in virtual reality:
 https://github.com/JamsCenter/2018_10_09_GroupDesignVR
 
 ![Humanitarianism](https://i.kym-cdn.com/photos/images/original/001/123/257/128.gif)         
+
+A. Fork the Group Design VR project
+B. Sync the project to the original project
+C. Find all hardware you identify:
+1. Find the name of it
+2. Find some images and photos of it
+3. Identify why we could use it 
+4. Identify what part of the body it track or interact with.
+5. Add complementary information to it.
+6. Commit & Pull Request your research to the group project
+7. Go add a score to the scoreboard in the room 
+8. Go the step "C" 
+
+To win:     
+- Pack of 6 beers for the one with the most score.
+
+## Let's map them all
 ![Human Body Map](https://humanbodyanatomy.co/wp-content/uploads/2018/02/map-of-human-anatomy-map-of-the-human-body-internal-organs-human-anatomy-chart-page.jpg)    
 
 
