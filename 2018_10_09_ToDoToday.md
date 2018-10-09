@@ -1,0 +1,45 @@
+[![https://youtu.be/TYyGNXcQ5wQ](https://img.youtube.com/vi/TYyGNXcQ5wQ/maxresdefault.jpg)](https://youtu.be/TYyGNXcQ5wQ)
+[Video](https://youtu.be/TYyGNXcQ5wQ) - [Solution](https://gitlab.com/eloistree/2018_10_08_bokingquaternion)
+
+## Objectifs:
+- Rotation
+   - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
+   - [Euler & Gimbal Lock](https://www.youtube.com/watch?v=zc8b2Jo7mno)
+   - [Quaternion](https://www.youtube.com/watch?v=3BR8tK-LuB0)
+- Quaternion Utility
+   - [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion-identity.html)
+   - [Euler()](https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html)
+   - [Angle()](https://docs.unity3d.com/ScriptReference/Quaternion.Angle.html)
+   - [Dot()](https://docs.unity3d.com/ScriptReference/Quaternion.Dot.html)
+   - [Cross()](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
+   - [FromToRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.FromToRotation.html)
+   - [Lerp()](https://docs.unity3d.com/ScriptReference/Quaternion.Lerp.html)
+   - [Inverse()](https://docs.unity3d.com/ScriptReference/Quaternion.Inverse.html)
+   - [LookRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.LookRotation.html)
+- Classic
+  - Transform.Rotate()
+  - Transform.forward
+  - [Quaternion * DirectionVector](https://answers.unity.com/questions/186252/multiply-quaternion-by-vector.html) 
+- Transform Utility
+  - [Transform.LookAt](https://docs.unity3d.com/ScriptReference/Transform.LookAt.html)
+  - [TransfomrPoint](https://docs.unity3d.com/ScriptReference/Transform.TransformPoint.html)
+  - [Transform.InverseTransformDirection](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)
+  - [Transform.InverseTransformPoint](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html) 
+- Quaternion != Commutatif
+- Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
+- Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
+
+### Need
+- Tool to draw point positions throw time
+- Tool to draw rotation Cartesian coordinate system 
+- Gizmo
+- Script from rotation A to rotation B
+
+### Added
+- Vector3.ProjectOnPlane()
+
+
+### Question
+- After work: Blender ?
+
+
