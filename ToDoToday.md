@@ -161,4 +161,5 @@ Difficulty: ***
 ## Inside the tank
 ![Inside the tank](https://i.ytimg.com/vi/6MlAa9TPtbQ/maxresdefault.jpg)
 
-
+## Coop Sniper Like
+![](https://v6q9s5t8.ssl.hwcdn.net/wp-content/uploads/2015/03/chinese-snipers1.jpg)
