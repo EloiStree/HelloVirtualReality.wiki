@@ -8,9 +8,9 @@ Florian	| Guebel | https://www.linkedin.com/in/florian-guebel-b8baa8142/
 Jimmy | 	De Saeger | 
 Nicolas | 	Hannecart | https://www.linkedin.com/in/nicolas-hannecart/
 Cyril	 | Matterne | https://www.linkedin.com/in/cyril-matterne/
-Frédéric | 	Fabreau | 
 Felix | 	Biernaux | 
 Nathan| 	Demortier | 
+Anonymus | | 
 
 
 
