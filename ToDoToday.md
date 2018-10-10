@@ -155,5 +155,10 @@ Difficulty: ***
 ## Air plane simulator
 ![Plane Simulator](https://img-9gag-fun.9cache.com/photo/aj8Yy08_460svvp9.webm)
 
-## Canon VR
-![](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
+## Artillery
+![Artillery](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
+
+## Inside the tank
+![Inside the tank](https://i.ytimg.com/vi/6MlAa9TPtbQ/maxresdefault.jpg)
+
+
