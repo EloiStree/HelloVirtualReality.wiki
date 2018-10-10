@@ -1,7 +1,7 @@
 # VR Design: Team Lunar
 "In two day, create a virtual reality game using several virtual reality design concept.
 You have to do it in group of 8 developers using package release concept.    
-Forkable projecthere: https://github.com/JamsCenter/2018_10_11_TeamLunar "
+Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
 ## Atomic Package concept
 [![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)
