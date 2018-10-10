@@ -11,7 +11,7 @@ During the project, try to make a code that will be use by other and reused from
 ## Scope & Deathline
 [![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)       
 _"Finish a project is just the art of priority and not being greedy."_
-Try not to be the heroes and to do everything in a day. Select a some tasks you can fill in your sprint.
+Try not to be the heroes and to do everything in a day. Select some tasks you can fill in your sprint.
 And try to do it. And let's your dream tasks in the "Nice to have" list.       
  
 The most important part of a project is not to have something that could be cool.
