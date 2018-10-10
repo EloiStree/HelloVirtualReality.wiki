@@ -4,12 +4,12 @@ You have to do it in group of 8 developers using package release concept.
 Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
 ## Atomic Package concept
-[![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)
+[![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
 _"The hardest part of programming is not to code. It is to not code !"_        
 During the project, try to make a code that will be use by other and reused from project to project.    
 
 ## Scope & Deathline
-[![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)
+[![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)       
 _"Finish a project is just the art of priority and not being greedy."_
 Try not to be the heroes and to do everything in a day. Select a some tasks you can fill in your sprint.
 And try to do it. And let's your dream tasks in the "Nice to have" list.       
@@ -19,8 +19,7 @@ But something nice that is ready to use in time.
 
 
 ## The PI law
-![](https://psmag.com/.image/t_share/MTU0MTYyMDM4Mzg4NTY1MzU4/pi.jpg)
-
+![](https://psmag.com/.image/t_share/MTU0MTYyMDM4Mzg4NTY1MzU4/pi.jpg)      
 "What ever you estimated, it will take you at least 3.14 time more that you expected."
 
 
