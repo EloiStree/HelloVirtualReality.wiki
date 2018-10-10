@@ -151,9 +151,9 @@ Difficulty: ***
 
 
 ------------------------------------------------------
-# Proposition de projects
-## Air plane simulator
-![Plane Simulator](https://img-9gag-fun.9cache.com/photo/aj8Yy08_460svvp9.webm)
+# Project Proposition
+## The old game
+![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)
 
 ## Artillery
 ![Artillery](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
