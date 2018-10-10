@@ -1,76 +1,151 @@
-## Lean about Fork Sync & Pull Reques
-1. [Fork Project Sync](https://help.github.com/articles/fork-a-repo/)
-2. A [Pull Request](https://git-scm.com/docs/git-request-pull) - [Post](https://stackoverflow.com/questions/4037928/can-you-issue-pull-requests-from-the-command-line-on-github)
-2. B [Merge Request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html) 
+# VR Design: Team Lunar
+"In two day, create a virtual reality game using several virtual reality design concept.
+You have to do it in group of 8 developers using package release concept.    
+Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
-### Gear VR
-[Access Osig File](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
+Must have try:
+- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
+- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/)
+- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/)
+- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/)
+- [Tilt Brush for Design](https://www.tiltbrush.com/)
+- [Poly Block for protoyping](https://poly.google.com/blocks)
 
-### Shared Album:
-- [Design VR: Hardware](https://photos.app.goo.gl/8jwiVyXvxczcXbR49)
-- [Design VR: In Game](https://photos.app.goo.gl/zsu8atLUtioiHazs5)
+## Atomic Package concept
+[![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
+_"The hardest part of programming is not to code. It is to not code !"_        
+During the project, try to make a code that will be use by other and reused from project to project.    
 
-### Keep tuned on news
-- Facebook
-  - https://www.facebook.com/groups/OculusRift/
-  - https://www.facebook.com/Oculusvr/?ref=br_rs
-  - https://www.facebook.com/virtualrealitybelgium/?ref=br_rs
-  - https://www.facebook.com/uploadvr/?ref=br_rs
-- Web site
-  - https://uploadvr.com/
-  - https://www.etr.fr/
-  - https://www.roadtovr.com/
-- https://www.linkedin.com/feed/
-  - [Salsa](https://www.linkedin.com/feed/update/urn:li:ugcPost:6452816670762328064)
+## Scope & Deathline
+[![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)       
+_"Finish a project is just the art of priority and not being greedy."_
+Try not to be the heroes and to do everything in a day. Select some tasks you can fill in your sprint.
+And try to do it. And let's your dream tasks in the "Nice to have" list.       
+ 
+The most important part of a project is not to have something that could be cool.
+But something nice that is ready to use in time.     
 
 
-## Game Design VR: Harware
-In 5 years of virtual reality & augmented reality development. The sensors to track the body have immerge from crownfunding in all direction. In a time where trans-humanism has become an almost reality. What can we use on the field for our clients.
+## The PI law
+![](https://psmag.com/.image/t_share/MTU0MTYyMDM4Mzg4NTY1MzU4/pi.jpg)      
+"What ever you estimated, it will take you at least 3.14 time more that you expected."
 
-In group, try to identify what can we use to track the human body information and play with them in virtual reality:
-https://github.com/JamsCenter/2018_10_09_GroupDesignVR
 
-![Humanitarianism](https://i.kym-cdn.com/photos/images/original/001/123/257/128.gif)         
+----------------------------------------------------
+## List of virtual reality design
 
-A. Fork the Group Design VR project      
-B. Sync the project to the original project      
-C. Find all hardware you can identify:       
-__Kinect, Myo, TapWithUs, Leap Motion...__           
-1. Find the name of it
-2. Find some images and photos of it
-3. Identify why we could use it 
-4. Identify what part of the body it track or interact with.
-5. Add complementary information to it.
-6. Commit & Pull Request your research to the group project
-7. Go add a score to the scoreboard in the room 
-8. Go the step "C" 
+### Intractable button
+"Allow the user to interact with different kind of buttons: Switch, Button, Light, Wheels..."      
+Difficulty: * - Make it usable by other: ***
 
-To win:     
-- Pack of 6 beers for the one with the most score.
+### Iron Man / helmet HUD 
+"Construct a 3D helmet that provide game information but give the feeling of a helmet protection"      
+Difficulty: * - Game Specific: ** - [Example](https://youtu.be/bTbYiCbxmRA?t=81)
 
-## Let's map them all
-![Human Body Map](https://humanbodyanatomy.co/wp-content/uploads/2018/02/map-of-human-anatomy-map-of-the-human-body-internal-organs-human-anatomy-chart-page.jpg)    
+### Rayman avatar
+"Allow the user to feel and forget his body throw a rayman hands avatar type".      
+Difficulty: *
 
-# Reward 
-## Device
-Jonathan 	
-Florian 	
-Jimmy 	
-Nicolas 	
-Cyril 	
-Frédéric
-Felix 		
-Nathan
-## Research
-  Name |  Devices  | Unkown   
----|---|---
-Jonathan | |  	1
-Florian 	| |
-Jimmy | |
-Nicolas | | 2
-Cyril | |  1
-Frédéric| |
-Felix | | 1
-Nathan | | 1
+### Moving body with Inverse Kinematics
+"Allow the user to have a body ! That kind of move the best it can depending of the game"      
+Difficulty: *** - Time-Consuming: *** [Example](https://www.youtube.com/watch?v=qi0RzdNqRTs)
+
+### Contextual hand
+![Image of climbing hand](http://www.theclimbgame.com/files/news/TheClimb_TeaserTrailer%20v_0065949.jpg)
+"Make the hand of the user adapt to the object he interact with"      
+Difficulty: ** - Animator skills: *
+
+
+### Wrist Watch HUD
+![HUD hand example](https://i.pinimg.com/564x/b3/0d/90/b30d90e8e98ac306ab0d113f05249a20.jpg)
+"Make intractable and informative HUD watch to the user wrist."      
+Difficulty: * - Time Consuming:*
+
+
+### Immersive 3D interaction
+"Un jeu immersive est un jeu sans interface"      
+Difficulty: ** - Time Consuming:***
+
+
+### Virtual Keyboard 
+"Allow the user to under his best score in a board by using a virtual keyboard"      
+Difficulty: * - Make It Reusable:** - Time Consuming:***
+
+### Scene Fading
+"Make a sweet scene transition by using fading"      
+Difficulty: *
+
+### Curved score board
+[![Curved UI](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e8ba5c78-f2cf-44d6-b220-a24371722093_scaled.jpg)](https://www.assetstore.unity3d.com/en/#!/content/53258)       
+"Real women have curved... In virtual reality UI too"      
+Difficulty: *
+
+### Audio audience
+"Allow the audience to have a presence when the user have the sound ear plug on".      
+Difficulty: ** - LMGTFY Skills: *
+
+### Microphone action
+"Trigger action in the game by using the microphone in the virtual reality helmet"      
+Difficulty: ** - LMGTFY Skills: **
+
+### Dead Space UI immersion
+![UI Without UI](http://i69.photobucket.com/albums/i55/Jarth/DeadSpace1.jpg~original)
+"Create an object that have information incorporate to it with UI in it and not over it"      
+Difficulty: *
+
+### Look to have information
+[![Cardboard UI](https://lh3.googleusercontent.com/-GWnLlM_gilTmTg4cbXzN8DhHLDbcdzBrHb3P5hFd7f6Jwgav6QMK42sQJ0r_DMAC_Dp=w720-h310-rw)](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
+"Look for seconds at an object without moving to have information on it."      
+Difficulty: * - Technical: *
+
+
+### VR Hit Shader
+"Give the user impression of being hit by using blurry shader adapted to virtual reality"      
+Difficulty: *** - Technical: ***
+
+### Point & Grab object
+"Allow the user to point at an object to grab it from far away"      
+
+### Throw away object / Interface
+"Allow the user to throw away an object in a kind of normal way"      
+Difficulty: *** - Time-Consuming: ***
+
+
+### Audience Asynchronous game
+"Allow the viewers of the video to interact on complementary information with the main player"      
+Difficulty: *
+
+
+### Audience Human Interface
+![Give information to public](https://img.itch.zone/aW1hZ2UvNDA4NDUvMTc2MDIyLmpwZw==/original/HNBLaS.jpg)
+"Allow the audience to have information on the current game state"       
+Difficulty: *
+
+### Adaptive Controller & Environment
+"Base on the platform (Oculus, Vive, Go...) display an adequate controllers & environment"        
+Difficulty: ***
+
+
+
+### Allow the user to move
+[![Moving in VR](https://img.youtube.com/vi/8rVnkWbLnk8/maxresdefault.jpg)](https://youtu.be/8rVnkWbLnk8)
+#### Joystick Rotation
+"Make the user rotate on him self using joystick"
+
+#### Quick Teleport
+"Allow the user to teleport in short distance with a tunnel effect"
+
+#### Beizier Teleport
+"Allow the user to teleport at the place he target for"
+
+#### Window Mixed Reality Teleport
+"Allow the user to teleport at the place he target for in the direction of the joystick"
+
+#### Head curve to running
+"Allow the user to run in the game based on the head curved movement"
+
+### Heat Map VR
+[![Design Space Analytics](https://img.youtube.com/vi/qC3UC1z_lOs/maxresdefault.jpg)](https://www.youtube.com/watch?v=qC3UC1z_lOs)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d02d13a-3af3-42bf-baf0-4100aba38c71_scaled.jpg)
 
 
