@@ -3,6 +3,14 @@
 You have to do it in group of 8 developers using package release concept.    
 Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
+Must have try:
+- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
+- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/)
+- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/)
+- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/)
+- [Tilt Brush for Design](https://www.tiltbrush.com/)
+- [Poly Block for protoyping](https://poly.google.com/blocks)
+
 ## Atomic Package concept
 [![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
 _"The hardest part of programming is not to code. It is to not code !"_        
