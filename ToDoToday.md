@@ -1,45 +1,43 @@
-[![https://youtu.be/TYyGNXcQ5wQ](https://img.youtube.com/vi/TYyGNXcQ5wQ/maxresdefault.jpg)](https://youtu.be/TYyGNXcQ5wQ)
-[Video](https://youtu.be/TYyGNXcQ5wQ) - [Solution](https://gitlab.com/eloistree/2018_10_08_bokingquaternion)
+## Lean about Fork Sync & Pull Reques
+1. [Fork Project Sync](https://help.github.com/articles/fork-a-repo/)
+2. A [Pull Request](https://git-scm.com/docs/git-request-pull) - [Post](https://stackoverflow.com/questions/4037928/can-you-issue-pull-requests-from-the-command-line-on-github)
+2. B [Merge Request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html) 
 
-## Objectifs:
-- Rotation
-   - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
-   - [Euler & Gimbal Lock](https://www.youtube.com/watch?v=zc8b2Jo7mno)
-   - [Quaternion](https://www.youtube.com/watch?v=3BR8tK-LuB0)
-- Quaternion Utility
-   - [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion-identity.html)
-   - [Euler()](https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html)
-   - [Angle()](https://docs.unity3d.com/ScriptReference/Quaternion.Angle.html)
-   - [Dot()](https://docs.unity3d.com/ScriptReference/Quaternion.Dot.html)
-   - [Cross()](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
-   - [FromToRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.FromToRotation.html)
-   - [Lerp()](https://docs.unity3d.com/ScriptReference/Quaternion.Lerp.html)
-   - [Inverse()](https://docs.unity3d.com/ScriptReference/Quaternion.Inverse.html)
-   - [LookRotation()](https://docs.unity3d.com/ScriptReference/Quaternion.LookRotation.html)
-- Classic
-  - Transform.Rotate()
-  - Transform.forward
-  - [Quaternion * DirectionVector](https://answers.unity.com/questions/186252/multiply-quaternion-by-vector.html) 
-- Transform Utility
-  - [Transform.LookAt](https://docs.unity3d.com/ScriptReference/Transform.LookAt.html)
-  - [TransfomrPoint](https://docs.unity3d.com/ScriptReference/Transform.TransformPoint.html)
-  - [Transform.InverseTransformDirection](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)
-  - [Transform.InverseTransformPoint](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html) 
-- Quaternion != Commutatif
-- Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
-- Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
+### Gear VR
+[Access Osig File](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/M%230006)
 
-### Need
-- Tool to draw point positions throw time
-- Tool to draw rotation Cartesian coordinate system 
-- Gizmo
-- Script from rotation A to rotation B
-
-### Added
-- Vector3.ProjectOnPlane()
+### Shared Album:
+- [Design VR: Hardware](https://photos.app.goo.gl/8jwiVyXvxczcXbR49)
+- [Design VR: In Game](https://photos.app.goo.gl/zsu8atLUtioiHazs5)
 
 
-### Question
-- After work: Blender ?
+
+## Game Design VR: Harware
+In 5 years of virtual reality & augmented reality development. The sensors to track the body have immerge from crownfunding in all direction. In a time where trans-humanism has become an almost reality. What can we use on the field for our clients.
+
+In group, try to identify what can we use to track the human body information and play with them in virtual reality:
+https://github.com/JamsCenter/2018_10_09_GroupDesignVR
+
+![Humanitarianism](https://i.kym-cdn.com/photos/images/original/001/123/257/128.gif)         
+
+A. Fork the Group Design VR project      
+B. Sync the project to the original project      
+C. Find all hardware you can identify:       
+__Kinect, Myo, TapWithUs, Leap Motion...__           
+1. Find the name of it
+2. Find some images and photos of it
+3. Identify why we could use it 
+4. Identify what part of the body it track or interact with.
+5. Add complementary information to it.
+6. Commit & Pull Request your research to the group project
+7. Go add a score to the scoreboard in the room 
+8. Go the step "C" 
+
+To win:     
+- Pack of 6 beers for the one with the most score.
+
+## Let's map them all
+![Human Body Map](https://humanbodyanatomy.co/wp-content/uploads/2018/02/map-of-human-anatomy-map-of-the-human-body-internal-organs-human-anatomy-chart-page.jpg)    
+
 
 
