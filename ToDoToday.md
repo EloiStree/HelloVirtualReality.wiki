@@ -51,5 +51,26 @@ To win:
 ## Let's map them all
 ![Human Body Map](https://humanbodyanatomy.co/wp-content/uploads/2018/02/map-of-human-anatomy-map-of-the-human-body-internal-organs-human-anatomy-chart-page.jpg)    
 
+# Reward 
+## Device
+Jonathan 	
+Florian 	
+Jimmy 	
+Nicolas 	
+Cyril 	
+Frédéric
+Felix 		
+Nathan
+## Research
+  Name |  Devices  | Unkown   
+---|---|---
+Jonathan | |  	1
+Florian 	| |
+Jimmy | |
+Nicolas | | 2
+Cyril | |  1
+Frédéric| |
+Felix | | 1
+Nathan | | 1
 
 
