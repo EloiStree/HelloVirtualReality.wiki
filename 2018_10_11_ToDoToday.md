@@ -144,5 +144,8 @@ Difficulty: ***
 #### Head curve to running
 "Allow the user to run in the game based on the head curved movement"
 
+### Heat Map VR
+[![Design Space Analytics](https://img.youtube.com/vi/qC3UC1z_lOs/maxresdefault.jpg)](https://www.youtube.com/watch?v=qC3UC1z_lOs)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d02d13a-3af3-42bf-baf0-4100aba38c71_scaled.jpg)
 
 
