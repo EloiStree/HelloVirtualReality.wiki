@@ -10,6 +10,18 @@
 - [Design VR: Hardware](https://photos.app.goo.gl/8jwiVyXvxczcXbR49)
 - [Design VR: In Game](https://photos.app.goo.gl/zsu8atLUtioiHazs5)
 
+### Keep tuned on news
+- Facebook
+  - https://www.facebook.com/groups/OculusRift/
+  - https://www.facebook.com/Oculusvr/?ref=br_rs
+  - https://www.facebook.com/virtualrealitybelgium/?ref=br_rs
+  - https://www.facebook.com/uploadvr/?ref=br_rs
+- Web site
+  - https://uploadvr.com/
+  - https://www.etr.fr/
+  - https://www.roadtovr.com/
+- https://www.linkedin.com/feed/
+  - [Salsa](https://www.linkedin.com/feed/update/urn:li:ugcPost:6452816670762328064)
 
 
 ## Game Design VR: Harware
