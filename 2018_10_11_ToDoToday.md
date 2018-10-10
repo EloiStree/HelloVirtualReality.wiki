@@ -49,7 +49,7 @@ Difficulty: ** - Animator skills: *
 
 
 ### Wrist Watch HUD
-![HUD hand example](http://blog.leapmotion.com/wp-content/uploads/2014/12/arm-hud-widget2.gif)
+![HUD hand example](https://i.pinimg.com/564x/b3/0d/90/b30d90e8e98ac306ab0d113f05249a20.jpg)
 "Make intractable and informative HUD watch to the user wrist."      
 Difficulty: * - Time Consuming:*
 
@@ -133,7 +133,8 @@ Difficulty: ***
 #### Window Mixed Reality Teleport
 "Allow the user to teleport at the place he target for in the direction of the joystick"
 
-
+#### Head curve to running
+"Allow the user to run in the game based on the head curved movement"
 
 
 
