@@ -3,12 +3,28 @@
 You have to do it in group of 8 developer using package release concept and by forking them here:
 https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
-## Atomic Pacakge concept
+## Atomic Package concept
+[![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)
+_"The hardest part of programming is not to code. It is to not code !"_        
+During the project, try to make a code that will be use by other and reused from project to project.    
 
 ## Scope & Deathline
+[![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)
+_"Finish a project is just the art of priority and not being greedy."_
+Try not to be the heroes and to do everything in a day. Select a some tasks you can fill in your sprint.
+And try to do it. And let's your dream tasks in the "Nice to have" list.       
+ 
+The most important part of a project is not to have something that could be cool.
+But something nice that is ready to use in time.     
 
 
+## The PI law
+![](https://psmag.com/.image/t_share/MTU0MTYyMDM4Mzg4NTY1MzU4/pi.jpg)
 
+"What ever you estimated, it will take you at least 3.14 time more that you expected."
+
+
+----------------------------------------------------
 ## List of virtual reality design
 
 ### Intractable button
@@ -17,27 +33,25 @@ Difficulty: * - Make it usable by other: ***
 
 ### Iron Man / helmet HUD 
 "Construct a 3D helmet that provide game information but give the feeling of a helmet protection"      
-Difficulty: * - Game Specific: **
+Difficulty: * - Game Specific: ** - [Example](https://youtu.be/bTbYiCbxmRA?t=81)
 
 ### Rayman avatar
 "Allow the user to feel and forget his body throw a rayman hands avatar type".      
-
 Difficulty: *
 
 ### Moving body with Inverse Kinematics
 "Allow the user to have a body ! That kind of move the best it can depending of the game"      
-
-Difficulty: *** - Time-Consuming: ***
+Difficulty: *** - Time-Consuming: *** [Example](https://www.youtube.com/watch?v=qi0RzdNqRTs)
 
 ### Contextual hand
+![Image of climbing hand](http://www.theclimbgame.com/files/news/TheClimb_TeaserTrailer%20v_0065949.jpg)
 "Make the hand of the user adapt to the object he interact with"      
-
 Difficulty: ** - Animator skills: *
 
 
 ### Wrist Watch HUD
+![HUD hand example](http://blog.leapmotion.com/wp-content/uploads/2014/12/arm-hud-widget2.gif)
 "Make intractable and informative HUD watch to the user wrist."      
-
 Difficulty: * - Time Consuming:*
 
 
@@ -55,6 +69,7 @@ Difficulty: * - Make It Reusable:** - Time Consuming:***
 Difficulty: *
 
 ### Curved score board
+[![Curved UI](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e8ba5c78-f2cf-44d6-b220-a24371722093_scaled.jpg)](https://www.assetstore.unity3d.com/en/#!/content/53258)       
 "Real women have curved... In virtual reality UI too"      
 Difficulty: *
 
@@ -67,10 +82,12 @@ Difficulty: ** - LMGTFY Skills: *
 Difficulty: ** - LMGTFY Skills: **
 
 ### Dead Space UI immersion
+![UI Without UI](http://i69.photobucket.com/albums/i55/Jarth/DeadSpace1.jpg~original)
 "Create an object that have information incorporate to it with UI in it and not over it"      
 Difficulty: *
 
 ### Look to have information
+[![Cardboard UI](https://lh3.googleusercontent.com/-GWnLlM_gilTmTg4cbXzN8DhHLDbcdzBrHb3P5hFd7f6Jwgav6QMK42sQJ0r_DMAC_Dp=w720-h310-rw)](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
 "Look for seconds at an object without moving to have information on it."      
 Difficulty: * - Technical: *
 
@@ -93,16 +110,18 @@ Difficulty: *
 
 
 ### Audience Human Interface
+![Give information to public](https://img.itch.zone/aW1hZ2UvNDA4NDUvMTc2MDIyLmpwZw==/original/HNBLaS.jpg)
 "Allow the audience to have information on the current game state"       
 Difficulty: *
 
-### Adaptative Controller & Environment
+### Adaptive Controller & Environment
 "Base on the platform (Oculus, Vive, Go...) display an adequate controllers & environment"        
 Difficulty: ***
 
 
 
 ### Allow the user to move
+[![Moving in VR](https://img.youtube.com/vi/8rVnkWbLnk8/maxresdefault.jpg)](https://youtu.be/8rVnkWbLnk8)
 #### Joystick Rotation
 "Make the user rotate on him self using joystick"
 
