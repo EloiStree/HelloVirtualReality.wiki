@@ -149,3 +149,11 @@ Difficulty: ***
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d02d13a-3af3-42bf-baf0-4100aba38c71_scaled.jpg)
 
 
+
+------------------------------------------------------
+# Proposition de projects
+## Air plane simulator
+![Plane Simulator](https://img-9gag-fun.9cache.com/photo/aj8Yy08_460svvp9.webm)
+
+## Canon VR
+![](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
