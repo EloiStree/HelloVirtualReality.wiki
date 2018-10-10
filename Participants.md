@@ -9,8 +9,8 @@ Jimmy | 	De Saeger |
 Nicolas | 	Hannecart | https://www.linkedin.com/in/nicolas-hannecart/
 Cyril	 | Matterne | https://www.linkedin.com/in/cyril-matterne/
 Frédéric | 	Fabreau | 
-Felix | 	 | 
-Nathan| 	 | 
+Felix | 	Biernaux | 
+Nathan| 	Demortier | 
 
 
 
