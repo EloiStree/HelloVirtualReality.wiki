@@ -16,6 +16,10 @@ Must have try:
 - [Tilt Brush for Design](https://www.tiltbrush.com/)
 - [Poly Block for protoyping](https://poly.google.com/blocks)
 
+Game Design:
+- [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/)
+- [100 L'art du game design](https://www.amazon.fr/LArt-game-design-objectifs-concevoir/dp/2744024317)
+
 ## Atomic Package concept
 [![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
 _"The hardest part of programming is not to code. It is to not code !"_        
