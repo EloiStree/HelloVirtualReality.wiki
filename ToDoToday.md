@@ -3,6 +3,11 @@
 You have to do it in group of 8 developers using package release concept.    
 Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
+Video on the subjec:
+- [Mike Alger](https://youtu.be/id86HeV-Vb8)
+- [Google](https://youtu.be/-mcXAMDch7s)
+- [GDC](https://www.youtube.com/results?search_query=gdc++vr+design)
+
 Must have try:
 - [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
 - [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/)
