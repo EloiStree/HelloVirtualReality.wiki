@@ -9,10 +9,10 @@ Video on the subjec:
 - [GDC](https://www.youtube.com/results?search_query=gdc++vr+design)
 
 Must have try:
-- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
-- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/)
-- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/)
-- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/)
+- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en) - [Video](https://www.youtube.com/watch?v=2Uf-ru2Ndvc)
+- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/) - [Video](https://www.youtube.com/watch?v=RtR-0waVOIA)
+- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/) - [Video](https://youtu.be/BHQGSgo1zL4)
+- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/) - [Video](https://youtu.be/riD-IDlnbG8?t=1237)
 - [Tilt Brush for Design](https://www.tiltbrush.com/)
 - [Poly Block for protoyping](https://poly.google.com/blocks)
 
