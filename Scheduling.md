@@ -62,7 +62,7 @@ Du 23-26 octobre
 Donné par: Team Panoptic      
 Du 29-31 octobre
 
-## Week 11: "Show Me wath you got!"
+## Week 11: "Show Me what you got!"
 "Parlons bien, parlons Business... Entrainement essentiel à la survie: Le Fit Market."       
 Donné par: Eloi Strée     
 Du 5-8 novembre
