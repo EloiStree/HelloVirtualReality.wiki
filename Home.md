@@ -11,6 +11,7 @@ Avez-vous déjà rêver:
 - de sculpter sans apprendre?
 - de ralentir le temps? 
 - voir l'univers?
+- Bla bla
 
 Comprenez-vous pourquoi je me réjouis de vous apprendre la création de jeux, d'expériences et d'applications pour la réalité virtuelle!  Car avec la réalité virtuelle tous ces rêves deviennent possible!
 
