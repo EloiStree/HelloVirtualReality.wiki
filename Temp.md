@@ -1,6 +1,7 @@
 # Previous Unity Workshop
--[Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)
-
+- [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)
+- [Visual Code Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021)
+- [Snippet](https://www.youtube.com/watch?v=tGmXlUFMTpk&feature=youtu.be)
 # TDD ?
 _À quoi sert un testeur?_
 _Testeur... Gamer ou developer ?_
@@ -12,14 +13,14 @@ _Testeur... Gamer ou developer ?_
 
 
 # Debug 
-Debug.Log()
-Debug.LogWarning()
-Debug.LogError()
-Debug.Break()
-Debug.Draw()
-Profiler
-Mobile Profiler
-Break Point
+- Debug.Log()
+- Debug.LogWarning()
+- Debug.LogError()
+- Debug.Break()
+- Debug.Draw()
+- Profiler
+- Mobile Profiler
+- Break Point
 
 
 # Be a hammer not a swissknife
