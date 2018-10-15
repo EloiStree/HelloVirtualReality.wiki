@@ -1,15 +1,25 @@
+
 # VR Design: Team Lunar
 "In two day, create a virtual reality game using several virtual reality design concept.
 You have to do it in group of 8 developers using package release concept.    
 Forkable project here: https://github.com/JamsCenter/2018_10_11_TeamLunar "
 
+Video on the subjec:
+- [Mike Alger](https://youtu.be/id86HeV-Vb8)
+- [Google](https://youtu.be/-mcXAMDch7s)
+- [GDC](https://www.youtube.com/results?search_query=gdc++vr+design)
+
 Must have try:
-- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
-- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/)
-- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/)
-- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/)
+- [Cardboard: Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en) - [Video](https://www.youtube.com/watch?v=2Uf-ru2Ndvc)
+- [Steam: The Lab](https://store.steampowered.com/app/450390/The_Lab/) - [Video](https://www.youtube.com/watch?v=RtR-0waVOIA)
+- [Oculus: The Lab](https://www.oculus.com/experiences/rift/1217155751659625/) - [Video](https://youtu.be/BHQGSgo1zL4)
+- [Echo Area](https://www.oculus.com/experiences/rift/1369078409873402/) - [Video](https://youtu.be/riD-IDlnbG8?t=1237)
 - [Tilt Brush for Design](https://www.tiltbrush.com/)
 - [Poly Block for protoyping](https://poly.google.com/blocks)
+
+Game Design:
+- [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/)
+- [100 L'art du game design](https://www.amazon.fr/LArt-game-design-objectifs-concevoir/dp/2744024317)
 
 ## Atomic Package concept
 [![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
@@ -149,3 +159,17 @@ Difficulty: ***
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d02d13a-3af3-42bf-baf0-4100aba38c71_scaled.jpg)
 
 
+
+------------------------------------------------------
+# Project Proposition
+## The old game
+![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)
+
+## Artillery
+![Artillery](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
+
+## Inside the tank
+![Inside the tank](https://i.ytimg.com/vi/6MlAa9TPtbQ/maxresdefault.jpg)
+
+## Coop Sniper Like
+![](https://v6q9s5t8.ssl.hwcdn.net/wp-content/uploads/2015/03/chinese-snipers1.jpg)
