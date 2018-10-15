@@ -1,7 +1,7 @@
 # Make yourseft a gift !
 ## Challenge: Junior
 "Enpaquetez un code utile d'un de vos anciens projets pour le rendre exportable et réutilisable facilement à travers le temps."
-Vous pouvez trouver un exemple si joint: [Morse Trigger](#)
+Vous pouvez trouver un exemple si joint: [Morse Trigger](https://gitlab.com/eloistree/2018_10_15_module_morsedetector)
 ## Challenge: Expert
 "Try to explore the Unity Editor script possibilities to make a tool for future design in your team."   
 **See**: Cool to try
