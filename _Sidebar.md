@@ -12,6 +12,7 @@ _Liens temporaires au workshop_
   - [09 Oct](2018_10_09_ToDoToday)
   - [10 Oct](2018_10_10_ToDoToday)
   - [11-12 Oct](2018_10_11_ToDoToday)
+  - [16&22 Oct](#)
 - [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
 
 
