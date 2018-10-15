@@ -23,6 +23,7 @@ Vous pouvez trouver un exemple si joint: [Morse Trigger](#)
 - [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
 
 #### Must know
+[![Clean Code, we must !](https://static.ladepeche.fr/content/media/image/large/2017/12/04/intersex-lenetstan1200.jpg)](https://www.youtube.com/watch?v=HZJxjlvBbVA)
 - [Clean Code: Book](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
   - Bad code is dangerous as hell!
   - You have the responsibility to say: No!
