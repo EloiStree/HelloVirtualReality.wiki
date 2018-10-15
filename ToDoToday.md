@@ -26,7 +26,9 @@ Vous pouvez trouver un exemple si joint: [Morse Trigger](https://gitlab.com/eloi
     - |Demo
   - |Script
   - |Prefab
-  
+- Not Comments... Are the best comment !
+  - Extract method / F2 / CTRL+;
+  - Readable code > Efficient Code 
 
 #### Must know
 [![Clean Code, we must !](https://static.ladepeche.fr/content/media/image/large/2017/12/04/intersex-lenetstan1200.jpg)](https://www.youtube.com/watch?v=HZJxjlvBbVA)
