@@ -23,12 +23,20 @@ Vous pouvez trouver un exemple si joint: [Morse Trigger](#)
 - [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
 
 #### Must know
-- [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008) : Don't be lazy !
-  - Variable name
+- [Clean Code: Book](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
+  - Bad code is dangerous as hell!
+  - You have the responsibility to say: No!
+  - Bad code kill!
+- [Clean Code: Video](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008) : Don't be lazy !
+  - Meaningful Names
+  - Comments
+  - Error Handling
+  - Functions
+  - Objects and Data Structures
 - [Snippet](https://www.youtube.com/watch?v=tGmXlUFMTpk&feature=youtu.be) : Go faster
 - ~~[Go faster in Visual](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021)~~
  - Profiler / Wi-fi profiler
-
+- MIC: "L'arrivé du Débugger"
 
 #### Should know
 - [Facade](https://sourcemaking.com/design_patterns/facade) / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
