@@ -22,6 +22,9 @@ Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest
 
 ## Assets bloks
 https://poly.google.com/blocks
+-------------------------
 
+# Curved UI
+[![Asset Store: Curved](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e8ba5c78-f2cf-44d6-b220-a24371722093_scaled.jpg)](https://assetstore.unity.com/packages/tools/gui/curved-ui-vr-ready-solution-to-bend-warp-your-canvas-53258)
 
 
