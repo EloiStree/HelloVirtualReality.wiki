@@ -1,4 +1,5 @@
-# Make yourseft a gift !
+# VRTK Exploration !
+
 ## Challenge: Junior
 "Enpaquetez un code utile d'un de vos anciens projets pour le rendre exportable et réutilisable facilement à travers le temps."
 Vous pouvez trouver un exemple si joint: [Morse Trigger](#)
