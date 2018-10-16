@@ -7,10 +7,13 @@
 # Tutorial VRTK
 [![Play List VRTK](https://vrinside.jp/wp-content/uploads/VRTK-prototype-climbing.png)](https://www.youtube.com/watch?v=tMz04CqAYjw&list=PLTiD-q2AfVNJYGRdR9veojuO0t4v4idmI)
 
+# Exercice de mise à piste
+Par groupe de 2 personnes passez de scène en scène à travers les démos de VRTK.
+Il est très important de savoir les possibilités du plug-in pour les utiliser à travers les projets.
 
 # Challenge
-En pair programming à l'aide de Fork créé un outil de tire à la cible.
-Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest
+En pair programming, en forkant le projet suivant,  créé un outil de tire à la cible.      
+Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest  
 - Team 1: Tire à l'arc.
 - Team 2: Tire au shotgun.
 - Team 3: Lancé de haches.
