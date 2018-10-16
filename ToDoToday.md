@@ -80,6 +80,8 @@ _Testeur... Gamer ou developer ?_
 - Piano TV: Play Identify Amplify Notify obsonlay Test & Verify
 - [Selenium](https://www.seleniumhq.org/) / [Cucumber](https://cucumber.io/blog/2017/05/15/intro-to-bdd-and-tdd)
 - [Mantis](https://www.mantisbt.org/) / [Issues Tracker](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
+### Put some poney in your project
+![Atomimum exemple of Poney concept](https://ds1.static.rtbf.be/article/image/1248x702/e/a/0/11108a3dbfe4636cb40b84b803b2fff6-1522833614.jpg)
 
 ## For your own good
 [![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)
