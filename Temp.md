@@ -20,5 +20,8 @@ Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest
 - Team 3: A la batte de baseball.
 
 
+## Assets bloks
+https://poly.google.com/blocks
+
 
 
