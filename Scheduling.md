@@ -67,7 +67,7 @@ Du 29-31 octobre
 Donné par: Eloi Strée     
 Du 5-8 novembre
 
-## Week 12-16: Play-ground
+## Week 12-15: Play-ground
 "Démontrez-vous que vous êtes apte à vous réorienter professionnellement pour l'industrie de la réalité virtuelle en groupe".         
 Suivit par: l'ensemble des formateurs & TechnoBel
 
