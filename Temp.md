@@ -11,10 +11,10 @@
 # Challenge
 En pair programming à l'aide de Fork créé un outil de tire à la cible.
 Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest
-Team 1: Tire à l'arc.
-Team 2: Tire au shotgun.
-Team 3: Lancé de hache.
-Team 3: Lancé de hache.
+- Team 1: Tire à l'arc.
+- Team 2: Tire au shotgun.
+- Team 3: Lancé de haches.
+- Team 3: A la batte de baseball.
 
 
 
