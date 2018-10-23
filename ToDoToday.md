@@ -9,7 +9,7 @@ Vous devez savoir pitcher qui vous êtes !
 
 # Pitch
 C'est 
-[Pitch Tool](https://docs.google.com/document/d/1gMhbHM3F2lum6YyfmvBCjF1Uz9sWrRS42oAdWNqlO9I/edit?usp=sharing) - [Ready to be invested](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
+[Pitch Tool](https://docs.google.com/document/d/1gMhbHM3F2lum6YyfmvBCjF1Uz9sWrRS42oAdWNqlO9I/edit?usp=sharing) - [Ready to be invested](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing) - [Pitch Coach (Pattern)](https://docs.google.com/document/d/1ZcUgdpB1wcwojU0OUSvk7hIe0R5b8gp5LrB1Cze5Gys/edit?usp=sharing)
 
 ## Challenge of the day
 Définissez vous comme un business.    
