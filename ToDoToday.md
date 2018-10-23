@@ -8,30 +8,30 @@ Vous devez savoir pitcher qui vous êtes !
    
 
 # Pitch
+C'est 
 [Pitch Tool](https://docs.google.com/document/d/1gMhbHM3F2lum6YyfmvBCjF1Uz9sWrRS42oAdWNqlO9I/edit?usp=sharing) - [Ready to be invested](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
 
 ## Challenge of the day
-Définissez vous comme un business.   
-Et donc apprendez à vous définir:   
+Définissez vous comme un business.    
 - En 4 mots
 - En une phrase
 - En 30 seconds
 
-"Chaque déveloper à une tel spécificité qu'il faut que vous vérifiez avec votre intervenant, si vous êtes compatibles pour perdre du temps ensemble le plus vite possible"   
+"Chaque développeur à une tel spécificité qu'il faut que vous vérifiez avec votre intervenant, si vous êtes compatibles pour perdre le minimum de temps ensemble le plus vite possible"   
 Demandez à Cyril, il peut confirmer que une soirée business passe très très vite.
 
-### Objectifs de l'atelier suivant (5-6-7,8 Novembre)
+### Objectifs de l'atelier suivant (5-6-7,8 novembre)
 - En 5 minutes + 2 minutes de questions "trash"
   - Value Canvas
   - P & L Carton de bière
   - Business Canvas
   - Ready to be invested
-  - PechaKucha 20x20
+  - Pecha-Kucha 20x20
   - Show me what you got !
 
 **PS: Ne mentez jamais ! Même à vous même. Listez juste les fait.**
 
-### Validation of concept
+### Validation
  - [Dubai Hackathon Pitches](https://youtu.be/WvOlDQ3ZURQ?list=PLTFXrECXb08aKs1mmwu1nnsztBAgM_2r6&t=6)
  - [Moscow](https://www.youtube.com/watch?v=1sx5cf2FZtc)
  - Hack Borgerhout
