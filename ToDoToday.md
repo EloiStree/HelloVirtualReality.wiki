@@ -66,14 +66,14 @@ Source: [MIC Boostcamp](https://github.com/JamsCenter/2017_09_19_Wiki_Boostcamp/
 6. Refait l'exercice avec une autre personne.
 
 ### Midi: Entrainement & Carte de visite
-Entrainez-vous à pitcher votre projet de vie entre vous et/ou sur les élèves dans le couloir. Si vous vous sentez prête, créez votre carte de visite sur [Vista Print](#) en préparation du 8 novembre.
+Entrainez-vous à pitcher votre projet de vie entre vous et/ou sur les élèves dans le couloir. Si vous vous sentez prête, créez votre carte de visite sur [Vista Print](https://www.vistaprint.be/fr/) en préparation du 8 novembre.
 
 ### 4 minutes pour convaincre Fed
  - Présentez vos pitches de plan de carrière à Fred (30 secondes)
-  - Si elle arrive à devinez deux mots sur les quatres vous gagnez.
+  - Si elle arrive à devinez deux mots sur les quatre vous gagnez.
 
 ### Journée: 
-- *Fred à un projet nécessitant un dévelopeur Hololens sous Unity 3D pour une administration à la commission Européen. Elle n'a que 15 secondes par personne dans ça journée. Le budget de dévelopement est de 50.000€(= 50€) pour l'application et de 5.000€(= 5€) pour le prototypage de l'idée.*
+- *Fred à un projet nécessitant un développeur Hololens sous Unity 3D pour une administration à la commission Européen. Elle n'a que 15 secondes par personne dans ça journée. Le budget de dévelopement est de 50.000€(= 50€) pour l'application et de 5.000€(= 5€) pour le prototypage de l'idée.*
   - Vous avez 30 secondes pour la convaincre de vous donnez le projet.
   - Soyez le premier à la convaincre et assez préparé.
   - PS: Il y a des bonus cachés, réfléhissez à l'énoncé.
