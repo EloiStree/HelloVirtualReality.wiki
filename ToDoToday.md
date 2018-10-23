@@ -3,7 +3,7 @@
 [![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](https://camo.githubusercontent.com/c777b655ace539c59c43cf6a07090dedf8209361/687474703a2f2f696d672e796f75747562652e636f6d2f76692f763157694347712d5063592f6d617872657364656661756c742e6a7067)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
 Watch: https://youtu.be/v1WiCGq-PcY
 
-Mais comme nous some 7 millards... Et qu'une journée ne fait que 24 heures...      
+Mais comme nous somme 7 millards... Et qu'une journée ne fait que 24 heures...      
 Vous devez savoir pitcher qui vous êtes !
    
 
