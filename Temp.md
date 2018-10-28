@@ -1,29 +1,112 @@
-# Virtual Reality Tool Kit
-[Asset Store](https://assetstore.unity.com/packages/tools/vrtk-virtual-reality-toolkit-vr-toolkit-64131) - [GitHub](https://github.com/thestonefox/VRTK) - [Website](https://vrtoolkit.readme.io/) - [Manual](https://vrtoolkit.readme.io/docs)
-[![Play through VRTK](https://img.youtube.com/vi/MbXvuMTMEiU/maxresdefault.jpg)](https://youtu.be/MbXvuMTMEiU)
+
+# Cool to talk
+## People
+### Jérémy Leclef
+
+### Juan Bossiard
+https://www.facebook.com/juan.bossicard
+### Pablo Wild Schen
+https://www.facebook.com/pablo.wildschen?ref=br_rs
+
+### Pablo Coma 
+https://www.facebook.com/pablo.comacarpinell?ref=br_rs
+
+### Alexandre Wyns
+https://www.facebook.com/alexcestmoi
+
+## Company 
+### Hellions Cat
+### Fishing Cactus
+### Krakens
+### Dragons Slide
+### Little Big Monkey
+### Poolp.io
+
+### Ananas Gro
+### Boring Company
+
+## Bomb Slinger
+## Panoptic
+## Battle Kart
+## Red Monkey
+
+## Preview Lab
+## One Bonsai
+
+## MolenGeek Student
+## MolenGeek Entreprise
+
+# Cool link
+
+- https://www.facebook.com/popmrtbf/videos/2267547310144605/UzpfSTIzODMwMDUwNzAzNjc1NjoyNDMyNzAyMDMyMDY0NTM/
 
 
 
-# Tutorial VRTK
-[![Play List VRTK](https://vrinside.jp/wp-content/uploads/VRTK-prototype-climbing.png)](https://www.youtube.com/watch?v=tMz04CqAYjw&list=PLTiD-q2AfVNJYGRdR9veojuO0t4v4idmI)
-
-# Exercice de mise à piste
-Par groupe de 2 personnes passez de scène en scène à travers les démos de VRTK.
-Il est très important de savoir les possibilités du plug-in pour les utiliser à travers les projets.
-
-# Challenge
-En pair programming, en forkant le projet suivant,  créé un outil de tire à la cible.      
-Projet à forker: https://gitlab.com/eloistree/2018_10_16_vrtk_targetcontest  
-- Team 1: Tire à l'arc.
-- Team 2: Tire au shotgun.
-- Team 3: Lancé de haches.
-- Team 3: A la batte de baseball.
+## My life
+### Perso
+### Fishing
+### Krakens
+### Ouat
+### Denis
+### BIFFF
+### STIB
+### Experiment
+### Teaching a bit
+### Teaching a lot
+### My own projects
 
 
+## Nice to talk about in my contact
 
--------------------------
-
-# Curved UI
-[![Asset Store: Curved](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e8ba5c78-f2cf-44d6-b220-a24371722093_scaled.jpg)](https://assetstore.unity.com/packages/tools/gui/curved-ui-vr-ready-solution-to-bend-warp-your-canvas-53258)
-
-
+https://www.facebook.com/emile.sonneveld?fref=pb&hc_location=friends_tab
+https://www.facebook.com/pablo.comacarpinell?ref=br_rs
+https://www.facebook.com/alibatiste?fref=pb&hc_location=friends_tab
+https://www.facebook.com/jan.tuts?fref=pb&hc_location=friends_tab
+https://www.facebook.com/ely.xir17?fref=pb&hc_location=friends_tab
+https://www.facebook.com/tadashii1004?fref=pb&hc_location=friends_tab
+https://www.facebook.com/thomas.vanbouwel?fref=pb&hc_location=friends_tab
+https://www.facebook.com/MeChiel.vandyck?fref=pb&hc_location=friends_tab
+https://www.facebook.com/christophevigo.hermanns?fref=pb&hc_location=friends_tab
+https://www.facebook.com/benetou.fabien?fref=pb&hc_location=friends_tab
+https://www.facebook.com/bastien.gorissen?fref=pb&hc_location=friends_tab
+https://www.facebook.com/goldorachox?fref=pb&hc_location=friends_tab
+https://www.facebook.com/baghdikian.boris?fref=pb&hc_location=friends_tab
+https://www.facebook.com/loots?fref=pb&hc_location=friends_tab
+https://www.facebook.com/thibaud.gayraud1?fref=pb&hc_location=friends_tab
+https://www.facebook.com/ambroise.gram.5?fref=pb&hc_location=friends_tab
+https://www.facebook.com/fred.bourgois?fref=pb&hc_location=friends_tab
+https://www.facebook.com/anagamedeveloper?fref=pb&hc_location=friends_tab
+https://www.facebook.com/antoine.petit.1257?fref=pb&hc_location=friends_tab
+https://www.facebook.com/quentin.rose?fref=pb&hc_location=friends_tab
+https://www.facebook.com/greggyangyang?fref=pb&hc_location=friends_tab
+https://www.facebook.com/profile.php?id=100015962973482&fref=pb&hc_location=friends_tab
+https://www.facebook.com/skrzynska.patrycja?fref=pb&hc_location=friends_tab
+https://www.facebook.com/herve.verloes?fref=pb&hc_location=friends_tab
+https://www.facebook.com/francois.janssens.9?fref=pb&hc_location=friends_tab
+https://www.facebook.com/KVostretsov?fref=pb&hc_location=friends_tab
+https://www.facebook.com/jasper.goyvaerts?fref=pb&hc_location=friends_tab
+https://www.facebook.com/jeanlouisdecoster?fref=pb&hc_location=friends_tab
+https://www.facebook.com/georgios.vantsal?fref=pb&hc_location=friends_tab
+https://www.facebook.com/KashYope?fref=pb&hc_location=friends_tab
+https://www.facebook.com/jeremy.leclef?fref=pb&hc_location=friends_tab
+https://www.facebook.com/dominique.pino.3?fref=pb&hc_location=friends_tab
+https://www.facebook.com/MatteoHelleux?fref=pb&hc_location=friends_tab
+https://www.facebook.com/gadbaruch?fref=pb&hc_location=friends_tab
+https://www.facebook.com/udexog?fref=pb&hc_location=friends_tab
+https://www.facebook.com/Sephius?fref=pb&hc_location=friends_tab
+https://www.facebook.com/clnmrcndll?fref=pb&hc_location=friends_tab
+https://www.facebook.com/christophe.bernard.735?fref=pb&hc_location=friends_tab
+https://www.facebook.com/andrew.curtis.733?fref=pb&hc_location=friends_tab
+https://www.facebook.com/boukx.boucki?fref=pb&hc_location=friends_tab
+https://www.facebook.com/Frangipane.r?fref=pb&hc_location=friends_tab
+https://www.facebook.com/andrea.distefano?fref=pb&hc_location=friends_tab
+https://www.facebook.com/violette.nys?fref=pb&hc_location=friends_tab
+https://www.facebook.com/sebsmax?fref=pb&hc_location=friends_tab
+https://www.facebook.com/pierre.gd.9?fref=pb&hc_location=friends_tab
+https://www.facebook.com/corentin.ballieuxcosandierinterim?fref=pb&hc_location=friends_tab
+https://www.facebook.com/geert.deleeuw.7?fref=pb&hc_location=friends_tab
+https://www.facebook.com/ava.dobrynine?fref=pb&hc_location=friends_tab
+https://www.facebook.com/brnrdfrncs?fref=pb&hc_location=friends_tab
+https://www.facebook.com/haunted.tie.92?fref=pb&hc_location=friends_tab
+https://www.facebook.com/monsterkid.irl?fref=pb&hc_location=friends_tab
+https://www.facebook.com/jean.wilfart?fref=pb&hc_location=friends_tab
