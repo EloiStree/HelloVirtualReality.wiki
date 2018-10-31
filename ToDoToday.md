@@ -1,4 +1,21 @@
+# Value Canvas & BMC
+## Value Canvas
+"Identifier une peine et s'assurer de bien la résoudre" 
+![Value Canvas Image](https://cdn-images-1.medium.com/max/1600/1*kdwskZeWswoK6P1gYTEz6w.jpeg)
 
+## Business Canvas Model
+- Le meilleur conseil: "Echoué, échoué le plus vite possible".
+- "Eviter d'échouer en se basant sur des hypothèses".
+![Business Model Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
+
+## Ben Piquard
+![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)
+[Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)     
+[LinkedIn](https://www.linkedin.com/in/benpiquard/)
+
+
+
+---------------------------------------------------
 # Don't find a job, have fun with your skills !!!
 [![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](https://camo.githubusercontent.com/c777b655ace539c59c43cf6a07090dedf8209361/687474703a2f2f696d672e796f75747562652e636f6d2f76692f763157694347712d5063592f6d617872657364656661756c742e6a7067)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
 Watch: https://youtu.be/v1WiCGq-PcY
