@@ -1,97 +1,213 @@
-# Make yourseft a gift !
-## Challenge: Junior
-"Enpaquetez un code utile d'un de vos anciens projets pour le rendre exportable et réutilisable facilement à travers le temps."
-Vous pouvez trouver un exemple si joint: [Morse Trigger](#)
-## Challenge: Expert
-"Try to explore the Unity Editor script possibilities to make a tool for future design in your team."   
-**See**: Cool to try
+# Learn from my mistakes
+[![https://www.youtube.com/watch?v=WlxRwGwRS4w](https://img.youtube.com/vi/WlxRwGwRS4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
+["Strength, mastery... but weakness, folly, failure also... yes, failure most of all... the greatest teacher, failure is." -Master Yoda](https://www.youtube.com/watch?v=WlxRwGwRS4w)
 
 
-### Minium to use
-- [Unity MonoBehaviour State](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
-- Debug.Log() / Debug.LogWarning() / Debug.LogError()
-- Debug.Break() / Debug.DrawLine() /Break Point
-- [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
-- [Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
-- [Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)
-- [MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor) / OnValiate() / Reset()
-- [UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent)  / [Delegate](https://openclassrooms.com/forum/sujet/qui-peut-me-clarifier-les-delegues)
-- [Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)
-- [Inspector Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#inspector-edition)
-- [Script Attributes](https://docs.unity3d.com/ScriptReference/SerializeField.html) / [Editor Script](https://docs.unity3d.com/ScriptReference/Editor.html)
-- TagScript / [Tag](https://docs.unity3d.com/560/Documentation/Manual/Tags.html) / [Layer](https://docs.unity3d.com/560/Documentation/Manual/Layers.html)
-- [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
+## How it work
+![Image/WebRef/FailFailFail.PNG](Image/WebRef/FailFailFail.PNG)
 
-#### Must know
-- [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008) : Don't be lazy !
-  - Variable name
-- [Snippet](https://www.youtube.com/watch?v=tGmXlUFMTpk&feature=youtu.be) : Go faster
-- ~~[Go faster in Visual](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021)~~
- - Profiler / Wi-fi profiler
+------------------------------------------
+# Exercice
+## Où voulez-vous travaillez
+Le 9 novembre vous allez rencontrer des patrons de tout horizon. Pour mieux les comprendre voyons ensemble quel type de poste, ils peuvent vous proposer.
+
+------------------------------------------
+## Scheduling
+### 20 minutes: Mes erreurs de parcours 
+d 
+### 20 Minutes: Eco-system digital belge 
+- Fishing Cactus
 
 
-#### Should know
-- [Facade](https://sourcemaking.com/design_patterns/facade) / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
-- Observer / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)
-- Singleton + FlyWeight + Facade 
-- Facade Static 
-  - (Vous n'êtes pas seul ! Designer ?)
-  - 10% Technique - 90% Communication
-- Profiler
+------------------------------------------
+
+## Question
+### Quel est la durée de vie d'un programmeur en entreprise?
+- 1 semaine - 3 semaines - 3 mois - 3 ans - 5 ans - 10 ans ?
+
+### Est-ce profitable d'engager un stagiaire?
+- A votre avis quel sont les avantages?
+- A votre avis quel sont les désavantages?
+- Peut-on récalmer un salaire en étant stagiaire?
+- Y a t il moyen de faire des stages sans formation?
+
+### Salaire: Junior - Senior - Freelance
+- A votre avis quel est le salaire d'un développeur?
+- Quel est la différence entre un employer et un freelance?
+- Le monde du jeu vidéo demande plus de compétences,de passion et de dédication qu'un job de développeur (en général)... cela veut-il dire que l'on est mieux payé ?
+
+### Passion ?
+- Développeur de jeux vidéo est un rêve d'enfant. Alors à votre avis pourquoi les développeurs en général nous donnes l'impressions dans leur jeu de rien en avoir à foutre?
+-  A votre avis c'est quoi la vie d'un développeur dans une entreprise de:
+   - 100-300 personnes?
+   - 50 personnes?
+   - 20 personnes?
+   - 10 personnes?
+   - 5 personnes? 
+   - 2-3 personnes?
+   - En Solo?
+
+### Lead programmeur - Programmeur
+- Quel est la différence entre un lead programmeur et un programmeur ?
+- Un lead programmeur est-il plus qualifié qu'un programmeur?
 
 
-#### Cool to try
+### Seul on va plus vite mais ensemble on va plus loin
+- Si on utilise 9 femmes, peut on faire une enfant en 1 mois?
+- Pour travailler ensemble qu'elles sont les solutions que l'on peut utiliser en tant que développeur?
 
 
-- [UnityPackage](https://docs.unity3d.com/Manual/AssetPackages.html)
-- Créer un Toolbox personnel sous Git
-- [Lancez une fenêtre depuis un menu](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#menu-edition)
-- [Créez une fenêtre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition)
-- [Affichez des informations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition-option)
-- [Créez un snippet pour visual](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021#snippet)
-- [Soumettre un code sur l'asset store](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23025#asset-store)
-- [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) / [Json.Net](https://www.assetstore.unity3d.com/en/#!/content/11347)([Source](https://www.newtonsoft.com/json)) / [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
-- [Inheritance](https://www.tutorialspoint.com/csharp/csharp_inheritance.htm) / [Composite](https://sourcemaking.com/design_patterns/composite) / [UML](https://www.google.be/search?q=uml&oq=uml&aqs=chrome..69i57j35i39j0l4.634j0j4&sourceid=chrome&ie=UTF-8)([Playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92LhFsqilBGs106YrNb6D_R5))
+------------------------------------------
+# métier
+## Junior Java
++ Super bon salaire avec Bonus
+- Chiant comme la mort
+- Plus c'est chiant plus vous êtes payé.
+
+## Fishing Cactus: Testeur
++ Super intéressant pour apprendre le métier
+- Vous êtes la peste pour les dévelopeurs ^^.
++ Piano TV 
+
+## Fishing Cactus: Proto VR
++ Très agréable de faire un stage en mi-temps
+- Si vous ne vous rendez pas social et indispensable vous ne ferez que le stage
+
+## Vigo Universal
+- N'ayez pas peur des défits. 
+- Vous laissez pas impressionner par un test. 
+Il est graduellement complex pour mesurer votre niveau par pour savoir si vous êtes le développeur parfait
+- Le monde est petit en Belgique... Et en Europe...
+
+
+## Krakens: Kinect & VR
++ La recherche est dévelopment est un super bon métier 
+- L'achat de plug-in à l'excès...
+- Notion de stagiaires en Belgique
++ Un stagiaire est néfaste à une entreprise sur le cours therme
+ - Formation
+ - Bug & code puant
+ - Former pour ne pas utiliser
++ Recheche d'un partenaire programmer
+- Être chef d'entreprise ne permet plus d'être programmeur 
+- Attendez pas la réponse d'un employeur. 
  
+## Couveause (Technocité)
+- Si vous vous sentez pret, au chomage indemnisé et si vous êtes en équipe. Sautez sur l'occasion.
+- Pas de place pour les amourettes. Et les choix gentilets: Jérémy.
+- "N'écoutez pas les gens qui vous disent que c'est impossible". Ex: toby
 
----------------------------------
-# Sujet intéressant à aborder
-## TDD ?
-_À quoi sert un testeur?_     
-_Testeur... Gamer ou developer ?_    
-- [IDD: Test Drive Development](https://en.wikipedia.org/wiki/Test-driven_development)
-- Piano TV: Play Identify Amplify Notify obsonlay Test & Verify
-- [Selenium](https://www.seleniumhq.org/) / [Cucumber](https://cucumber.io/blog/2017/05/15/intro-to-bdd-and-tdd)
-- [Mantis](https://www.mantisbt.org/) / [Issues Tracker](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
-
-## For your own good
-[![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)
-1. [1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s): Tried to build his own game engine for his game as a beginner       
-2. [2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s): Started on a game that was too big (scope is to big)   
-3. [4:45](https://www.youtube.com/watch?v=DbySIjG_wgg&t=285s): Didn't show anybody his game       
-4. [8:04](https://www.youtube.com/watch?v=DbySIjG_wgg&t=484s): Tried to please everybody with his game       
-5. [11:07](https://www.youtube.com/watch?v=DbySIjG_wgg&t=667s): Got stuck in perfectionism﻿     
-*[67 Tips for developer](http://gdu.io/insiders?ref=yt)([PDF](http://gdu.io/downloads/67-tips-for-game-developers.pdf))*      
-
-## Be a hammer not a swissknife
-Do one thing well | Not every thing possible
--|-
-![Hammer](https://s.s-bol.com/imgbase0/imagebase3/large/FC/8/3/2/5/9200000020705238.jpg) | ![Swissknife](https://s.s-bol.com/imgbase0/imagebase3/large/FC/7/5/8/4/9200000002924857.jpg)
-
-## Asset store
-[![](http://img.youtube.com/vi/yCKSxEgz2XI/maxresdefault.jpg)](https://youtu.be/yCKSxEgz2XI)       
-How to publish on the asset store ? [Manual](https://unity3d.com/fr/asset-store/sell-assets), [Y: Official Tuto](https://youtu.be/yCKSxEgz2XI), [Y:Step By Step](https://youtu.be/qIWDZgVIdGg)
-
-## Guru: Pattern, Refactoring
-[![Go to Guru Website](https://refactoring.guru/images/content-public/index-design-patterns.png)](https://refactoring.guru/refactoring)      
-https://refactoring.guru/refactoring
--------------------------------------------
-## Unity Editor
-_Un artiste crée ses propres outils_              
-[![](https://static.boredpanda.com/blog/wp-content/uploads/2017/01/spray-paint-art-planets-leaf-skech-fb.png)](https://youtu.be/kp_vi1vFW6s?t=547)
-[Outils d'artiste](http://e-cours-arts-plastiques.com/les-etonnants-outils-et-machines-des-artistes/) - [Painting Pattern](https://youtu.be/gHT1d4Esoxg?t=585) - [Spray Painting](https://youtu.be/kp_vi1vFW6s?t=547)
-
-Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014) ([Eloi example](https://github.com/JamsCenter/2017_12_16_EditorExploration))
+## Ouat
+- Reprendre le code de quelqu'un autre c'est immonde.
+- Quand vous quittez le job laisser le code propre à quelqu'un autre c'est impossible. Sauf si vous le fait progressivement
+- Ne vous laisser pas imposer des deathlines tout les semaines. 
+- La deathline d'un commercial est toujours urgent vous laissez pas intimidé.
+- Ne vous engagez pas dans un PFI ou stage d'entreprise si ils n'ont pas de médior ou senior developer pour vous prendre en charge.
+- Le cruch n'est pas tolérable. Mais vous devrez le toléré jussqu'à ce que vous ayez les compétences et le tact de ne plus le faire.
+- Si vous êtes employé n'ayez pas de rêve personnel. Sachez que vous travailler pour le rêve de quelqu'un autre.
++ Une entreprise dépent des développeurs mais sans tout l'équipe une entreprise n'est rien.
++ "Tout le monde est remplacable."
++ Trouver votre "Blue Ocean" et vous pouvez en vivre longtemps.
 
 
+## Denis
+- Les programmeurs se sous estiment toujours
+- Du boulot il y en a dans tout les coins
+- Savoir se faire payer n'est pas dans les compétences d'un programmeur.Laisser le à un "partenaire".
+- "Ne jamais dire non à ce qui est surement impossible." 
+- "Dire non à ce que vous ne voulez pas"
+- Tout projet commence par une rencontre et des discussions
+- Tout projet nécessite un démo pour convaincre et repésenter
+- Un développeur qui a des notions de marketing est mortel pour le portefeuille des clients!
+- Un développeur freelance ne connait pas le mot sommeil... 
+- Un développeur freelance pleure de rire quand on lui par le de "vacance" True story.
+
+## Euromag
+- J'ai juste apris à cadré ^^ et faire des lives. Ce qui est déjà bien. 
+- Une emploi secondaire ne permet pas de travailler sur ses projets
+- Si c'est pas noir sur blanc, vous vous fait avoir.
+- Les petits commercent payent aussi si vous leur êtes utile.
+- Le pire, c'est pas le heure de travail. C'est ce qu'il y a derrière que le client ne voit pas.
+- Toujours prévoir une backdoor dans un projet.
+
+## Pool.io
+- A être assis entre deux chaises ont fait pas grands choses de concrète.
+- "15.000€"
+- Si vous êtes bon à quelque chose. Tout le monde vous contact dans tout les sens.
+- Entreprise sans l'être. SMartBe
+  - Avantage
+  - Deavantage
+
+
+## BIFFF
+- Pas de investissement, c'est le mieur investissement.
+- Les subsides ne comptent que comme bonus dans un financement.
+- Si le projet prend du temps, demandez un acompte.
+
+
+## STIB
+- Deux ans et le rein solide
+- Marché publique et ses défauts
+- Travailler avec un équipe
+### Up-Way - Upway
+- L'importance d'avoir confiance en son équipe
+- L'importance de partenaire et du travail d'équipe
+
+## Jams.Center
+- Recherche et dévelopment
+- Caméra 360 / Logiciel 360
+- "2000€ pour 48H de prototype"
+
+
+### Coworking place
+- Digityser
+- MolenGeek
+- Creative
+- Co.Station
+- Factory Forty
+
+### Big Bad Wolf (Kinect)
+- Super stressant 
+- Surtout quand vous avez des bugs
+- Coût de l'hotel
+- Travail en télé-travail
+
+## Hackathon Coaching
+- Beligum
+- Head hunter
+- Super good project
+- Archivage
+- Y4PT
+
+## Teaching
+- 1 journée de excellent cours = 7 jours de préparation
+- 1 journée de bon cours = 3 jours de préparation
+- 1 journée de cours = 2 jours de prépartion
+### Small workshop
+- 1-6 jours
+### Small formation
+- 1-3 semaines
+### Big formation
+- 1-6 mois
+
+## Side projects / Recrutement
+- Il y a une énorme demande de développeurs.
+- C'est super dur de trouver le développeurs qui correspond
+- Partager les clients, recevez des clients.
+
+## Et voilà
+- To be continued
+
+-------------------------------------
+# Hackathon
+
+## Apathon
+- Un projet simple mais fini est toujours mieux
+- Un beau costard est toujours un plus pour convaincre
+- 10% Technique 80% Communication 10% démonstration = Recette gagnate
+
+## Gear VR
+- Un lead programmer est une personne qui ne programme pas.
+- Porteur de projet de fait rien que s'assuré de la bon entend des équipes.
+- C'est pas en engagent 9 femmes que l'on peut créer un enfant en un mois.
 
