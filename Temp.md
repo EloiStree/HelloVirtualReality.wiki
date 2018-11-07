@@ -1,4 +1,4 @@
-# Show me what you got !"
+# "Show me what you got !"
 ![Image SMWYG](https://i.t3hwin.com/2016/08/Show-me-what-you-got-Rick-and-Morty.jpg)    
 Le but de la journée est de valider le projet des quatre semaines qui arrivent.
 Montrez nous ce que vous avez et vos objectifs.
