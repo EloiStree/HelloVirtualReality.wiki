@@ -37,10 +37,10 @@ Recherchez les entreprises travaillant dans le jeu vidéo Belge.
 
 ### Reward
 - *Meilleur dans l'exercice de 9h, soit:* 
-  - Cornet de pattes + Sandwitch 
+  - Cornet de pâtes + Sandwitch 
   - un vrai café avant le train où je réponds à tout vos questions.
 - *Meilleurs dans l'exercice de 10h30, soit:*
-  - Cornet de pattes
+  - Pack de bières
 - *Meilleurs dans l'exercice de 13h00, soit:*
   - Pack de bières
   - un vrai café avant le train où je réponds à tout vos questions.
