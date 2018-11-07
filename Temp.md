@@ -5,7 +5,7 @@ Montrez nous ce que vous avez et vos objectifs.
 
 ## Temps
 - 30 secondes de pitch ( Aide: [Pitch 30 secondes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing))
-"My startup <name> is working on <offering> to help, <target customer> to solve their <pain-point> by your <secret sauce>"
+"My startup |name| is working on |offering| to help, |target customer| to solve their |pain-point| by your |secret sauce|"
 - 4 minutes: Pitch/GCD ( Aide: [Pitch 3 minutes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing) - [One GCD Example](https://docs.google.com/document/d/1mojD1YjD4JLC6stRxIcl9wooiBfaj08uxH0iLRHrRB8/edit?usp=sharing) )
   - Description de projet
   - Cible(s) de l'application
