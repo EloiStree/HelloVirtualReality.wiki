@@ -1,0 +1,3 @@
+# Comprendre un patron
+Le Business model canvas est un outil vivant permettant de tenir le compte des hypothèses qu'un start-up se fait. Le but de ce schéma est déchouer le plus vite possible jusqu'à ne plus avoir des hypothèses des validations d'un entrperise qui fait de l'argent avec presque 0% de risques.
+## BMC example
