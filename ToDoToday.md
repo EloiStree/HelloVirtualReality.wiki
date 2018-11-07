@@ -54,7 +54,4 @@ Recherchez les entreprises travaillant dans le jeu vidéo Belge.
 ## En fonction du matin
 [Comprendre un patron](ComprendreUnPatron)
 
-------------
-## Mon parcours
-En fonction de si ça vous intéresses
-[Temp2](Temp2)
+
