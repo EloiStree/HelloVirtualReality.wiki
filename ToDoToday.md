@@ -36,7 +36,7 @@ Recherchez les entreprises travaillant dans le jeu vidéo Belge.
    - Utilisez le [File Pattern](FilePattern)
 
 ### Reward
-- *Meilleurd dans l'exercice de 9h, soit:* 
+- *Meilleur dans l'exercice de 9h, soit:* 
   - Cornet de pattes + Sandwitch 
   - un vrai café avant le train où je réponds à tout vos questions.
 - *Meilleurs dans l'exercice de 10h30, soit:*
