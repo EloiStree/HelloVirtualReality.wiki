@@ -12,8 +12,8 @@ Montrez nous ce que vous avez et vos objectifs.
   - Pain you try to solve
   - Unique Selling Point  
   - Your Business Model
-  - Call to action 
-- 2 Minutes de questions
+- 1 minutes call to action 
+- 2 minutes de questions
   - Préparez vous aux questions de Fred.
 
 
