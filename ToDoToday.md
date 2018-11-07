@@ -32,7 +32,7 @@ Recherchez les entreprises travaillant dans le jeu vidéo Belge.
 - 30 minutes chronos
 - Minimum deux entreprises
 - Seulement les Pull Request sont valides
-- Git: https://github.com/JamsCenter/2018_10_09_GroupDesignVR
+- Git:https://github.com/JamsCenter/2018_11_07_BelgiumEcoSystemExercice
    - Utilisez le [File Pattern](FilePattern)
 
 ### Reward
