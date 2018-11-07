@@ -16,5 +16,8 @@ Montrez nous ce que vous avez et vos objectifs.
 - 1 minutes: Call to action 
 - 2 minutes: Questions/réponses
 
+Reminder:
+- [Ready to be invested](https://docs.google.com/spreadsheets/d/1puNuN12GTW64Vue0MGW3imE4LGAhJfQKh9aLAubar20/edit?usp=sharing)
+
 
 
