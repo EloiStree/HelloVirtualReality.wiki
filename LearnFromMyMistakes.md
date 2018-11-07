@@ -12,14 +12,6 @@
 Le 9 novembre vous allez rencontrer des patrons de tout horizon. Pour mieux les comprendre voyons ensemble quel type de poste, ils peuvent vous proposer.
 
 ------------------------------------------
-## Scheduling
-### 20 minutes: Mes erreurs de parcours 
-d 
-### 20 Minutes: Eco-system digital belge 
-- Fishing Cactus
-
-
-------------------------------------------
 
 ## Question
 ### Quel est la durée de vie d'un programmeur en entreprise?
