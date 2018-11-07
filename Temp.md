@@ -7,13 +7,14 @@ Montrez nous ce que vous avez et vos objectifs.
 - 30 secondes de pitch ( Aide: [Pitch 30 secondes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing))
 "My startup <name> is working on <offering> to help, <target customer> to solve their <pain-point> by your <secret sauce>"
 - 4 minutes: Pitch/GCD ( Aide: [Pitch 3 minutes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing) - [One GCD Example](https://docs.google.com/document/d/1mojD1YjD4JLC6stRxIcl9wooiBfaj08uxH0iLRHrRB8/edit?usp=sharing) )
-  - What is your/company name & what is it about
-  - Customer Segment/target
-  - Pain you try to solve
+  - Description de projet
+  - Cible(s) de l'application
+  - Pain que vous résolvez ?
   - Unique Selling Point  
-  - Your Business Model
-- 1 minutes: call to action 
-- 2 minutes: de questions
-  - Préparez vous aux questions de Fred.
+  - Buisness Model Canvas (basic)
+  - Milestone des quatre semaines
+- 1 minutes: Call to action 
+- 2 minutes: Questions/réponses
+
 
 
