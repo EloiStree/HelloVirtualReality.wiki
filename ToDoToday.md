@@ -8,6 +8,11 @@
 Accédez au [brouillion](LearnFromMyMistakes)
 
 ---------------------------------------
+## Ben Piquard
+![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)       
+[Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)   
+
+---------------------------------------
 # To Do Today
 ## Objectif
 - "Apprendre les possibilitées d'emploi en Belgique"
