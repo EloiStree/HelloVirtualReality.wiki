@@ -23,6 +23,9 @@ Mais pour cela, il vous manque quelque chose...
 - "Eviter d'échouer en se basant sur des hypothèses".
 ![Business Model Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
 
+## Ready to be invested
+[![Chart image](https://user-images.githubusercontent.com/20149493/49766487-bfbf0280-fcd5-11e8-825a-526ba0e677e7.png)](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
+
 ## Ben Piquard
 ![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)       
 [Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)     
