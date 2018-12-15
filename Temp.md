@@ -1,55 +1,23 @@
-# To Do Today
-## Learn from my mistakes
-[![https://www.youtube.com/watch?v=WlxRwGwRS4w](https://img.youtube.com/vi/WlxRwGwRS4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
-["Strength, mastery... but weakness, folly, failure also... yes, failure most of all... the greatest teacher, failure is." -Master Yoda](https://www.youtube.com/watch?v=WlxRwGwRS4w)
- 
-**(Annulé) Mais j'invite les personnes intéressées à me demandé le cours en apparté si ils désirent l'avoir. Ou autour d'un café si vous êtes deux. Trop théorie et chiant, je aurais endormi la moitié de classe. Et pour le faire bien, j'ai besoin de 3 jours de préparation et minimum 8H de cours o_O**
+# "Show me what you got !"
+![Image SMWYG](https://i.t3hwin.com/2016/08/Show-me-what-you-got-Rick-and-Morty.jpg)    
+Le but de la journée est de valider le projet des quatre semaines qui arrivent.
+Montrez nous ce que vous avez et vos objectifs.
 
-Accédez au [brouillion](LearnFromMyMistakes)
+## Temps
+- 30 secondes de pitch ( Aide: [Pitch 30 secondes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing))       
+"My startup |name| is working on |offering| to help, |target customer| to solve their |pain-point| by your |secret sauce|"
+- 4 minutes: Pitch/GCD ( Aide: [Pitch 3 minutes](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing) - [One GCD Example](https://docs.google.com/document/d/1mojD1YjD4JLC6stRxIcl9wooiBfaj08uxH0iLRHrRB8/edit?usp=sharing) )
+  - Description de projet
+  - Cible(s) de l'application
+  - Pain que vous résolvez ?
+  - Unique Selling Point  
+  - Buisness Model Canvas (basic)
+  - Milestone des quatre semaines
+- 1 minutes: Call to action 
+- 2 minutes: Questions/réponses
 
----------------------------------------
-# To Do Today
-## Objectif
-- "Apprendre les possibilitées d'emploi en Belgique"
-- "Apprendre les éco-systems Belge dans l'industrie du jeu vidéo"
+Reminder:
+- [Ready to be invested](https://docs.google.com/spreadsheets/d/1puNuN12GTW64Vue0MGW3imE4LGAhJfQKh9aLAubar20/edit?usp=sharing)
 
-## Exercice de la journée
-Recherchez les entreprises travaillant dans le jeu vidéo Belge.
-- Nom de l'entreprise (1 point)
-- Logo de l'entreprise (1 point)
-- Fondateur(s) de l'entreprise (1 point)
-- Lead développeurs de l'entreprise (3 points)
-- Nombre d'employers (2 points)
-- Site web (1 point)
-- Client cible (3 points)
-- Pitch en 4 mots (2 points)
-- Pitch en une phrase (4 points)
-- Bonus: 
-  - 5 points: Tout les informations ont été trouvées
-  - 0-5 points: Vous pensez pouvoir travail dans l'entreprise et savez me justifier pourquoi. (0-5 en fonction de la réponse)
 
-**Règles:**
-- 30 minutes chronos
-- Minimum deux entreprises
-- Seulement les Pull Request sont valides
-- Git: https://github.com/JamsCenter/2018_10_09_GroupDesignVR
-   - Utilisez le [File Pattern](FilePattern)
 
-### Reward
-- *Meilleurd dans l'exercice de 9h, soit:* 
-  - Cornet de pattes + Sandwitch 
-  - un vrai café avant le train où je réponds à tout vos questions.
-- *Meilleurs dans l'exercice de 10h30, soit:*
-  - Cornet de pattes
-- *Meilleurs dans l'exercice de 13h00, soit:*
-  - Pack de bières
-  - un vrai café avant le train où je réponds à tout vos questions.
-
-------------
-## En fonction du matin
-[Comprendre un patron](ComprendreUnPatron)
-
-------------
-## Mon parcours
-En fonction de si ça vous intéresses
-[Temp2](Temp2)
