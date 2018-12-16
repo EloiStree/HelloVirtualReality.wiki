@@ -587,7 +587,7 @@ _Mini présentation vidéo chaque semaine publier en ligne_
 - Jeu mobile = Faire passer le temps dans une situation mortellement ennuyeuse.
 
 ### Value Canvas
-![Img Value Canvas](https://www.creatlr.com/media/workshops/canvas_img/bb04a27aee4942bd872ee947808eaa1b.png)
+![Img Value Canvas](Image/Img_Value_Canvas.png)
 ### Buisness Canvas
 ![Img Buisness Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
 
