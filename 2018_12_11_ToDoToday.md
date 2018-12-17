@@ -16,25 +16,25 @@ Mais pour cela, il vous manque quelque chose...
 
 ## Value Canvas
 "Identifier une peine et s'assurer de bien la résoudre" 
-![Value Canvas Image](https://cdn-images-1.medium.com/max/1600/1*kdwskZeWswoK6P1gYTEz6w.jpeg)
+![Value Canvas Image](Image/b09ro7vu58lt1nregg59ilbkzxngtk51.jpeg)
 
 ## Business Canvas Model
 - Le meilleur conseil: "Echoué, échoué le plus vite possible".
 - "Eviter d'échouer en se basant sur des hypothèses".
-![Business Model Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
+![Business Model Canvas](Image/s69mdz7mla7tps6bgemrjfkdmslfmlbo.png)
 
 ## Ready to be invested
-[![Chart image](https://user-images.githubusercontent.com/20149493/49766487-bfbf0280-fcd5-11e8-825a-526ba0e677e7.png)](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
+[![Chart image](Image/07681ahkl5dxf00lxf42rsjv0ypla4g2.png)](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
 
 ## Ben Piquard
-![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)       
+![Ben Piquard](Image/v5tk10665pnf7j6kdmipral4471sz9sl.png)       
 [Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)     
  - [LinkedIn](https://www.linkedin.com/in/benpiquard/)
 
 
 ---------------------------------------------------
 # Don't find a job, have fun with your skills !!!
-[![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](https://camo.githubusercontent.com/c777b655ace539c59c43cf6a07090dedf8209361/687474703a2f2f696d672e796f75747562652e636f6d2f76692f763157694347712d5063592f6d617872657364656661756c742e6a7067)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
+[![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](Image/e6agvbcguzd9z7r1uppsklsnlcn7ovet.png)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
 Watch: https://youtu.be/v1WiCGq-PcY
 
 Mais comme nous somme 7 millards... Et qu'une journée ne fait que 24 heures... Vous devez savoir pitcher qui vous êtes !
@@ -88,14 +88,14 @@ Listez juste les faits. Qui vous mène là où vous êtes**
 ## Example of Pitch & GCD
 
 ### Macro Tool
-[![https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495](https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495)](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)        
+[![https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495](Image/b0lrtte9mkm7dxnek1o774k9e08fe80m.png)](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)        
 Link: [Pitch Reminder](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)
 
 ### Rubik Cube World
-[![https://photos.app.goo.gl/aj43gaS38NFKR7Xv5](https://lh3.googleusercontent.com/v0ZeP4EUrFdNa-hRzWEKORHSbmhz0ZzyRcq2uBoXIO78EY8LRLirpbTicu6ppbGAkuCG7vEW9pNhYZqZjCCUE51kxmIeaMx_csm8tDIa4mFJBCfSQiK50uwgixiMS4wQVZfoR5IBaI2uQLBJYnh3HgaMM80cuAjFWLtYn5tA7ELJ4q9VnAQzEzXXFyXTOtMingrCuKJgMVkuXcbRRlb09cSz6xDOYHkZpwXEQvwydy6-QEMTAxOXbACneSRbyk2mpK1Cj3Z1QrKFW0PtDmugcVscxKmr9hBp4jUlXouymSIUOWfZfj1zEi2nc0XJZAu9pyoa0EoBcqXNWRbjj0BUvPl3bUkA0Y5Pq5HuybUeDxAmDE0_ajPz8LNlLCBSP67Y_VhFs1vkicInzRjtKDvBq0EVFkSJlujWbNLjLBgdnLFAS26JnuXc_pwSqwOy-YMcqlCnZO8UZQ4yw86gpbu_9uZkd7qC1iMQMV5h1U0u8OvZw18dF5NFcrJ4Jevk_nHpn7koQWfCq7QOjxbMDb8LDMr-V-ByOj-HVzuY6GuKJeCFNbIlAboTKcxj1PIPwhaMDHUviYZTzUWBSV_HDV-g_1iMffx75kErd-eN7EZ_FkDMcncY4Mx0PXreqgieI0kPkk6zKwKShPIt4PVe0K6BsY-kclL7MZSV4lI-ZZUyDy_4eWxR6gNjHImp=w597-h365-no)](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)        
+[![https://photos.app.goo.gl/aj43gaS38NFKR7Xv5](Image/23kubdsbkzbc441tllttxdg1h990me2k.png)](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)        
 [Album](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)  - [GDC & Pitch](https://docs.google.com/document/d/1mojD1YjD4JLC6stRxIcl9wooiBfaj08uxH0iLRHrRB8/edit?usp=sharing)
 
 ### Excellent Pitch: Poly Jammer
-[![https://www.youtube.com/watch?v=Z-a6DAgTaTo](https://img.youtube.com/vi/Z-a6DAgTaTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=Z-a6DAgTaTo)        
+[![https://www.youtube.com/watch?v=Z-a6DAgTaTo](Image/j456o1yilepplpg8krvdfk317sglrlgx.jpg)](https://www.youtube.com/watch?v=Z-a6DAgTaTo)        
 [Watch the video](https://www.youtube.com/watch?v=Z-a6DAgTaTo)      
 

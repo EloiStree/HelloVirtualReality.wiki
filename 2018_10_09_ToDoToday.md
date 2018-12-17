@@ -1,4 +1,4 @@
-[![https://youtu.be/TYyGNXcQ5wQ](https://img.youtube.com/vi/TYyGNXcQ5wQ/maxresdefault.jpg)](https://youtu.be/TYyGNXcQ5wQ)
+[![https://youtu.be/TYyGNXcQ5wQ](Image/gmakbcs24ppfaallpdgh8dj9vugzk2gx.jpg)](https://youtu.be/TYyGNXcQ5wQ)
 [Video](https://youtu.be/TYyGNXcQ5wQ) - [Solution](https://gitlab.com/eloistree/2018_10_08_bokingquaternion)
 
 ## Objectifs:

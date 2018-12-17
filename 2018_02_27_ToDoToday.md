@@ -3,7 +3,7 @@ _Explorez et experimentez le monde de la réalité virtuelle sous Cardboard, Gea
 
 -> [Niveau général](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0) <-
 
-![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
+![](Image/rm8zk2b94cv5oacuk19ogan1kky0k57i.jpg)
 - Laboratory: 
   - ~~[Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/)~~ 
   - ~~[Steam VR/ The Lab](http://store.steampowered.com/app/450390/The_Lab/)~~ 

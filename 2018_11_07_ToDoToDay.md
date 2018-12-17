@@ -1,6 +1,6 @@
 # To Do Today
 ## Learn from my mistakes
-[![https://www.youtube.com/watch?v=WlxRwGwRS4w](https://img.youtube.com/vi/WlxRwGwRS4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
+[![https://www.youtube.com/watch?v=WlxRwGwRS4w](Image/l9h1v6xl7ppakpd0plego119lsncknuk.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
 ["Strength, mastery... but weakness, folly, failure also... yes, failure most of all... the greatest teacher, failure is." -Master Yoda](https://www.youtube.com/watch?v=WlxRwGwRS4w)
  
 **(Annulé) Mais j'invite les personnes intéressées à me demandé le cours en apparté si ils désirent l'avoir. Ou autour d'un café si vous êtes deux. Trop théorie et chiant, je aurais endormi la moitié de classe. Et pour le faire bien, j'ai besoin de 3 jours de préparation et minimum 8H de cours o_O**
@@ -9,7 +9,7 @@ Accédez au [brouillion](LearnFromMyMistakes)
 
 ---------------------------------------
 ## Ben Piquard
-![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)       
+![Ben Piquard](Image/od3az1j0e46e2tmc46kdh70demjvbg4c.png)       
 [Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)   
 
 ---------------------------------------

@@ -1,6 +1,6 @@
 # Company Name
 [Website](#) - [Facebook](#) - [LinkedIn](#) - [Twitter](#)  
-![Logo de l' entreprise](NoLogo.png)
+![Logo de l' entreprise](Image/84xcpueahgkk604a14zk8332vrigivxn.png)
 ## Pitch
 **4 mots**: Hey - Mon - Ami - Patates
 **Phrase**: ...

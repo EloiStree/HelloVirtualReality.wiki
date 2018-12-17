@@ -31,7 +31,7 @@ Vous pouvez trouver un exemple si joint: [Morse Trigger](https://gitlab.com/eloi
   - Readable code > Efficient Code 
 
 #### Must know
-[![Clean Code, we must !](https://static.ladepeche.fr/content/media/image/large/2017/12/04/intersex-lenetstan1200.jpg)](https://www.youtube.com/watch?v=HZJxjlvBbVA)
+[![Clean Code, we must !](Image/b38b8ulria3sxov3v9nryayx1vlfv9lc.jpg)](https://www.youtube.com/watch?v=HZJxjlvBbVA)
 - [Clean Code: Book](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
   - Bad code is dangerous as hell!
   - You have the responsibility to say: No!
@@ -81,10 +81,10 @@ _Testeur... Gamer ou developer ?_
 - [Selenium](https://www.seleniumhq.org/) / [Cucumber](https://cucumber.io/blog/2017/05/15/intro-to-bdd-and-tdd)
 - [Mantis](https://www.mantisbt.org/) / [Issues Tracker](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues)
 ### Put some poney in your project
-![Atomimum exemple of Poney concept](https://ds1.static.rtbf.be/article/image/1248x702/e/a/0/11108a3dbfe4636cb40b84b803b2fff6-1522833614.jpg)
+![Atomimum exemple of Poney concept](Image/bjl2y3lao6ualll4npz0hlkblvklh4nr.jpg)
 
 ## For your own good
-[![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)
+[![5 Dev Mistakes](Image/madrjuulkhl8y5hl3f0l4o9hfl4hln95.jpg)](https://youtu.be/DbySIjG_wgg)
 1. [1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s): Tried to build his own game engine for his game as a beginner       
 2. [2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s): Started on a game that was too big (scope is to big)   
 3. [4:45](https://www.youtube.com/watch?v=DbySIjG_wgg&t=285s): Didn't show anybody his game       
@@ -95,19 +95,19 @@ _Testeur... Gamer ou developer ?_
 ## Be a hammer not a swissknife
 Do one thing well | Not every thing possible
 -|-
-![Hammer](https://s.s-bol.com/imgbase0/imagebase3/large/FC/8/3/2/5/9200000020705238.jpg) | ![Swissknife](https://s.s-bol.com/imgbase0/imagebase3/large/FC/7/5/8/4/9200000002924857.jpg)
+![Hammer](Image/jx687fe9rrfgtpor9f89lc55huudsdfb.jpg) | ![Swissknife](Image/d4zl40z2xoloalu2xkkpz9bur1pjm6yx.jpg)
 
 ## Asset store
-[![](http://img.youtube.com/vi/yCKSxEgz2XI/maxresdefault.jpg)](https://youtu.be/yCKSxEgz2XI)       
+[![](Image/19ikst30e01d60756394nc4milflk6bt.jpg)](https://youtu.be/yCKSxEgz2XI)       
 How to publish on the asset store ? [Manual](https://unity3d.com/fr/asset-store/sell-assets), [Y: Official Tuto](https://youtu.be/yCKSxEgz2XI), [Y:Step By Step](https://youtu.be/qIWDZgVIdGg)
 
 ## Guru: Pattern, Refactoring
-[![Go to Guru Website](https://refactoring.guru/images/content-public/index-design-patterns.png)](https://refactoring.guru/refactoring)      
+[![Go to Guru Website](Image/igddvf1uclul3sctbjp7pzl80yrhza19.png)](https://refactoring.guru/refactoring)      
 https://refactoring.guru/refactoring
 -------------------------------------------
 ## Unity Editor
 _Un artiste crée ses propres outils_              
-[![](https://static.boredpanda.com/blog/wp-content/uploads/2017/01/spray-paint-art-planets-leaf-skech-fb.png)](https://youtu.be/kp_vi1vFW6s?t=547)
+[![](Image/alu70898t37uxpd4bakxsl7zynt3lk59.png)](https://youtu.be/kp_vi1vFW6s?t=547)
 [Outils d'artiste](http://e-cours-arts-plastiques.com/les-etonnants-outils-et-machines-des-artistes/) - [Painting Pattern](https://youtu.be/gHT1d4Esoxg?t=585) - [Spray Painting](https://youtu.be/kp_vi1vFW6s?t=547)
 
 Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014) ([Eloi example](https://github.com/JamsCenter/2017_12_16_EditorExploration))

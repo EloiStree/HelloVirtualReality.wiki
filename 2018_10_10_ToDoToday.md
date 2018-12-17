@@ -30,7 +30,7 @@ In 5 years of virtual reality & augmented reality development. The sensors to tr
 In group, try to identify what can we use to track the human body information and play with them in virtual reality:
 https://github.com/JamsCenter/2018_10_09_GroupDesignVR
 
-![Humanitarianism](https://i.kym-cdn.com/photos/images/original/001/123/257/128.gif)         
+![Humanitarianism](Image/vh07fxe1zubrkrdtjn1a1yg0e640uz4v.gif)         
 
 A. Fork the Group Design VR project      
 B. Sync the project to the original project      
@@ -49,6 +49,6 @@ To win:
 - Pack of 6 beers for the one with the most score.
 
 ## Let's map them all
-![Human Body Map](https://humanbodyanatomy.co/wp-content/uploads/2018/02/map-of-human-anatomy-map-of-the-human-body-internal-organs-human-anatomy-chart-page.jpg)    
+![Human Body Map](Image/ivdajxdgck8z6fbcmktl7yl7201s9mxk.jpg)    
 
 

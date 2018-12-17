@@ -22,12 +22,12 @@ Game Design:
 - [100 L'art du game design](https://www.amazon.fr/LArt-game-design-objectifs-concevoir/dp/2744024317)
 
 ## Atomic Package concept
-[![](https://sourcemaking.com/files/sm/images/spagett.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
+[![](Image/k00h7i9gvuttdgk5p8t2kusdnrohj9os.jpg)](https://sourcemaking.com/antipatterns/spaghetti-code)         
 _"The hardest part of programming is not to code. It is to not code !"_        
 During the project, try to make a code that will be use by other and reused from project to project.    
 
 ## Scope & Deathline
-[![](http://www.commitstrip.com/wp-content/uploads/2015/06/HeadlineImageTemplate3.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)       
+[![](Image/ckte9zk7lnlv50cjgxf5k86h1k1c6cvn.jpg)](http://www.commitstrip.com/wp-content/uploads/2015/06/Strip-Projet-urgent-pas-urgent-650-finalenglish.jpg)       
 _"Finish a project is just the art of priority and not being greedy."_
 Try not to be the heroes and to do everything in a day. Select some tasks you can fill in your sprint.
 And try to do it. And let's your dream tasks in the "Nice to have" list.       
@@ -37,7 +37,7 @@ But something nice that is ready to use in time.
 
 
 ## The PI law
-![](https://psmag.com/.image/t_share/MTU0MTYyMDM4Mzg4NTY1MzU4/pi.jpg)      
+![](Image/hn4in4f5l2g5f1pxy19azk5scgok7yo8.jpg)      
 "What ever you estimated, it will take you at least 3.14 time more that you expected."
 
 
@@ -61,13 +61,13 @@ Difficulty: *
 Difficulty: *** - Time-Consuming: *** [Example](https://www.youtube.com/watch?v=qi0RzdNqRTs)
 
 ### Contextual hand
-![Image of climbing hand](http://www.theclimbgame.com/files/news/TheClimb_TeaserTrailer%20v_0065949.jpg)
+![Image of climbing hand](Image/pkynm796otkbduomd5k3rvcma7fs9lbd.jpg)
 "Make the hand of the user adapt to the object he interact with"      
 Difficulty: ** - Animator skills: *
 
 
 ### Wrist Watch HUD
-![HUD hand example](https://i.pinimg.com/564x/b3/0d/90/b30d90e8e98ac306ab0d113f05249a20.jpg)
+![HUD hand example](Image/6ydkrjktepjspn0d0r5zblb7gbva8hr5.jpg)
 "Make intractable and informative HUD watch to the user wrist."      
 Difficulty: * - Time Consuming:*
 
@@ -86,7 +86,7 @@ Difficulty: * - Make It Reusable:** - Time Consuming:***
 Difficulty: *
 
 ### Curved score board
-[![Curved UI](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e8ba5c78-f2cf-44d6-b220-a24371722093_scaled.jpg)](https://www.assetstore.unity3d.com/en/#!/content/53258)       
+[![Curved UI](Image/v21cl0zzzdrkd8h3hiclneobkzfzs8uf.jpg)](https://www.assetstore.unity3d.com/en/#!/content/53258)       
 "Real women have curved... In virtual reality UI too"      
 Difficulty: *
 
@@ -99,12 +99,12 @@ Difficulty: ** - LMGTFY Skills: *
 Difficulty: ** - LMGTFY Skills: **
 
 ### Dead Space UI immersion
-![UI Without UI](http://i69.photobucket.com/albums/i55/Jarth/DeadSpace1.jpg~original)
+![UI Without UI](Image/v1c7jbrkptzghzbgj6ioeyb1idlxk7z8.jpg)
 "Create an object that have information incorporate to it with UI in it and not over it"      
 Difficulty: *
 
 ### Look to have information
-[![Cardboard UI](https://lh3.googleusercontent.com/-GWnLlM_gilTmTg4cbXzN8DhHLDbcdzBrHb3P5hFd7f6Jwgav6QMK42sQJ0r_DMAC_Dp=w720-h310-rw)](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
+[![Cardboard UI](Image/nsl1llopj15yonhg5gzc8nkkn9r1klp9.png)](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab&hl=en)
 "Look for seconds at an object without moving to have information on it."      
 Difficulty: * - Technical: *
 
@@ -127,7 +127,7 @@ Difficulty: *
 
 
 ### Audience Human Interface
-![Give information to public](https://img.itch.zone/aW1hZ2UvNDA4NDUvMTc2MDIyLmpwZw==/original/HNBLaS.jpg)
+![Give information to public](Image/sfayhsz6lrslvx477rj5v7p5bl3a0mvh.jpg)
 "Allow the audience to have information on the current game state"       
 Difficulty: *
 
@@ -138,7 +138,7 @@ Difficulty: ***
 
 
 ### Allow the user to move
-[![Moving in VR](https://img.youtube.com/vi/8rVnkWbLnk8/maxresdefault.jpg)](https://youtu.be/8rVnkWbLnk8)
+[![Moving in VR](Image/vrfzrpndmokxkxkmxl45fz4asiec7afv.jpg)](https://youtu.be/8rVnkWbLnk8)
 #### Joystick Rotation
 "Make the user rotate on him self using joystick"
 
@@ -155,21 +155,21 @@ Difficulty: ***
 "Allow the user to run in the game based on the head curved movement"
 
 ### Heat Map VR
-[![Design Space Analytics](https://img.youtube.com/vi/qC3UC1z_lOs/maxresdefault.jpg)](https://www.youtube.com/watch?v=qC3UC1z_lOs)
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d02d13a-3af3-42bf-baf0-4100aba38c71_scaled.jpg)
+[![Design Space Analytics](Image/st2nxijmxls5s9st9ydig4elcts8k4dc.jpg)](https://www.youtube.com/watch?v=qC3UC1z_lOs)
+![](Image/ntlz55inndhavgb37k7fecoe25l1kab0.jpg)
 
 
 
 ------------------------------------------------------
 # Project Proposition
 ## The old game
-![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)
+![](Image/0afxanobmgttzz1az972n6m3ksy8omra.jpg)
 
 ## Artillery
-![Artillery](https://i.ytimg.com/vi/X_bGczFQIOc/maxresdefault.jpg)
+![Artillery](Image/9x8n5itoedncxs7hupldruplfxdov1xc.jpg)
 
 ## Inside the tank
-![Inside the tank](https://i.ytimg.com/vi/6MlAa9TPtbQ/maxresdefault.jpg)
+![Inside the tank](Image/mxettkeph9lhj1p7x0gpgfkn1gc7gsef.jpg)
 
 ## Coop Sniper Like
-![](https://v6q9s5t8.ssl.hwcdn.net/wp-content/uploads/2015/03/chinese-snipers1.jpg)
+![](Image/09vk85oa2dlmr58n8d0vhgf83afidrr6.jpg)

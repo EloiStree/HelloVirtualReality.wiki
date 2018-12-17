@@ -1,6 +1,6 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
-![](http://infowebster.com/wp-content/uploads/2017/12/basketball_betting061417-1.jpg)
+![](Image/ddlh6cpz0szjtkkjyy2n8rmzh2f5ajaj.jpg)
 
 
 - ~~Core Game Play~~
@@ -91,7 +91,7 @@
 
 # Waves of the Virtual reality
 _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970 à nos jours_
-[![](https://images-na.ssl-images-amazon.com/images/I/61zf7o7KpyL._SL1001_.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
+[![](Image/2insdai4vx1rrxygeyiym7zlh5sggvx8.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - ~~Register Gear VR ID~~
@@ -141,7 +141,7 @@ _Explorez et experimentez le monde de la réalité virtuelle sous Cardboard, Gea
 
 -> [Niveau général](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0) <-
 
-![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
+![](Image/ixk2obepffysnok2k22nh1yajjdi2k5j.jpg)
 - Laboratory: 
   - ~~[Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/)~~ 
   - ~~[Steam VR/ The Lab](http://store.steampowered.com/app/450390/The_Lab/)~~ 

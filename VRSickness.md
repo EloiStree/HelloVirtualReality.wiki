@@ -1,7 +1,7 @@
 "You don't know how sick you make me"    
-[![](http://cdn.mos.cms.futurecdn.net/e7425bc027e5e2f57c78e6d374262c76.jpg)](https://youtu.be/RR65HDOh_JA)         
-![](http://img1.joyreactor.com/pics/post/comics-virtualshackles-oculus-rift-virtual-reality-665389.jpeg)       
-![](https://gitlab.com/eloistree/randomimage/wikis/uploads/bf24e79252fe98db42501be4da1fd55f/image.png)    
+[![](Image/cullgu4fouekc76xtu49f75sm7l47vmk.jpg)](https://youtu.be/RR65HDOh_JA)         
+![](Image/kjuyoi5gfdctpiadlm9o0phtrkgm1ne8.jpeg)       
+![](Image/eimrn80p6ur4rmegkh5uf2z0vd3d746d.png)    
 
 
 "Sickness is about to learn to the user about how you world is moving before making him sick."
@@ -78,11 +78,11 @@ https://youtu.be/8rVnkWbLnk8?t=334
 # Some Source
 ## Video
 "Nausea is due to inconsistencies between rendered visual field and vestibular system" John Carmack
-[![](https://img.youtube.com/vi/p1_K9Fe0ivs/maxresdefault.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
+[![](Image/4a9dcl8btr5u5r9npcxl1lorkusomgel.jpg)](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9)
 [Video on the subject...](https://www.youtube.com/watch?v=p1_K9Fe0ivs&t=0s&list=PLFAQMlaJo92LWvD38B1UasclsOOqcF-wd&index=9) 
 
 ### GDC
-[![](https://img.youtube.com/vi/2UF-7BVf1zs/maxresdefault.jpg)](https://youtu.be/2UF-7BVf1zs)
+[![](Image/9g6m6l8lvhm74316lk1sm56oppvzo3vp.jpg)](https://youtu.be/2UF-7BVf1zs)
 
 ## Link
 - https://en.wikipedia.org/wiki/Virtual_reality_sickness 

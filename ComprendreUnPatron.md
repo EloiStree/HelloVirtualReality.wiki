@@ -12,15 +12,15 @@ Si la réponse est "non", c'est une activité clé.
 
 ## BMC example
 ### Amazon
-[![https://www.youtube.com/watch?v=vHwVrlc3YUY](https://img.youtube.com/vi/vHwVrlc3YUY/maxresdefault.jpg)](https://www.youtube.com/watch?v=vHwVrlc3YUY)        
+[![https://www.youtube.com/watch?v=vHwVrlc3YUY](Image/do8czotszp9kgvblekpu2di7en4avu64.jpg)](https://www.youtube.com/watch?v=vHwVrlc3YUY)        
 Watch: https://www.youtube.com/watch?v=vHwVrlc3YUY        
 
 ### Pokemon Go
-[![https://www.youtube.com/watch?v=CN0cBZwNtWs](https://img.youtube.com/vi/CN0cBZwNtWs/maxresdefault.jpg)](https://www.youtube.com/watch?v=CN0cBZwNtWs)        
+[![https://www.youtube.com/watch?v=CN0cBZwNtWs](Image/2xyjj8uzf0i7tzicdrygzcjne1lv600n.jpg)](https://www.youtube.com/watch?v=CN0cBZwNtWs)        
 Watch: https://www.youtube.com/watch?v=CN0cBZwNtWs        
 
 ### WhatsApp
-[![https://www.youtube.com/watch?v=pe7w9r2pX28](https://img.youtube.com/vi/pe7w9r2pX28/maxresdefault.jpg)](https://www.youtube.com/watch?v=pe7w9r2pX28)        
+[![https://www.youtube.com/watch?v=pe7w9r2pX28](Image/kpzzdilha97hmdsi9b0u7edy0ajdjjah.jpg)](https://www.youtube.com/watch?v=pe7w9r2pX28)        
 Watch: https://www.youtube.com/watch?v=pe7w9r2pX28        
 
 
@@ -40,7 +40,7 @@ Déterminer quel est leur BMC et si possible en quoi vous leur êtes utile:
 
 ------------------------
 # Rappel sur le BMC
-[![https://www.youtube.com/watch?v=_4MHqyf4Vw0](https://img.youtube.com/vi/_4MHqyf4Vw0/maxresdefault.jpg)](https://www.youtube.com/watch?v=_4MHqyf4Vw0)        
+[![https://www.youtube.com/watch?v=_4MHqyf4Vw0](Image/8np5s6ehmu5jk5bkhayxez26ezlkrjek.jpg)](https://www.youtube.com/watch?v=_4MHqyf4Vw0)        
 Watch: https://www.youtube.com/watch?v=_4MHqyf4Vw0        
 
 

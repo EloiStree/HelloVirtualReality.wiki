@@ -1,7 +1,7 @@
 # Que faisons-nous cette semaine
 ## Blending Game Jam
-[![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
-[![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
+[![](Image/kex3ipz0zpsl1lsz6akepjlh0e4k5jkg.png)](http://jam.bbug.be/)
+[![](Image/p35p1yd2dyhc8bdfdceb546hkyy0ff9v.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
 - [TMP: Students info](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit?usp=sharing)
 - Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
 - Oculus API 
@@ -12,7 +12,7 @@
 
 # Que faisons-nous aujourd'hui
 ## Objectifs
-[![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
+[![](Image/kygbrbs6f6but471j8dpp921pn6fvkvu.png)](https://desktop.github.com/)
 - [GitHub](https://github.com/)
 - [GitHub Desktop](https://desktop.github.com/)
 - [Source Tree](https://www.sourcetreeapp.com/)
@@ -41,7 +41,7 @@
 # Day 1
 ## Objectifs
 ### Canvas
-[![](https://camo.githubusercontent.com/9092c4da96d9e00f6b2ad51cc5b5b1b0f5865132/687474703a2f2f696d6167652e6a657578766964656f2e636f6d2f6d65646961732d6d642f3134383030302f313438303030303536302d383937382d636172642e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
+[![](Image/ktlkdckmnl0vmuuibklcklkx6pdt00mp.png)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
 - Challenge: [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
 - ~~[Unity Canvas](https://docs.unity3d.com/Manual/UICanvas.html)~~
   - ~~[Canvas](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)~~

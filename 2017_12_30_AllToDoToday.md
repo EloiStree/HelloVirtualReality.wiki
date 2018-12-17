@@ -1,6 +1,6 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
-![](http://infowebster.com/wp-content/uploads/2017/12/basketball_betting061417-1.jpg)
+![](Image/7l0s4ih3oeas36pf4khm3k00irv957p4.jpg)
 
 
 - ~~Core Game Play~~
@@ -91,7 +91,7 @@
 
 # Waves of the Virtual reality
 _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970 à nos jours_
-[![](https://images-na.ssl-images-amazon.com/images/I/61zf7o7KpyL._SL1001_.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
+[![](Image/StereoViewer.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - ~~Register Gear VR ID~~
@@ -141,7 +141,7 @@ _Explorez et experimentez le monde de la réalité virtuelle sous Cardboard, Gea
 
 -> [Niveau général](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit#gid=0) <-
 
-![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
+![](Image/x1belxkl8kxvjtsy3zkyrjvd20k6jhjr.jpg)
 - Laboratory: 
   - ~~[Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/)~~ 
   - ~~[Steam VR/ The Lab](http://store.steampowered.com/app/450390/The_Lab/)~~ 
@@ -213,8 +213,8 @@ Check list:
 
 # Que faisons-nous cette semaine
 ## Blending Game Jam
-[![](http://www.jams.center/wp-content/uploads/2017/06/BlendingJam.png)](http://jam.bbug.be/)
-[![](https://www.brussels-expo.com/assets/img/MIA_2560_984-d4053f8cf7.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
+[![](Image/ijz3lz03kxiuigx6sh2hol1b8hxstmy7.png)](http://jam.bbug.be/)
+[![](Image/sevlbkk72sutiunfbg7fats5luz7u7o2.jpg)](https://www.brussels-expo.com/events/detail/made-in-asia-2018/)
 - [TMP: Students info](https://docs.google.com/spreadsheets/d/1q0ZTnNGXL5XBLAAnMlWBj9eoxoTzfYhXhE5YJDD4L-w/edit?usp=sharing)
 - Unity Basic ([Tutorials](https://unity3d.com/fr/learn/tutorials))
 - Oculus API 
@@ -225,7 +225,7 @@ Check list:
 
 # Que faisons-nous aujourd'hui
 ## Objectifs
-[![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
+[![](Image/xxkbzlny05rzxihs6pyav94paa6346si.png)](https://desktop.github.com/)
 - [GitHub](https://github.com/)
 - [GitHub Desktop](https://desktop.github.com/)
 - [Source Tree](https://www.sourcetreeapp.com/)
@@ -254,7 +254,7 @@ Check list:
 # Day 1
 ## Objectifs
 ### Canvas
-[![](https://camo.githubusercontent.com/9092c4da96d9e00f6b2ad51cc5b5b1b0f5865132/687474703a2f2f696d6167652e6a657578766964656f2e636f6d2f6d65646961732d6d642f3134383030302f313438303030303536302d383937382d636172642e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
+[![](Image/9verj2zl33i9990bnnl3rcmchmirbu45.png)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
 - Challenge: [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
 - ~~[Unity Canvas](https://docs.unity3d.com/Manual/UICanvas.html)~~
   - ~~[Canvas](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)~~
@@ -372,7 +372,7 @@ https://github.com/JamsCenter/2017_04_03_PunchingToTheBreak
 
 # Que faisons-nous aujourd'hui
 ### Objectifs
-![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)        
+![](Image/3vur1llgf8v22thpr28d0hvum3zxjou0.jpg)        
 Exemple: [Artery Battle VR](https://gitlab.com/JamsCenter/2018_01_23_ArteryBattleVR)      
 Manuals: [NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransform.html)- [Shoot Bullet in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting) - [Network.Spawning()](https://docs.unity3d.com/ScriptReference/Networking.NetworkServer.Spawn.html)
       
@@ -386,7 +386,7 @@ Manuals: [NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransfo
 
 
 ## Exemple
-[![](https://docs.unity3d.com/uploads/Main/UNetDirections.jpg)](https://docs.unity3d.com/Manual/UNetActions.html)
+[![](Image/lmcja7nxzf5yyx3yomg28vsixfjk0588.jpg)](https://docs.unity3d.com/Manual/UNetActions.html)
 Doc: [Manual](https://docs.unity3d.com/Manual/UNet.html) 
 [Text Tutorial](https://unity3d.com/fr/learn/tutorials/s/multiplayer-networking)
 [Google](https://www.google.be/search?ei=2rFnWvfoJ8r8UvzmhvAJ&q=unet+tutorial+video&oq=unet+tutorial+vi&gs_l=psy-ab.3.0.33i21k1l2.3022.4598.0.5987.12.12.0.0.0.0.163.1448.2j9.11.0....0...1c.1.64.psy-ab..1.11.1446...0j0i67k1j0i10k1j0i20i263k1j0i22i30k1.0.s5AHurcNGvU)
@@ -479,7 +479,7 @@ Optimisation, débogage et publication du jeu
 
 - [Êtes vous éligible pour un investissement ?](https://docs.google.com/spreadsheets/d/1YFGMJScmG5vjuMotQSdKte2xGrosAn7uwVHnDCjlrq0/edit?usp=sharing)
 
-[![](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)
+[![](Image/jzl4hbg5o4fxtd8tv1xjnfnxkz5bua8v.png)](http://www.ludumdare.com/compo/wp-content/uploads/2011/12/infographic-game-jam-survival-guide-v1.png)
   
  
 ## Milestone Play-Zone
@@ -549,7 +549,7 @@ _Mini présentation vidéo chaque semaine publier en ligne_
 ----------------------------------------------
 
 
-[![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/3mois.PNG?raw=true)](https://youtu.be/vIJ2YASE74U?t=101)
+[![](Image/41ismabbzk0lfnsfnc99zfohyjvagbsu.png)](https://youtu.be/vIJ2YASE74U?t=101)
 - 19J : 2,3,4 (7),8,9,(11),(14),15,16,17,18,22,23,24,25,28,29,30 mais     
 - 19J x 7H = 133 H de temps disponible.    
 - 133H / (Loi de Pi) = 42 H de temps de travail "réel".      
@@ -575,7 +575,7 @@ _Mini présentation vidéo chaque semaine publier en ligne_
 - Valider les hypthèses le plus rapidement possible.
 - [Fit Market reminder](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing)
 ### Pain
-![](https://maykan.files.wordpress.com/2009/12/pyramide_maslow.gif)
+![](Image/fk3vxma4ukkvru1vj5e3buini5ob3jzb.gif)
 - Counter Strike = Besoin de se sentir excellent à quelque chose
 - League of Legend = Besoin de se sentir talenteux
 - Flappy Bird = Besoin de faire partie de la masse
@@ -587,9 +587,9 @@ _Mini présentation vidéo chaque semaine publier en ligne_
 - Jeu mobile = Faire passer le temps dans une situation mortellement ennuyeuse.
 
 ### Value Canvas
-![Img Value Canvas](Image/Img_Value_Canvas.png)
+![Img Value Canvas](Image/z1zxl4azldfmt4y9vf8y1jrzh0iavoeg.png)
 ### Buisness Canvas
-![Img Buisness Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
+![Img Buisness Canvas](Image/6lggo257l73zkfi62b3350k01hch6nmf.png)
 
 
 ## GCD - Game Concept document

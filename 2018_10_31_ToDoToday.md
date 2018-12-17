@@ -2,15 +2,15 @@
 # Value Canvas & BMC
 ## Value Canvas
 "Identifier une peine et s'assurer de bien la résoudre" 
-![Value Canvas Image](https://cdn-images-1.medium.com/max/1600/1*kdwskZeWswoK6P1gYTEz6w.jpeg)
+![Value Canvas Image](Image/kd84fn3tgkcul7m20z18nr8jovvldhxc.jpeg)
 
 ## Business Canvas Model
 - Le meilleur conseil: "Echoué, échoué le plus vite possible".
 - "Eviter d'échouer en se basant sur des hypothèses".
-![Business Model Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
+![Business Model Canvas](Image/lttcko0easln8l6r9inrbrljxz8bk23a.png)
 
 ## Ben Piquard
-![Ben Piquard](https://media.licdn.com/dms/image/C4D03AQE9Olc7aALUqA/profile-displayphoto-shrink_800_800/0?e=1546473600&v=beta&t=C6spxA9swmVnibuMubBuI3qR9kDSvD48VOHh0POh2wc)       
+![Ben Piquard](Image/yuna8ksk3bplonlbnp8232fpelvt6jg4.png)       
 [Fit Market on UDemy](https://www.udemy.com/mon-projet-de-startup-tient-il-la-route/?couponCode=OHC_LS)     
  - [LinkedIn](https://www.linkedin.com/in/benpiquard/)
 
@@ -18,7 +18,7 @@
 
 ---------------------------------------------------
 # Don't find a job, have fun with your skills !!!
-[![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](https://camo.githubusercontent.com/c777b655ace539c59c43cf6a07090dedf8209361/687474703a2f2f696d672e796f75747562652e636f6d2f76692f763157694347712d5063592f6d617872657364656661756c742e6a7067)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
+[![https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY](Image/4g4l6uhdklm2rhcexu5uv2t1d03e8ngs.png)](https://www.youtube.com/watch?v=https://youtu.be/v1WiCGq-PcY)        
 Watch: https://youtu.be/v1WiCGq-PcY
 
 Mais comme nous somme 7 millards... Et qu'une journée ne fait que 24 heures...      
@@ -101,18 +101,18 @@ Entrainez-vous à pitcher votre projet de vie entre vous et/ou sur les élèves 
 ## Example
 
 ## Macro Tool
-[![https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495](https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495)](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)        
+[![https://lh3.googleusercontent.com/jQvkp3yKAbQxvw_WFFGW_cXRNfi3zoCxwNW2VMDrQ-6tvye0NoXgS4rV8PyyMxMbXS5V0xccx3qDgcD_t9MvAGGuvJtQ77Q5jlzPZ2dmtLyFJMLUlwT1e7I39ImChkzbgZFto2EVS8yf_nr6pEszH3CK1sd6zcR-EEyOM4UMEJhIAnAvtKP5SoHn6o2bpgsIDsNfZlloZKwrgeva-AmYEKuyYr71wo1iODiqnXvVydfODhyl4jqvJqY03Aik-9lcp1XBSJoADsqvri0Z1U2rv900iREdD-s4OXjF6T-rvpQV_YDTeEnncXCMti6ynOR2NpFbX2N3b8876iDbjXhl_ZZhFhDAa7JflWjWicui81er-TzT8RiNZ7AM2CYUARWQ2sN_JE4RkX00UxajdE6692yLKSV2arPggyc1de3jgIC_qhHge1LWyb62UCf2SXzif4_4YAFkgX4jfNTQKHNamqdydO26hE7mYSy3Irnud2KdD8ebPSG8YhxzelYRKKZ0oOh_2lfz-kUUGMvNlheEAgua-N6gc-eorbkNpw9YkEQy9A11tCjKvmfiIUM1TOzyKVytQZTkpOP1bTud1jsYiffVWLyJorNDd9LAUMVR5pFUOEwRhWDlVRu0mWfLYAORgEl2dzjXwWSQYuCxEiKhijductWjFS2GPQwJSrFRvrGcMkZZV3G9NxIu=w1115-h599-no?pageId=116517711018925816495](Image/jh7p2m7bgdkao7b7t2plloiljull96hd.png)](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)        
 Link: [Pitch Reminder](https://docs.google.com/document/d/1RFaKTWwH1x16rJNQtrhFXm3pOpi_ELOjRRq8Q-sy9I4/edit?usp=sharing)
 
 ## Rubik Cube World
-[![https://photos.app.goo.gl/aj43gaS38NFKR7Xv5](https://lh3.googleusercontent.com/v0ZeP4EUrFdNa-hRzWEKORHSbmhz0ZzyRcq2uBoXIO78EY8LRLirpbTicu6ppbGAkuCG7vEW9pNhYZqZjCCUE51kxmIeaMx_csm8tDIa4mFJBCfSQiK50uwgixiMS4wQVZfoR5IBaI2uQLBJYnh3HgaMM80cuAjFWLtYn5tA7ELJ4q9VnAQzEzXXFyXTOtMingrCuKJgMVkuXcbRRlb09cSz6xDOYHkZpwXEQvwydy6-QEMTAxOXbACneSRbyk2mpK1Cj3Z1QrKFW0PtDmugcVscxKmr9hBp4jUlXouymSIUOWfZfj1zEi2nc0XJZAu9pyoa0EoBcqXNWRbjj0BUvPl3bUkA0Y5Pq5HuybUeDxAmDE0_ajPz8LNlLCBSP67Y_VhFs1vkicInzRjtKDvBq0EVFkSJlujWbNLjLBgdnLFAS26JnuXc_pwSqwOy-YMcqlCnZO8UZQ4yw86gpbu_9uZkd7qC1iMQMV5h1U0u8OvZw18dF5NFcrJ4Jevk_nHpn7koQWfCq7QOjxbMDb8LDMr-V-ByOj-HVzuY6GuKJeCFNbIlAboTKcxj1PIPwhaMDHUviYZTzUWBSV_HDV-g_1iMffx75kErd-eN7EZ_FkDMcncY4Mx0PXreqgieI0kPkk6zKwKShPIt4PVe0K6BsY-kclL7MZSV4lI-ZZUyDy_4eWxR6gNjHImp=w597-h365-no)](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)        
+[![https://photos.app.goo.gl/aj43gaS38NFKR7Xv5](Image/aeyzihv6vr5cg85hsrc8rneh2legy0jl.png)](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)        
 [Album](https://photos.app.goo.gl/fDHfsv2vVGVffbny7)  - [GDC & Pitch](https://docs.google.com/document/d/1mojD1YjD4JLC6stRxIcl9wooiBfaj08uxH0iLRHrRB8/edit?usp=sharing)
 
 ## Speechless Voice
-[![https://lh3.googleusercontent.com/u67-nlh7lDHxgDDxrgqCwMoqNQD8IEVJwHQTNwtgE7lTJn5jE0NB6v6Z0I1DkpgflvdKpSR4viA2hP5KUfR3gpS3naWfkasNtlgXkvXyfcBol-PFaj3FyjOpJhoHXr64VztKP5-38sbf25gPv76nWtEL-OcoR3I-lI71bHEwyh45o2gOD3NINag_qsQB1ih3F5m0R9IVrlM_gX_pmIBbyfiUsmApwOGs5W1sSRWpNRYv7f48RLNmOTJXLvd3UiPxWM-o-injvOIjHmPLcbT62S1O0eU_piOvTkubhqhuFIjUixpKxQY_C0Ktkp9ymW5drDGpINTYlgsIduJC6JuxKaJYHokESxbDXOoIn5nRzWC_pMSpalz1KBDPVr86bcPXJDuYi1XvAfXDfy9gazTIY9q-5TyMdK6AJiUeJ2wynQ3BrAz0veAsauHh6SRY-FF5fNeabOatq9KbwvEYhsZI2mX30W3nHWBvIdDBDUQh7UcRVmeXedDVMeV139sMOMcbKWlnq99mitZOIrSg_ggzs3wKoImrk7n0uBnM0B2mqwQ3VxSG0ZKXSkIPdUwxymt-trBfJelarzN8dyIMJsG419eF3yg5BL3fRNB5NEK_MFsMCRXYyVhBiuDt22Oo_xIe2BXHQh_IbU9L7rCbTlENuvpn3_sR_b5Qs2hbEX8LQLiVbutdDy7cr8Y=w1065-h599-no](https://lh3.googleusercontent.com/u67-nlh7lDHxgDDxrgqCwMoqNQD8IEVJwHQTNwtgE7lTJn5jE0NB6v6Z0I1DkpgflvdKpSR4viA2hP5KUfR3gpS3naWfkasNtlgXkvXyfcBol-PFaj3FyjOpJhoHXr64VztKP5-38sbf25gPv76nWtEL-OcoR3I-lI71bHEwyh45o2gOD3NINag_qsQB1ih3F5m0R9IVrlM_gX_pmIBbyfiUsmApwOGs5W1sSRWpNRYv7f48RLNmOTJXLvd3UiPxWM-o-injvOIjHmPLcbT62S1O0eU_piOvTkubhqhuFIjUixpKxQY_C0Ktkp9ymW5drDGpINTYlgsIduJC6JuxKaJYHokESxbDXOoIn5nRzWC_pMSpalz1KBDPVr86bcPXJDuYi1XvAfXDfy9gazTIY9q-5TyMdK6AJiUeJ2wynQ3BrAz0veAsauHh6SRY-FF5fNeabOatq9KbwvEYhsZI2mX30W3nHWBvIdDBDUQh7UcRVmeXedDVMeV139sMOMcbKWlnq99mitZOIrSg_ggzs3wKoImrk7n0uBnM0B2mqwQ3VxSG0ZKXSkIPdUwxymt-trBfJelarzN8dyIMJsG419eF3yg5BL3fRNB5NEK_MFsMCRXYyVhBiuDt22Oo_xIe2BXHQh_IbU9L7rCbTlENuvpn3_sR_b5Qs2hbEX8LQLiVbutdDy7cr8Y=w1065-h599-no)](https://photos.app.goo.gl/VEmLa19vhvrRzEHQ9) 
+[![https://lh3.googleusercontent.com/u67-nlh7lDHxgDDxrgqCwMoqNQD8IEVJwHQTNwtgE7lTJn5jE0NB6v6Z0I1DkpgflvdKpSR4viA2hP5KUfR3gpS3naWfkasNtlgXkvXyfcBol-PFaj3FyjOpJhoHXr64VztKP5-38sbf25gPv76nWtEL-OcoR3I-lI71bHEwyh45o2gOD3NINag_qsQB1ih3F5m0R9IVrlM_gX_pmIBbyfiUsmApwOGs5W1sSRWpNRYv7f48RLNmOTJXLvd3UiPxWM-o-injvOIjHmPLcbT62S1O0eU_piOvTkubhqhuFIjUixpKxQY_C0Ktkp9ymW5drDGpINTYlgsIduJC6JuxKaJYHokESxbDXOoIn5nRzWC_pMSpalz1KBDPVr86bcPXJDuYi1XvAfXDfy9gazTIY9q-5TyMdK6AJiUeJ2wynQ3BrAz0veAsauHh6SRY-FF5fNeabOatq9KbwvEYhsZI2mX30W3nHWBvIdDBDUQh7UcRVmeXedDVMeV139sMOMcbKWlnq99mitZOIrSg_ggzs3wKoImrk7n0uBnM0B2mqwQ3VxSG0ZKXSkIPdUwxymt-trBfJelarzN8dyIMJsG419eF3yg5BL3fRNB5NEK_MFsMCRXYyVhBiuDt22Oo_xIe2BXHQh_IbU9L7rCbTlENuvpn3_sR_b5Qs2hbEX8LQLiVbutdDy7cr8Y=w1065-h599-no](Image/zzhho0mxd5gme9hr7ill6xlb07vhbvmt.png)](https://photos.app.goo.gl/VEmLa19vhvrRzEHQ9) 
 [Hack Borgerhout](https://photos.app.goo.gl/VEmLa19vhvrRzEHQ9) - [Slide](https://docs.google.com/presentation/d/1FUYiG_44TMuf-sR0duslP8CPvwit-JwvSokT6xIezEw/edit?usp=sharing) - ~~[Pitch](https://docs.google.com/document/d/1gMhbHM3F2lum6YyfmvBCjF1Uz9sWrRS42oAdWNqlO9I/edit#heading=h.1tmv4o69dide)~~ - [Ready ?](https://docs.google.com/spreadsheets/d/1puNuN12GTW64Vue0MGW3imE4LGAhJfQKh9aLAubar20/edit?usp=sharing)
 
 ## Excellent Pitch: Poly Jammer
-[![https://www.youtube.com/watch?v=Z-a6DAgTaTo](https://img.youtube.com/vi/Z-a6DAgTaTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=Z-a6DAgTaTo)        
+[![https://www.youtube.com/watch?v=Z-a6DAgTaTo](Image/okainknjasbxlfmbg1yz9i9xsvssa2f9.jpg)](https://www.youtube.com/watch?v=Z-a6DAgTaTo)        
 [Watch the video](https://www.youtube.com/watch?v=Z-a6DAgTaTo)      
 

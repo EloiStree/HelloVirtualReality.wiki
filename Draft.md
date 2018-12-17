@@ -1,6 +1,6 @@
 # To add in the course
 ## VR Design
-[![](http://img.youtube.com/vi/XjnHr_6WSqo/maxresdefault.jpg)](https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa)
+[![](Image/9648tx29kk6j3l7ty32sm95rl1vhl2vf.jpg)](https://youtu.be/XjnHr_6WSqo?list=PLKcSSmQbKpCmWqfQ3owVafJwG4hSIVRFa)
 https://youtu.be/XjnHr_6WSqo
 
 

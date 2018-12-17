@@ -2,7 +2,7 @@ Bienvenu à vous sur ce cours de réalité virtuelle :)
 Je serai votre guide à la découvert ce nouveau monde !
 
 ## Objectifs
-[![](https://www.cablelabs.com/wp-content/uploads/2016/10/Who_Will_Win_The_Race_For_Virtual_Reality_Content_Steve_Glennon.jpg)](https://youtu.be/u3u0Qq3yvAI)
+[![](Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg)](https://youtu.be/u3u0Qq3yvAI)
 Avez-vous déjà rêver: 
 - de voler comme un oiseau? 
 - de voyager? 
@@ -20,7 +20,7 @@ _Celle-qui croit aveuglément en la réalité virtuelle et puis les autres ^^_
 De très nombreuses personnes autour de vous n'hésiteront pas à vous affirmer que la réalité virtuelle n'est qu'une mode.     
 Ne vous y tromper pas, la réalité virtuelle et augmentée sont les prochaines étapes!        
 Et c'est justement pour cela qu'il y en a du boulot !          
-![](https://www.digi-capital.com/news/wp-content/uploads/2017/11/Digi-Capital-ARVR-Deals-to-Q4-2018-to-date.jpg)
+![](Image/kn5viejimaf64da1ybzpvj3jjg4g20iv.jpg)
 - la recherche
 - le prototypage
 - la production de contenu
@@ -35,7 +35,7 @@ Ce n'est pas le travail qui manque 👍
 Vous pouvez retrouver le plan de cours détaillé de la formation: [ici](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/Objectives).
 
 ### Virtual reality is amazing !
-[![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/VRIsAwesome.PNG?raw=true)](https://www.facebook.com/vrscout/videos/1043822639006090/)     
+[![](Image/gokbb39ao5xp08nstaenp5hv5r62kozx.png)](https://www.facebook.com/vrscout/videos/1043822639006090/)     
 - [VR Schout Video](https://www.facebook.com/vrscout/videos/1043822639006090/)
 - [What is VR: découvert](https://www.youtube.com/watch?v=wRCS2-AAyNM)
 - [What is VR: challenges](https://www.youtube.com/watch?v=8rVnkWbLnk8&t=2s)
@@ -65,7 +65,7 @@ N'hésitez pas à me le signaler [ici](https://github.com/JamsCenter/2017_06_15_
 
 ## Pourquoi GitHub comme support du cours ?
 J'ai toujours été très fan de la "BeerWare Licence".
-![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/BeerwareLicense.PNG?raw=true)
+![](Image/z8e8e9xsplzxn4cg8lrl37ekythfzvyf.png)
 D'ailleur, si vous voulez m'offrir un bière un jour: http://patreon.com/eloistree
 
 Ce cours est ouvert à tous, je vous invite à y participer.    
@@ -73,14 +73,14 @@ Le répertoire a pour but d'évoluer au fur et à mesure des Workshops.
 C'est pour moi la raison principale de le réaliser via Git.   
 
 N'oubliez pas que le but est de fournir des modules basiques pour les participants qui voudraient aborder la réalisé virtuelle pour la premier fois. L'objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
-![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)    
+![](Image/a7onv35vlvhe4nrlg361kj8k2j75lstk.jpg)    
 
 ## #RTFM & #LMGTFY
 Bien que je suis votre humble servant durant ce cours.     
 N'oubliez pas que je ne suis pas le savoir ultime. Loin de là.   
 Deux notions sont donc très important #RTFM & #LMGTFY   
 
-![](http://i2.kym-cdn.com/photos/images/facebook/000/017/668/Mao_RTFM_vectorize_by_cmenghi.png)
+![](Image/8z8leyykjs5fhdyo0ll0u2kfmvkb6tgl.png)
 
 Je vous invite à visiter le lien suivant pour comprendre 👍:   
 http://lmgtfy.com/?q=RTFM    

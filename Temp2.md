@@ -1,10 +1,10 @@
 # Learn from my mistakes
-[![https://www.youtube.com/watch?v=WlxRwGwRS4w](https://img.youtube.com/vi/WlxRwGwRS4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
+[![https://www.youtube.com/watch?v=WlxRwGwRS4w](Image/3hpn050vtb267k7e32bvmhpmnlyk4vci.jpg)](https://www.youtube.com/watch?v=WlxRwGwRS4w)        
 ["Strength, mastery... but weakness, folly, failure also... yes, failure most of all... the greatest teacher, failure is." -Master Yoda](https://www.youtube.com/watch?v=WlxRwGwRS4w)
 
 
 ## How it work
-![Image/WebRef/FailFailFail.PNG](Image/WebRef/FailFailFail.PNG)
+![Image/WebRef/FailFailFail.PNG](Image/nkbmkd0ytu1ne6tbzfxfnp5b45zlta5h.png)
 
 ------------------------------------------
 # Exercice

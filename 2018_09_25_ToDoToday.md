@@ -20,7 +20,7 @@
 
 # Waves of the Virtual reality
 _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970 à nos jours_
-[![](https://images-na.ssl-images-amazon.com/images/I/61zf7o7KpyL._SL1001_.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
+[![](Image/i4osr3n2k44ek77azkl5lj7ixmnky5bp.jpg)](https://www.facebook.com/WhoRemembers/videos/10160255998100436/)
 # Que faisons-nous aujourd'hui
 ## Objectifs
 - [Intro cours](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
@@ -68,7 +68,7 @@ _Explorer les passer et le présent des vagues de la réalité virtuelle de 1970
 # Never explain what is VR ! Show it.
 _Explorez et expérimentez le monde de la réalité virtuelle sous Cardboard, Gear VR et Steam VR & Oculus_
 
-![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2016/06/thelab-appliance-of-science-featured.jpg)
+![](Image/lngsbymokpfr8yirm3fe3x73zkohff9n.jpg)
 - Laboratory: 
   - [Oculus / Hello VR Robot](https://www.oculus.com/experiences/rift/1217155751659625/)
   - [Steam VR/ The Lab](http://store.steampowered.com/app/450390/The_Lab/)

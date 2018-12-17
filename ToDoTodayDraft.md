@@ -39,7 +39,7 @@
 ----------------------------------------------
 
 
-[![](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/WebRef/3mois.PNG?raw=true)](https://youtu.be/vIJ2YASE74U?t=101)
+[![](Image/h8filk1gygndrvk1tg3lt6b4p447jnga.png)](https://youtu.be/vIJ2YASE74U?t=101)
 - 19J : 2,3,4 (7),8,9,(11),(14),15,16,17,18,22,23,24,25,28,29,30 mais     
 - 19J x 7H = 133 H de temps disponible.    
 - 133H / (Loi de Pi) = 42 H de temps de travail "réel".      
@@ -65,7 +65,7 @@
 - Valider les hypthèses le plus rapidement possible.
 - [Fit Market reminder](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing)
 ### Pain
-![](https://maykan.files.wordpress.com/2009/12/pyramide_maslow.gif)
+![](Image/m66edtki7rlbr0bllhy9g5ck3pbjby28.gif)
 - Counter Strike = Besoin de se sentir excellent à quelque chose
 - League of Legend = Besoin de se sentir talenteux
 - Flappy Bird = Besoin de faire partie de la masse
@@ -77,9 +77,9 @@
 - Jeu mobile = Faire passer le temps dans une situation mortellement ennuyeuse.
 
 ### Value Canvas
-![Img Value Canvas](https://www.creatlr.com/media/workshops/canvas_img/bb04a27aee4942bd872ee947808eaa1b.png)
+![Img Value Canvas](Image/6nrzh3so50ef3824ocjbkkikv0pha6ok.png)
 ### Buisness Canvas
-![Img Buisness Canvas](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Business_Model_Canvas.png/800px-Business_Model_Canvas.png)
+![Img Buisness Canvas](Image/mv1ocjctky775jyuupzraxj54pr83xry.png)
 
 
 ## GCD - Game Concept document
