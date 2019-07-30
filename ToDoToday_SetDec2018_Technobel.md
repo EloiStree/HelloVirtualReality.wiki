@@ -1,5 +1,30 @@
-History:   
-[25](2018_09_25_ToDoToday) Sep, [02](2018_01_02_ToDoToday) [09](2018_10_09_ToDoToday) [10](2018_10_10_ToDoToday) [11-12](2018_10_11_ToDoToday) [16 & 22](2018_10_16_ToDoToday) [17](2018_10_17_ToDoToday) [31](2018_10_31_ToDoToday) Oct, [7 Nov](2018_11_07_ToDoToday) [8 Nov](2018_11_11_ToDoToday) Nov, [11](2018_12_11_ToDoToday) [17](2018_12_17_ToDoToday) Dec
+**History:** [25](2018_09_25_ToDoToday) Sep, [02](2018_01_02_ToDoToday) [09](2018_10_09_ToDoToday) [10](2018_10_10_ToDoToday) [11-12](2018_10_11_ToDoToday) [16 & 22](2018_10_16_ToDoToday) [17](2018_10_17_ToDoToday) [31](2018_10_31_ToDoToday) Oct, [7 Nov](2018_11_07_ToDoToday) [8 Nov](2018_11_11_ToDoToday) Nov, [11](2018_12_11_ToDoToday) [17](2018_12_17_ToDoToday) Dec
+
+# TechnoBel
+_Liens temporaires au workshop_
+- [Objectives](Objectives)     
+- [Scheduling](Scheduling)
+- [The Only Rule](TheOnlyRule)
+- [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
+
+## Last workshop
+- [SharedCode](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/blob/master/SharedCode/SharedCode.txt) ([All](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/tree/master/SharedCode))
+
+
+## Contacts
+- [Formateurs](Formateurs) ([Discord](https://discord.gg/K9jCgCf))
+- [__Participants__](Participants)
+- [Eloi Strée](https://www.facebook.com/streeeloi) ([Discord](https://discord.gg/U4PpdEj))
+
+## Project de group
+- [Wiki VR Design](https://github.com/JamsCenter/2018_02_26_WikiDesignVR/wiki)
+- [Cool Video](CoolVideo)
+
+## Organized by
+
+[![](Image/ixlk3pm77bnd0egm7lu9x8f8kle8urel.png)](https://www.technobel.be/)           
+[![](Image/fl8b72ky2mz712x2x5rkllvpirr4ucpp.png)](http://www.fishingcactus.com/)     
+
 
 ---------------------------------------------------
 - [Add on Firefox QR](https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/)
