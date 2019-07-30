@@ -5,7 +5,7 @@ _Liens temporaires au workshop_
 - [The Only Rule](TheOnlyRule)
 - [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
 
-## Let's experiment stuffs
+## Last workshop
 - [To Do Today](ToDoToday)
   - [25 Sept](2018_09_25_ToDoToday)
   - [02 Oct](2018_01_02_ToDoToday)
