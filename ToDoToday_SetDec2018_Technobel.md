@@ -27,6 +27,7 @@ _Liens temporaires au workshop_
 
 
 ---------------------------------------------------
+# Day 1
 - [Add on Firefox QR](https://addons.mozilla.org/fr/firefox/addon/qr-code-image-generator/)
 
 ## Cardboard
