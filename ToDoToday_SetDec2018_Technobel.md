@@ -1,12 +1,1 @@
-  - [25 Sept](2018_09_25_ToDoToday)
-  - [02 Oct](2018_01_02_ToDoToday)
-  - [09 Oct](2018_10_09_ToDoToday)
-  - [10 Oct](2018_10_10_ToDoToday)
-  - [11-12 Oct](2018_10_11_ToDoToday)
-  - [16 & 22 Oct](2018_10_16_ToDoToday)
-  - [17 Oct](2018_10_17_ToDoToday)
-  - [31 Oct](2018_10_31_ToDoToday)
-  - [7 Nov](2018_11_07_ToDoToday)
-  - [8 Nov](2018_11_11_ToDoToday)
-  - [11 Dec](2018_12_11_ToDoToday)
-  - [17 Dec](2018_12_17_ToDoToday)
+History: [25](2018_09_25_ToDoToday) Sep - [02](2018_01_02_ToDoToday) [09](2018_10_09_ToDoToday) [10](2018_10_10_ToDoToday) [11-12](2018_10_11_ToDoToday) [16 & 22](2018_10_16_ToDoToday) [17](2018_10_17_ToDoToday) [31](2018_10_31_ToDoToday) Oct - [7 Nov](2018_11_07_ToDoToday) [8 Nov](2018_11_11_ToDoToday) Nov - [11](2018_12_11_ToDoToday) [17](2018_12_17_ToDoToday) Dec
