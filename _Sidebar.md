@@ -3,8 +3,8 @@
 - [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
 
 ## Technocite 
-[Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
-[Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
+- [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
+- [Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 ### Art
 - [02: Day 1](2020_06_02_ToDoToday)
 - [03: Day 2](2020_06_03_ToDoToday)
