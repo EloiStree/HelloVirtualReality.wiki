@@ -5,19 +5,22 @@
 ## Technocite 
 [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 ### Art
-- [2020_06_02: Day 1](2020_06_02_ToDoToday)
-- [2020_06_03: Day 2](2020_06_03_ToDoToday)
-- [2020_06_04: Day 3](2020_06_04_ToDoToday)
-- [2020_06_05: Day 4](2020_06_05_ToDoToday)
-- [2020_06_10: Day A](2020_06_10_ToDoToday)
-- [2020_06_12: Day B](2020_06_12_ToDoToday)
+- [02: Day 1](2020_06_02_ToDoToday)
+- [03: Day 2](2020_06_03_ToDoToday)
+- [04: Day 3](2020_06_04_ToDoToday)
+- [05: Day 4](2020_06_05_ToDoToday)
+- [10: Day A](2020_06_10_ToDoToday)
+- [12: Day B](2020_06_12_ToDoToday)
 
 ### Code
-- [2020_06_15: Day 1](2020_06_15_ToDoToday)
-- [2020_06_17: Day 1](2020_06_17_ToDoToday)
-- [2020_06_18: Day 1](2020_06_18_ToDoToday)
-- [2020_06_19: Day 1](2020_06_19_ToDoToday)
-
+- [15: Day 1](2020_06_15_ToDoToday)
+- [17: Day 1](2020_06_17_ToDoToday)
+- [18: Day 1](2020_06_18_ToDoToday)
+- [19: Day 1](2020_06_19_ToDoToday)
+## Summer Break
+- [No break for me](https://github.com/EloiStree/HelloVirtualReality/issues/49)
+- [Code and Quest](http://eloistree.page.link/quest)
+- [Unity Topics](https://eloistree.page.link/unity)
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
 - [Quick Access](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/QuickAccess)
