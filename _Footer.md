@@ -1,5 +1,3 @@
-> "Le Maître véritable n'est pas celui qui a le plus de disciples mais celui qui créé le plus de Maître. L'enseignant véritable n'est pas celui qui a plus de connaissance mais celui qui amène le plus de gens à la connaissance."  _Neale Donald Walsch 1997_
-
-![](Image/f7ad19kkv6than9pm4yfuizz25r4zjb1.png)
-For any questions, you can find me here:       
-http://eloistree.com
+Je mets tout mon coeur dans ces cours opens et gratuits en ligne.  
+Hésitez pas à m'offir un ☕ ou une 🍺 en remerciment.  
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E21QCY5)
