@@ -4,6 +4,7 @@
 
 ## Technocite 
 [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
+[Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 ### Art
 - [02: Day 1](2020_06_02_ToDoToday)
 - [03: Day 2](2020_06_03_ToDoToday)
@@ -19,7 +20,7 @@
 - [19: Day 1](2020_06_19_ToDoToday)
 ## Summer Break
 - [No break for me](https://github.com/EloiStree/HelloVirtualReality/issues/49)
-- [Code and Quest](http://eloistree.page.link/quest)
+- [Code and Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
 - [Unity Topics](https://eloistree.page.link/unity)
 # Menu
 - [Index](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki)
