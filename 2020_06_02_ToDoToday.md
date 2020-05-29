@@ -1,13 +1,13 @@
  # To Do Today
 ## New Unity Package Manager & NPM
-| Unity a développé un nouvelle outil sous estimé et sous connu de la communauté qui permet de faire des boites à outils partageables. Cela rapidement et avec des interdépendances. Beaucoup des outils que vous allez utiliser dans le future de la VR utilise, ou utiliserons, ce system.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unity a développé un nouvelle outil sous estimé et sous connu de la communauté qui permet de faire des boites à outils partageables. Cela rapidement et avec des interdépendances. Beaucoup des outils que vous allez utiliser dans le future de la VR utilise, ou utiliserons, ce system.   
 
 Mais savez-vous que n'importe qui peut l'utiliser grâce Git :) !  
 
 Oui, je sais. Juste le mot "Git" devrait vous donnez la chair de poule.    
 Et les nouveaux arrivant vont bientôt détester ce mot.      
 
-| Mais Git est un outil qui est tellement utile, puissant et résistant au temps.     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mais Git est un outil qui est tellement utile, puissant et résistant au temps.     
 Que l'on devrait l'apprendre aux élèves de secondaire en première année tellement il est important.    
 
 Git n'est pas propre à la programmation 😅.  
@@ -16,9 +16,7 @@ C'est juste un outil pour travailler en groupe sans devoir supporter ses collèg
 C'est aussi un outil de back-up qui vous permettra de ne jamais perdre ce que vous "Gitté" à moins que l'humanité ne disparaisse.
 
 
-| Tout la suite du workshop de ces deux semaines est basé sur le principe que vous connaissez les commands: clone,  add, commit, pull, push.  
-
-Soyez donc attentif et ne sous estimé pas le cours d'aujourd'hui.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Tout la suite du workshop de ces deux semaines est basé sur le principe que vous connaissez les commands: clone,  add, commit, pull, push.  Soyez donc attentif et ne sous estimé pas le cours d'aujourd'hui.   
 
 ## Objectifs
 ### Git
