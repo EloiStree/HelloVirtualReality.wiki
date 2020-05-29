@@ -7,7 +7,7 @@ Mais savez-vous que n'importe qui peut l'utiliser grâce Git :) !
 Oui, je sais. Juste le mot "Git" devrait vous donnez la chair de poule.    
 Et les nouveaux arrivant vont bientôt détester ce mot.      
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mais Git est un outil qui est tellement utile, puissant et résistant au temps.     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Git est un outil qui est tellement utile, puissant et résistant au temps.     
 Que l'on devrait l'apprendre aux élèves de secondaire en première année tellement il est important.    
 
 Git n'est pas propre à la programmation 😅.  
