@@ -24,6 +24,10 @@ Nous allons donc aujourd'hui parcourir ces deux points.
   - Si vous visé PC, ayez une équipe tech de qualité [#LoneEcho](https://youtu.be/UrddK3DaYmA?t=6684)
 - Un example parlant de style graphique light: [Adventure Time](https://youtu.be/wzHlTV38TBI?t=233)
 
+## Map Design
+- [Lucky's Tale](https://youtu.be/7asny6bIAGo?t=391)
+- [Adventure time](https://youtu.be/wzHlTV38TBI?t=561)
+
 ## Game play
 ### Les jeux les plus connus avec du VR Design
 [Google search](https://www.google.com/search?q=most+popular+vr+games&oq=most+popular+vr+game&aqs=chrome.0.0j69i57j0l6.3127j0j4&sourceid=chrome&ie=UTF-8)
