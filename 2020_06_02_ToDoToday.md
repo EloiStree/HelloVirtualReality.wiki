@@ -10,6 +10,12 @@ Et les nouveaux arrivant vont bientôt détester ce mot.
 Mais Git est un outil qui est tellement utile, puissant et résistant au temps.     
 Que l'on devrait l'apprendre aux élèves de secondaire en première année tellement il est important.    
 
+Git n'est pas propre à la programmation.  
+C'est juste un outil pour travailler en groupe sans devoir supporter ses collèges. C'est le créateur de Git qui le dit . Voir [le cours Unity sur Git](https://github.com/EloiStree/HelloUnity/wiki/TF%23004)
+
+C'est aussi un outil de back-up qui vous permettra de ne jamais perdre ce que vous "Gitté" à moins que l'humanité ne disparaisse.
+
+
 Tout la suite du workshop de ces deux semaines est basé sur le principe que vous connaissez les commands: clone,  add, commit, pull, push.  
 
 Soyez donc attentif et ne sous estimé pas le cours d'aujourd'hui.   
