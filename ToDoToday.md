@@ -1,4 +1,13 @@
 # To Do Today
+Les cours sont divisés en "To Do Today".
+Chaque jour ce lien change avec les nouvelles consignes et documentations du jour:
+http://eloistree.page.link/todotoday
+
+Pour les maladifs de la prise de note :) A la fin du cours, une compilation des "To Do Today" est fournis...
+Pas de panique. Comme vous pouvez le constater pour les précédents cours: [Voir ici](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
+
+----------------------
+# Planning
 |Time | Subject | What we do|
 |:---: | :---: | :---:|
 |9h-10h| Introduction | Ennoncer des l'exercices junior et expert.|
@@ -11,8 +20,7 @@
 |16h-18h| Pratique de la VR| Aide spécialisée pour ceux qui possèdent un casque|
 |16h-18h| Hors sujet| Chaque jour se voit dédier un sujet de discussion hors cours|
 
-----------------------
-# Planning
+
 [Google sheet](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 ## Main Goal Art
 - Savoir créé des assets dépendants et les partager.
