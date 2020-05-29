@@ -14,6 +14,7 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
   - L'asset ne doit pas être finish mais au minimum  être un prototype et utilisable.
 - La liste n'est pas exhaustive, vous pouvez proposer un sujet mais devez le faire confirmer avant.
 - N'hésitez pas à avoir un vue de groupe si vous voulez l'utiliser votre travail d'aujourd'hui avec un programmeur qui auront le même type d'atelier mais niveau de la programmation.
+- Si vous voulez faire un object complex permettant le travail de groupe, vous pouvez vous mettre par deux.
 ### Sujet pour les juniors
 - Une main/outil de type static
 - Un menu / bracelet informatif (non programmé)
