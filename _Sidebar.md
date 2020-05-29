@@ -11,8 +11,7 @@
 - [03: Day 2](2020_06_03_ToDoToday)
 - [04: Day 3](2020_06_04_ToDoToday)
 - [05: Day 4](2020_06_05_ToDoToday)
-- [10: Day A](2020_06_10_ToDoToday)
-- [12: Day B](2020_06_12_ToDoToday)
+- [07: Magic Doors](2020_06_07_ToDoToday)
 
 ### Code
 - [15: Day 1](2020_06_15_ToDoToday)
