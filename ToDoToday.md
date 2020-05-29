@@ -6,6 +6,20 @@ http://eloistree.page.link/todotoday
 Pour les maladifs de la prise de note :) A la fin du cours, une compilation des "To Do Today" est fournis...
 Pas de panique. Comme vous pouvez le constater pour les précédents cours: [Voir ici](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 
+## Mise en garde
+- Vous constaterez dans ce cours que je ne suis pas un technicien. 
+Mais un passionner à plein temps qui de temps à autre cherche à vivre de la VR en m'amusant.
+ - Si vous me poser des questions utlra-précises ou des questions que je ne connais pas. J'ai généralement la franchise de dire "Je ne sais pas, mais tu peux taper ces mots clés and Google pour plus d'info"
+- J'en ai pas l'air. Mais je souffre régulièrement du syndrome de l'imposteur,  alors que j'ai 5 ans d'expériences dans la réalité virtuelle. Pourquoi ?
+  - Quand vous passez un mois à travailler sur votre project:
+    - 100+ Développeurs viennent de passer 1 mois à amélioré Unity
+    - 100+ Développeurs viennent de passer 1 mois à amélioré chaque outils de chaque casques VR...
+    - 1000+ Développeurs viennent de créer pendant 1 mois de nouveau outils pour mieux géré la VR...
+    - 1000+ Ingénieurs viennent de passer 1 mois à créer le casque suivant.
+    - ...
+  - Simplement, la VR est un industrie qui se réinvente tout les 6 mois. Si vous n'êtes pas autodidacte avec une volonté d'acier. N'attaquer par l'industrie de la réalité virtuelle en premier! Commencer par des jeux classiques.
+- J'adore parler de la VR et je pourrais le faire pendant des mois (ce que j'ai déjà fait dans le passé) donc hésitez pas à me poser la moindre question après cours :). Je suis un mec très ouvert.
+
 ----------------------
 # Planning
 |Time | Subject | What we do|
@@ -23,15 +37,16 @@ Pas de panique. Comme vous pouvez le constater pour les précédents cours: [Voi
 
 [Google sheet](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 ## Main Goal Art
-- Savoir créé des assets dépendants et les partager.
+- Savoir créer des assets avec dépendances et les partager.
 - Code: *Savoir utiliser les bases de Git*
-- Connaitre les basiques de l'histoire de la VR et son état actuelle.
+- General: Connaitre les basiques de l'histoire de la VR et son état actuelle.
 - Art: Avoir une idée de fonctionnalité VR souvent demandé aux artists.
 - Art: Connaitre l’existence des techniques d'optimisations pour la VR.
+
 ## Main Goal Developer
 - Savoir créé des assets dépendants et les partager.
 - Code: *Savoir utiliser les bases de Git*
 - Code: Être au courant des différentes manières de faire de la VR Nativement ou en utilisant XR
-- Code: Savoir code des outils pour la VR non natif réutilisable
+- Code: Savoir coder des outils pour la VR non-natif réutilisable
 - Code: Savoir comment publier une application Android et Quest sur Google Play et SideQuest
 - General: Avoir une culture général de la VR et de sont aspect propre à la programmation
