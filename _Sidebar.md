@@ -3,6 +3,7 @@
 - [Suggestion(s)](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/issues/new)
 
 ## Technocite 
+- [To Do Today](ToDoTOday)
 - [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 - [Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 ### Art
