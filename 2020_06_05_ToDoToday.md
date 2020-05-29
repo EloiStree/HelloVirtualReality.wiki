@@ -26,7 +26,7 @@ Un cours bonus au choix sera donné sur le sujet que vous désirez dans le domai
 - En groupe, concertez vous sur une ambiance général ou un style graphique que vous voudriez accorder entre vous (ou pas)
 
 ### Expert
-La matière n'est pas un problème vous avez maîtrise cette semaine.
+La matière n'est pas un problème, vous avez maîtrisé cette semaine.
 - Hésitez pas à aider ceux qui bloque.
 - Pratiquer et vérifier que vous arrivez à faire des dépendances entre plusieurs packages.
 - Commencer à planifier et à construire un "gray-box"  de votre pièce. N'oublier pas que Jimmy Screamer sera présent dans l'exercice de la semaine prochaine. Pensez à l'optimisation.
