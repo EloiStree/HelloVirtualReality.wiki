@@ -19,7 +19,7 @@
 - [18: Day 3](2020_06_18_ToDoToday)
 - [19: Day 4](2020_06_19_ToDoToday)
 ## Summer Break
-- [No break for me](https://github.com/EloiStree/HelloVirtualReality/issues/49)
+- [Summer break](https://github.com/EloiStree/HelloVirtualReality/issues/49)
 - [Code and Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
 - [Unity Topics](https://eloistree.page.link/unity)
 # Menu
