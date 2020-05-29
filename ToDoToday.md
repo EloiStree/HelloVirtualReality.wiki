@@ -1,4 +1,15 @@
 # To Do Today
+|t0 | t1 | t2|
+|:---: | :---: | :---:|
+|9h-10h| Introduction | Ennoncer des l'exercices junior et expert.|
+|9h-10h| Demonstration	| Démonstraction rapide des bases l'exercice|
+|10h-12h| First attemp of the exercice| Premier essai par group de deux de l'exercice avec suivit|
+|13h-13h15| 30s-60s Review| Chaque participants déclarent où il en est et où il block.|
+|13h-15h| End of the exercice| A 15h tout les groupes doivent avoir publier leur solution sur Git|
+|15h-16h| VR Lecture & QA| Conférence et discussion sur un sujet de la VR|
+|16h-18h| Rattrapage	| Aide sur tout sujets et prolongation pour ceux qui n'ont pas publié|
+|16h-18h| Pratique de la VR| Aide spécialisée pour ceux qui possèdent un casque|
+|16h-18h| Hors sujet| Chaque jour se voit dédier un sujet de discussion hors cours|
 
 ----------------------
 # Planning
