@@ -10,7 +10,8 @@ Nous allons donc aujourd'hui parcourir ces deux points.
 
 
 --------------------------
-# Draft
+# Draft: Optimisation exploration
+
 ## Style et optimisation
 - Le cas Robot Recall: [PC](https://youtu.be/WL9Y-z9_Ivw) vs [Quest](https://youtu.be/RKPPwlCFZVQ) - [Direct Comparaison](https://youtu.be/DG_7r5huQ7Y)
   - Eviter le réalisme
@@ -42,3 +43,13 @@ Keep Talking, Echo Arena, Valkyrie/Elite Dangerous, Space Pirate trainer, The Cl
 - [Humour video](https://youtu.be/NnwsL6BO8ls) 
 - [Playthrough](https://youtu.be/yi7KGA_i2r8)
 
+
+
+
+--------------------------
+# Draft: VR Essential
+## VRTK & MRTK
+
+## XR Element
+
+## 
