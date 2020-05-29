@@ -3,14 +3,14 @@ Le poison se mange à petit dose 😁.
 
 Deux sujets pour le cours d'aujourd'hui:
 - Package Manager Dependencies: Suivant le cours d'hier, je vais vous apprendre à créer un dépendance entre deux packages. Pour cela, je vais vous introduire à un package que vous allez devoir utiliser pour l'atelier de la semaine prochaine.
-- Optimisation: Aujourd'hui nous allez parlez des bases de l'optimisations dans Unity avec un vue sur le fait de faire tourner tout ça sur une patate... par example: Android.
+- Optimisation: Aujourd'hui nous allons parler des bases de l'optimisations dans Unity avec l'optique de faire tourner tout vos future jeux sur une patate... communément appelé: Android 📱.
 
 Oui, je suis vache de commencer directement après git sur un cours d'optimisation... Je suis un [Pervers narcissique](https://www.youtube.com/watch?v=7AE_O7CIJfA).
-Mais il faut comprendre que lors de la création d'un jeu. Si le programmeur n'est pas trop mauvais, les causes d'un jeu avec des mauvais performances est très très souvent lier aux graphistes.
+Mais il faut comprendre que lors de la création d'un jeu. Si le programmeur n'est pas trop mauvais, les causes d'un jeu avec des mauvaises performances est très très souvent lier aux graphistes.
 
-L'optimisation est un sujet vaste et demande des semaines de pratique pour maîtriser les bases.  
-Heureusement la vie est long et les échecs possibles infinis.
-Je ne compte donc pas vous apprendre ce cours en un jour. 
+L'optimisation est un sujet vaste et demande des semaines de pratique pour maîtriser les bases.    
+Heureusement la vie est long et les échecs possibles infinis.  
+Je ne compte donc pas vous apprendre ce cours en un jour.   
 
 Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'optimisations et de vous initiez à ses outils de lecture.
 
@@ -21,12 +21,12 @@ Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'opt
 - Créer une dépendance de votre package aux packages:
   -  [Magic Door](https://gitlab.com/eloistree/2020_05_28_MagicDoor)
   -  [Jimmy Scream FPS](https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS) 
-- Pratiquer une à deux techniques d'optimisations survoler dans le cours théorique.
+- Pratiquer une à deux techniques d'optimisations survolées dans le cours théorique.
   - LOD, Light Baking, Mesh baking dans Blender 
   - ... 
 ## Expert 
-- Faire les objectifs junior
-- Pratiquer une techniques complexes d'optimisations:
+- Faire les objectifs junior avant tout.
+- Pratiquer une technique complexe d'optimisations:
   - LOD de long distance "Faux semblants"
   - Mesh Baking avec Mesh Baker
   - ...
