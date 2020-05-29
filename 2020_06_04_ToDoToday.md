@@ -1,7 +1,7 @@
 # VR Design & Graphic style
 La réalité virtuelle pour un artiste est pas fort différent d'un jeu vidéo classic.
 Néanmoins:
-- il y a des objets de VR Design qui seront présent dans la plus part des jeux de réalité virtuelle et qui vous serons demandé régulièrement. 
+- il y a des objets de VR Design qui seront présent dans la plus part des jeux de réalité virtuelle et qui vous serons demandés régulièrement. 
 - l'optimisation des jeux pour que ceux-ci tournent sur des patates de type Oculus Quest Like, impose des règles et des styles graphiques. 
 
 Nous allons donc aujourd'hui parcourir ces deux points.
