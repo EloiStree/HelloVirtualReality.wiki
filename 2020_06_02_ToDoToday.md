@@ -41,6 +41,7 @@ C'est aussi un outil de back-up qui vous permettra de ne jamais perdre ce que vo
 - Créer des meta-données: Document~, Samples
 - Créer un sub-module git d'un wiki dans le dossier Document~
 - Créer des assemblies pour partager du code avec les assets
+- Jouer avec les branches: development, feature et release
 
 
 ## Documentation, step-by-step & Tutorial
