@@ -14,11 +14,12 @@ Mais un passionner à plein temps qui de temps à autre cherche à vivre de la V
   - Quand vous passez un mois à travailler sur votre project:
     - 100+ Développeurs viennent de passer 1 mois à amélioré Unity
     - 100+ Développeurs viennent de passer 1 mois à amélioré chaque outils de chaque casques VR...
-    - 1000+ Développeurs viennent de créer pendant 1 mois de nouveau outils pour mieux géré la VR...
-    - 1000+ Ingénieurs viennent de passer 1 mois à créer le casque suivant.
+    - 1000+ Développeurs viennent de créer pendant 1 mois de nouveau outils pour mieux gérer la VR...
+    - 1000+ Ingénieurs viennent de passer 1 mois à créer le casque(s) suivant(s).
     - ...
   - Simplement, la VR est un industrie qui se réinvente tout les 6 mois. Si vous n'êtes pas autodidacte avec une volonté d'acier. N'attaquer par l'industrie de la réalité virtuelle en premier! Commencer par des jeux classiques.
-- J'adore parler de la VR et je pourrais le faire pendant des mois (ce que j'ai déjà fait dans le passé) donc hésitez pas à me poser la moindre question après cours :). Je suis un mec très ouvert.
+- J'adore parler de la VR et je pourrais le faire pendant des mois (ce que j'ai déjà fait dans le passé) donc hésitez pas à me poser la moindre question pendant ou après le cours :). J'ai toujours le temps pour une discussion VR autour d'un café.
+- *Désolé pour l'orthographe, c'est mon talon d'Achilles.*
 
 ----------------------
 # Planning
