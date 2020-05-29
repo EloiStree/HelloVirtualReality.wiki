@@ -22,12 +22,13 @@ Nous allons donc aujourd'hui parcourir ces deux points.
   - Créé un jeu sportif dont le gameplay est l'essence même du jeu
   - Si la communication est là, c'est bon !
   - Si vous visé PC, ayez une équipe tech de qualité [#LoneEcho](https://youtu.be/UrddK3DaYmA?t=6684)
+- Un example parlant de style graphique light: [Adventure Time](https://youtu.be/wzHlTV38TBI?t=233)
 
 ## Game play
 ### Les jeux les plus connus avec du VR Design
 [Google search](https://www.google.com/search?q=most+popular+vr+games&oq=most+popular+vr+game&aqs=chrome.0.0j69i57j0l6.3127j0j4&sourceid=chrome&ie=UTF-8)
 - Alyx, Robot Recall, Red Matter, Super hot
-Keep Talking, Echo Arena
+Keep Talking, Echo Arena, Valkyrie/Elite Dangerous, Space Pirate trainer, The Climb, I Expect you to die, The Lab, Budget cut, Tilt Brush, Gorn, Medium, Gravity Sketch
 
 ### Inside Alyx
 - Video: https://youtu.be/LvB9atv0YVE
