@@ -1,0 +1,39 @@
+# VR Design & Graphic style
+La réalité virtuelle pour un artiste est pas fort différent d'un jeu vidéo classic.
+Néanmoins:
+- il y a des objets de VR Design qui seront présent dans la plus part des jeux de réalité virtuelle et qui vous serons demandé régulièrement. 
+- l'optimisation des jeux pour que ceux-ci tournent sur des patates de type Oculus Quest Like, impose des règles et des styles graphiques. 
+
+Nous allons donc aujourd'hui parcourir ces deux points.
+
+## Objectifs
+
+
+--------------------------
+# Draft
+## Style et optimisation
+- Le cas Robot Recall: [PC](https://youtu.be/WL9Y-z9_Ivw) vs [Quest](https://youtu.be/RKPPwlCFZVQ) - [Direct Comparaison](https://youtu.be/DG_7r5huQ7Y)
+  - Eviter le réalisme
+- Le cas Job Simulator: [PC](https://youtu.be/RkeuShbY6CE) vs [Quest](https://youtu.be/rUN-DqCDKMM)
+  - Créé des jeux dont le style permet de ne pas utiliser les lumières et les ombres
+- Le cas Red Mate: [PC](https://www.youtube.com/watch?v=YPq9RfF-Ky8) vs [Quest](https://www.youtube.com/watch?v=zzGULMdwCrQ)
+  - Dans le cas où vous voulez du réalisme utilisé la loi de Pi au Carré
+- Le cas Echo Arena (& VR Chat): [zero Gravity PC](https://youtu.be/DfStj2OVVEs) - [Echo Arena PC vs Quest](https://www.youtube.com/watch?v=QC-b-ZjCfk0) 
+  - Créé un jeu sportif dont le gameplay est l'essence même du jeu
+  - Si la communication est là, c'est bon !
+  - Si vous visé PC, ayez une équipe tech de qualité [#LoneEcho](https://youtu.be/UrddK3DaYmA?t=6684)
+
+## Game play
+### Les jeux les plus connus avec du VR Design
+[Google search](https://www.google.com/search?q=most+popular+vr+games&oq=most+popular+vr+game&aqs=chrome.0.0j69i57j0l6.3127j0j4&sourceid=chrome&ie=UTF-8)
+- Alyx, Robot Recall, Red Matter, Super hot
+Keep Talking, Echo Arena
+
+### Inside Alyx
+- Video: https://youtu.be/LvB9atv0YVE
+#### Review
+- [Pefromence Analysis](https://youtu.be/qZK6fYP4nuE)
+- [C'est mauvais"](https://youtu.be/OpiNpkb1p6U)
+- [Humour video](https://youtu.be/NnwsL6BO8ls) 
+- [Playthrough](https://youtu.be/yi7KGA_i2r8)
+
