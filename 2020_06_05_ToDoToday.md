@@ -27,6 +27,6 @@ Un cours bonus au choix sera donné sur le sujet que vous désirez dans le domai
 
 ### Expert
 La matière n'est pas un problème, vous avez maîtrisé cette semaine.
-- Hésitez pas à aider ceux qui bloque.
+- Hésitez pas à aider ceux qui bloquent.
 - Pratiquer et vérifier que vous arrivez à faire des dépendances entre plusieurs packages.
 - Commencer à planifier et à construire un "gray-box"  de votre pièce. N'oublier pas que Jimmy Screamer sera présent dans l'exercice de la semaine prochaine. Pensez à l'optimisation.
