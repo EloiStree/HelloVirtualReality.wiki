@@ -9,7 +9,7 @@ Pas de panique. Comme vous pouvez le constater pour les précédents cours: [Voi
 ## Mise en garde
 - Vous constaterez dans ce cours que je ne suis pas un technicien. 
 Mais un passionner à plein temps qui de temps à autre cherche à vivre de la VR en m'amusant.
- - Si vous me poser des questions utlra-précises ou des questions que je ne connais pas. J'ai généralement la franchise de dire "Je ne sais pas, mais tu peux taper ces mots clés and Google pour plus d'info"
+  - Si vous me poser des questions utlra-précises ou des questions que je ne connais pas. J'ai généralement la franchise de dire "Je ne sais pas, mais tu peux taper ces mots clés and Google pour plus d'info"
 - J'en ai pas l'air. Mais je souffre régulièrement du syndrome de l'imposteur,  alors que j'ai 5 ans d'expériences dans la réalité virtuelle. Pourquoi ?
   - Quand vous passez un mois à travailler sur votre project:
     - 100+ Développeurs viennent de passer 1 mois à amélioré Unity
