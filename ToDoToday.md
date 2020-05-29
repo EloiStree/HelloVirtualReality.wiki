@@ -19,15 +19,16 @@ Mais un passionner à plein temps qui de temps à autre cherche à vivre de la V
     - ...
   - Simplement, la VR est un industrie qui se réinvente tout les 6 mois. Si vous n'êtes pas autodidacte avec une volonté d'acier. N'attaquer par l'industrie de la réalité virtuelle en premier! Commencer par des jeux classiques.
 - J'adore parler de la VR et je pourrais le faire pendant des mois (ce que j'ai déjà fait dans le passé) donc hésitez pas à me poser la moindre question pendant ou après le cours :). J'ai toujours le temps pour une discussion VR autour d'un café.
-- *Désolé pour l'orthographe, c'est mon talon d'Achilles.*
+- **Désolé pour l'orthographe, c'est mon talon d'Achilles.**
+- **Désolé pour l'anglais, je passe ma vie à lire et parler anglais, je ne fais plus la différence. Mes cours en français en souffre comme vous l'observer. Hésitez pas à m’interrompre quand ça pause problème.**
 
 ----------------------
 # Planning
 |Time | Subject | What we do|
 |:---: | :---: | :---:|
-|9h-10h| Introduction | Ennoncer des l'exercices junior et expert.|
-|9h-10h| Demonstration	| Démonstraction rapide des bases l'exercice|
-|10h-12h| First attemp of the exercice| Premier essai par group de deux de l'exercice avec suivit|
+|9h-10h| Introduction | Énoncer des l'exercices junior et expert.|
+|9h-10h| Demonstration	| Démonstration rapide des bases l'exercice|
+|10h-12h| First attempt of the exercice| Premier essai par group de deux de l'exercice avec suivit|
 |13h-13h15| 30s-60s Review| Chaque participants déclarent où il en est et où il block.|
 |13h-15h| End of the exercice| A 15h tout les groupes doivent avoir publier leur solution sur Git|
 |15h-16h| VR Lecture & QA| Conférence et discussion sur un sujet de la VR|
