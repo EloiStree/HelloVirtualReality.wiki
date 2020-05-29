@@ -1,5 +1,5 @@
 # To Do Today
-|t0 | t1 | t2|
+|Time | Subject | What we do|
 |:---: | :---: | :---:|
 |9h-10h| Introduction | Ennoncer des l'exercices junior et expert.|
 |9h-10h| Demonstration	| Démonstraction rapide des bases l'exercice|
