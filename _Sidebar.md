@@ -11,13 +11,13 @@
 - [03: Day 2](2020_06_03_ToDoToday)
 - [04: Day 3](2020_06_04_ToDoToday)
 - [05: Day 4](2020_06_05_ToDoToday)
-- [07: Magic Doors](2020_06_07_ToDoToday)
+- [07: Magic Doors](2020_06_10_ProjectMagicDoors)
 
 ### Code
 - [15: Day 1](2020_06_15_ToDoToday)
-- [17: Day 1](2020_06_17_ToDoToday)
-- [18: Day 1](2020_06_18_ToDoToday)
-- [19: Day 1](2020_06_19_ToDoToday)
+- [17: Day 2](2020_06_17_ToDoToday)
+- [18: Day 3](2020_06_18_ToDoToday)
+- [19: Day 4](2020_06_19_ToDoToday)
 ## Summer Break
 - [No break for me](https://github.com/EloiStree/HelloVirtualReality/issues/49)
 - [Code and Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
