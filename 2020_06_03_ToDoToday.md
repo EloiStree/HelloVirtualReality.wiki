@@ -32,5 +32,9 @@ Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'opt
   - ...
 
 
+------------------
+# Draft 
+- Optimisation old lecture https://github.com/EloiStree/HelloVirtualReality/wiki/M%238006
+
 
 
