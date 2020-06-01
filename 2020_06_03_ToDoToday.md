@@ -14,6 +14,9 @@ Je ne compte donc pas vous apprendre ce cours en un jour.
 
 Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'optimisations et de vous initiez à ses outils de lecture.
 
+Vous pouvez trouvez un post listant les techniques d'optimisations, ici:
+https://github.com/EloiStree/HelloVirtualReality/issues/52
+
 
 # Objectifs 
 ## Junior
@@ -24,13 +27,23 @@ Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'opt
 - Pratiquer une à deux techniques d'optimisations survolées dans le cours théorique.
   - LOD, Light Baking, Mesh baking dans Blender 
   - ... 
+Pas d'idée de par où commencer ?  
+Pour la pratique des techniques d'optimisation, ce que je vous conseils de faire:
+- Une pièce dont tout les meubles sont sur un seul atlas et un seul mesh de moins de 65.000 triangles. Si vous partez d'assets de Unity, utilier un "Mesh Baker"
+- Y placer des objects utilisant le Level of Detail dans la pièce
+- D'utiliser l'Occlusion Culling pour les objects qui ne bougent pas et qui ne font pas partie du mesh de la pièce. 
+- D'utiliser le baking des lumières dans Unity ou dans Blender
+- Pratiquer un style graphique low poly et sans ombrage calculé
+- Dit bonjour à Jimmy de ma part.
+
 ## Expert 
 - Faire les objectifs junior avant tout.
 - Pratiquer une technique complexe d'optimisations:
   - LOD de long distance "Faux semblants"
   - Mesh Baking avec Mesh Baker
   - ...
-
+- Analyser comment la VR réagit aux post-process avec le Profiler
+- Compiler sur votre téléphone
 
 ------------------
 # Draft 
