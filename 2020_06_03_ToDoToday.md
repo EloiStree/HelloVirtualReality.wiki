@@ -14,9 +14,6 @@ Je ne compte donc pas vous apprendre ce cours en un jour.
 
 Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'optimisations et de vous initiez à ses outils de lecture.
 
-Vous pouvez trouvez un post listant les techniques d'optimisations, ici:
-https://github.com/EloiStree/HelloVirtualReality/issues/52
-
 
 # Objectifs 
 ## Junior
@@ -48,16 +45,12 @@ Ce que je vous conseils de faire:
 - Compiler sur votre téléphone
 
 ------------------
-# Draft 
-- Optimisation old lecture https://github.com/EloiStree/HelloVirtualReality/wiki/M%238006
+## Cours d'optimisation  
+Vous pouvez trouvez un plein liste de technique d'optimisation ici:  
+https://github.com/EloiStree/HelloVirtualReality/issues/52
 
 
 ## Jimmy Screamer
 https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS
 [![Youtube Video](http://img.youtube.com/vi/gfkts0u-m6w/maxresdefault.jpg)](https://youtu.be/gfkts0u-m6w?t=10)
 ![FPS](https://camo.githubusercontent.com/0b945e8b4070764c4c221ab49aa6291b56d966af/68747470733a2f2f692e696d6775722e636f6d2f764f30704963692e676966)
-
-
-## Optimisation
-[![Opti](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/raw/master/WebRef/Image/OptimisationTechnique.png?raw=true)](https://github.com/EloiStree/HelloVirtualReality/wiki/M%238006)
--https://github.com/EloiStree/HelloVirtualReality/wiki/M%238006
