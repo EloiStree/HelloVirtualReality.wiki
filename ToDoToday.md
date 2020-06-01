@@ -5,7 +5,7 @@ http://eloistree.page.link/todotoday
 
 Pour les maladifs de la prise de note :)  
 A la fin du cours, une compilation des "To Do Today" est fournis...   
-Comme vous pouvez le constater pour les précédents cours: [Voir ici](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
+Comme vous pouvez le constater pour les précédents cours: [Voir ici](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)   
 Et la majorité du cours reste en ligne ou est amélioré avec le temps.  
 
 PS: Je tiens à jour l'avancement du workshop et des groupes ici:  
