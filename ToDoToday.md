@@ -1,12 +1,12 @@
 # To Do Today
 Les cours sont divisés en "To Do Today".
-Chaque jour ce lien change avec les nouvelles consignes et documentations du jour:
+Chaque jour ce lien change avec les nouvelles consignes et documentations du jour:  
 http://eloistree.page.link/todotoday
 
-Pour les maladifs de la prise de note :) A la fin du cours, une compilation des "To Do Today" est fournis...
+Pour les maladifs de la prise de note :) A la fin du cours, une compilation des "To Do Today" est fournis...   
 Pas de panique. Comme vous pouvez le constater pour les précédents cours: [Voir ici](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 
-PS: Je tiens à jour l'avancement du workshop et des groupes ici:
+PS: Je tiens à jour l'avancement du workshop et des groupes ici:  
 [Google sheet de l'avancement de groupe](https://docs.google.com/spreadsheets/d/12mKsTsjgQ2AxRWeyN1mMF6NHGwAvSdTIiaPeqojGNu4/edit?usp=sharing
 )
 
