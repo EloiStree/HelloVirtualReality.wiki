@@ -43,6 +43,7 @@ Ce que je vous conseils de faire:
   - ...
 - Analyser comment la VR réagit aux post-process avec le Profiler
 - Compiler sur votre téléphone
+- Explorez [Google Seurat](https://youtu.be/w0n4fuC4fNU?t=203) ([Tuto](https://www.youtube.com/watch?v=FTI_79f02Lg))
 
 ------------------
 ## Cours d'optimisation  
