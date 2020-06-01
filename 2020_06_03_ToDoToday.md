@@ -27,6 +27,8 @@ https://github.com/EloiStree/HelloVirtualReality/issues/52
 - Pratiquer une à deux techniques d'optimisations survolées dans le cours théorique.
   - LOD, Light Baking, Mesh baking dans Blender 
   - ... 
+
+
 Pas d'idée de par où commencer ?  
 Pour la pratique des techniques d'optimisation, ce que je vous conseils de faire:
 - Une pièce dont tout les meubles sont sur un seul atlas et un seul mesh de moins de 65.000 triangles. Si vous partez d'assets de Unity, utilier un "Mesh Baker"
