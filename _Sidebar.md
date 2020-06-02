@@ -7,11 +7,13 @@
 - [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 - [Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 - [Keywords](2020_06_31_KeywordsReminder)
-- [Magic Doors](ProjectMagicDoors)
-  - [Google Sheet: Group List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
+
 ### Art
 - [02: Day 1](2020_06_02_ToDoToday)
+  - [Hello Package Manager](https://eloistree.page.link/hellopackage)
 - [03: Day 2](2020_06_03_ToDoToday)
+  - [Magic Doors project](ProjectMagicDoors) 
+  - [Google Sheet: List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 - [04: Day 3](2020_06_04_ToDoToday)
 - [05: Day 4](2020_06_05_ToDoToday)
 
