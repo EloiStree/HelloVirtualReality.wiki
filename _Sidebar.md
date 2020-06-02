@@ -8,6 +8,7 @@
 - [Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 - [Keywords](2020_06_31_KeywordsReminder)
 - [Magic Doors](ProjectMagicDoors)
+  - [Google Sheet: Group List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 ### Art
 - [02: Day 1](2020_06_02_ToDoToday)
 - [03: Day 2](2020_06_03_ToDoToday)
