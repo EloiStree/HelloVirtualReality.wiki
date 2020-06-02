@@ -7,11 +7,13 @@ Mais savez-vous que n'importe qui peut l'utiliser grâce Git :) !
 Oui, je sais. Juste le mot "Git" devrait vous donnez la chair de poule.    
 Et les nouveaux arrivant vont bientôt détester ce mot.      
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Git est un outil qui est tellement utile, puissant et résistant au temps.     
-Que l'on devrait l'apprendre aux élèves de secondaire en première année tellement il est important.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mais c'est quoi cette outil de l'enfer?  
 
 Git n'est pas propre à la programmation 😅.  
 C'est juste un outil pour travailler en groupe sans devoir supporter ses collèges. C'est le créateur de Git qui le dit . Voir [le cours Unity sur Git](https://github.com/EloiStree/HelloUnity/wiki/TF%23004)
+
+Git est un outil qui est tellement utile, puissant et résistant au temps.     
+Que l'on devrait l'apprendre aux élèves de secondaire en première année tellement il est important.    
 
 C'est aussi un outil de back-up qui vous permettra de ne jamais perdre ce que vous "Gitté" à moins que l'humanité ne disparaisse.
 
