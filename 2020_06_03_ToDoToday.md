@@ -18,8 +18,8 @@ Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'opt
 # Objectifs 
 ## Junior
 - Créer un package avec une pièce 3D (fait à la main ou à partir d'assets de l'asset store)
-- Créer une dépendance de votre package aux packages:
-  -  [Magic Door](https://gitlab.com/eloistree/2020_05_28_MagicDoor)
+- Ajouter à votre project de quarantaine dans le manifest:
+  -  [Magic Door Pattern](https://gitlab.com/eloistree/2020_05_28_MagicDoor)
   -  [Jimmy Scream FPS](https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS) 
 - Pratiquer une à deux techniques d'optimisations survolées dans le cours théorique.
   - LOD, Light Baking, Mesh baking dans Blender 
