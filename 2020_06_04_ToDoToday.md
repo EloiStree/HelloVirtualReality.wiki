@@ -40,3 +40,4 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
 ---------
 ## Reminder
 - ! [SideQuest](https://sidequestvr.com/app/616/haptic-feedback-tech-demo)
+[![Youtube Video](http://img.youtube.com/vi/QYrYJHktrf0/maxresdefault.jpg)](https://youtu.be/QYrYJHktrf0)
