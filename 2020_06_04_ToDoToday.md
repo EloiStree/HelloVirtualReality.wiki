@@ -46,4 +46,4 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
 
 ## VR UI and Interaction is about "Intent"
 
-##
+## Buy an asset vs Create an asset
