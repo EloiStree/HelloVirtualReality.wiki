@@ -43,3 +43,7 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
 ! [SideQuest](https://sidequestvr.com/app/616/haptic-feedback-tech-demo)
 ### The Lab
 [![Youtube Video](http://img.youtube.com/vi/QYrYJHktrf0/maxresdefault.jpg)](https://youtu.be/QYrYJHktrf0)
+
+## VR UI and Interaction is about "Intent"
+
+##
