@@ -3,9 +3,14 @@
 - [Optimisation](https://github.com/EloiStree/HelloVirtualReality/issues/52)
 - [URP vs HDRP](https://github.com/EloiStree/HelloVirtualReality/issues/54)
 
-à utiliser
+à utiliser  
+exercice 1  
+- https://gitlab.com/eloistree/2020_05_31_kitchendemo.git
+- https://gitlab.com/eloistree/2020_05_31_utensilsdemo.git
+exercice 2  
 - https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern
 - https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS
+
 
 
 ### Step-by-Step
