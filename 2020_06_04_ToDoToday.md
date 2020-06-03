@@ -37,3 +37,6 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
 
 ----------------------
 ## [VR Assets](https://github.com/EloiStree/HelloVirtualReality/issues/57)
+---------
+## Reminder
+- ! [SideQuest](https://sidequestvr.com/app/616/haptic-feedback-tech-demo)
