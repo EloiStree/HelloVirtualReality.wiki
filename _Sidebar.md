@@ -7,6 +7,7 @@
 - [Full scheduling](https://docs.google.com/spreadsheets/d/1dKV1nJXUq1sKZs_XgvxaczIT_RvLj89HCFBGRpNb09Y/edit?usp=sharing)
 - [Precious workshop](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387#issuecomment-528027118)
 - [Keywords](2020_06_31_KeywordsReminder)
+- [Painting Jam](http://eloistree.page.link/painting)
 
 ### Art
 - [02: Day 1](2020_06_02_ToDoToday)
