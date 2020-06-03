@@ -76,3 +76,6 @@ Keep Talking, Echo Arena, Valkyrie/Elite Dangerous, Space Pirate trainer, The Cl
 ## XR Element
 
 ## 
+
+----------------------
+## [VR Assets](https://github.com/EloiStree/HelloVirtualReality/issues/57)
