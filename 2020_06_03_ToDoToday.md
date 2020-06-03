@@ -1,3 +1,9 @@
+## Direct Link
+- [Magic Door links](https://github.com/EloiStree/HelloVirtualReality/issues/55)
+- [Optimisation](https://github.com/EloiStree/HelloVirtualReality/issues/52)
+- [URP vs HDRP](https://github.com/EloiStree/HelloVirtualReality/issues/54)
+
+
 ## Magic Door & Les bases de l'optimisation
 Le poison se mange à petit dose 😁.
 
@@ -28,12 +34,13 @@ Mon but aujourd'hui est de vous présentez un peu les bases des techniques d'opt
 
 Pas d'idée de par où commencer sur le sujet de l'optimisation?  
 Ce que je vous conseils de faire:
-- Une pièce dont tout les meubles sont sur un seul atlas et un seul mesh de moins de 65.000 triangles. Si vous partez d'assets de Unity, utilier un "Mesh Baker"
+- Une pièce dont tout les meubles sont sur un seul atlas et un seul mesh de moins de 65.000 triangles. (Si vous partez d'assets de Unity, utilisé un ["Mesh Baker"](https://assetstore.unity.com/?q=mesh%20baker&orderBy=4))
 - Y placer des objects utilisant le Level of Detail dans la pièce
 - D'utiliser l'Occlusion Culling pour les objects qui ne bougent pas et qui ne font pas partie du mesh de la pièce. 
 - D'utiliser le baking des lumières dans Unity ou dans Blender
 - Pratiquer un style graphique low poly et sans ombrage calculé
-- Dit bonjour à Jimmy et au Profiler Unity de ma part.
+- Dit bonjour à Jimmy
+- Utiliser le profiler 😍!
 
 ## Expert 
 - Faire les objectifs junior avant tout.
