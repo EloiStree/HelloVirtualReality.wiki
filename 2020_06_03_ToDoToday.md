@@ -3,6 +3,10 @@
 - [Optimisation](https://github.com/EloiStree/HelloVirtualReality/issues/52)
 - [URP vs HDRP](https://github.com/EloiStree/HelloVirtualReality/issues/54)
 
+à utiliser
+- https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern
+- https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS
+
 
 ### Step-by-Step
 - 1. Rename and clean the room project of yesterday
