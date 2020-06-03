@@ -4,6 +4,13 @@
 - [URP vs HDRP](https://github.com/EloiStree/HelloVirtualReality/issues/54)
 
 
+### Step-by-Step
+- 1. Rename and clean the room project of yesterday
+  - Git Name & Package clean
+- 3. Ajouter son Git au [partage de groupe](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
+- 2. Import Jimmy and Magic Room Pattern in the Quarantine project
+
+
 ## Magic Door & Les bases de l'optimisation
 Le poison se mange à petit dose 😁.
 
