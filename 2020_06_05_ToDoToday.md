@@ -6,7 +6,7 @@
 ## Objectifs
 La moiter des participants ont un Android 4.4+ potables.
 - Former des groupes de deux personnes pour créer votre premier application Android sur les téléphones potables.
-- Importer les deux packages "Room" de chaque un dans une scène commune.
+- Importer vos packages "Room" dans une scène commune.
 - Importer Jimmy dans la scène et fait le chanter entre 30-50 FPS.
 - Builder la scène sur le téléphone.
 - Si vous entendez Jimmy changer... optimiser et rebuilder jusqu'à ce qu'il ne change plus.
