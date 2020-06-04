@@ -1,6 +1,7 @@
 # VR Design & Graphic style
-[![Dont press the button](https://www.nintendo.com/content/dam/noa/en_US/games/switch/p/please-dont-touch-anything-switch/please-dont-touch-anything-switch-hero.jpg)](https://youtu.be/5A0cvUVmDM8?list=PL5SfwcMShbfXNXFw7-jrn13DFFticO13n)
- Version: [3D](https://youtu.be/5A0cvUVmDM8?list=PL5SfwcMShbfXNXFw7-jrn13DFFticO13n)- [2D](https://youtu.be/WTcQJXyCXw8)
+[![Dont press the button](https://www.nintendo.com/content/dam/noa/en_US/games/switch/p/please-dont-touch-anything-switch/please-dont-touch-anything-switch-hero.jpg)](https://youtu.be/5A0cvUVmDM8?list=PL5SfwcMShbfXNXFw7-jrn13DFFticO13n)  
+ Version: [3D](https://youtu.be/5A0cvUVmDM8?list=PL5SfwcMShbfXNXFw7-jrn13DFFticO13n)- [2D](https://youtu.be/WTcQJXyCXw8)  
+   
 La réalité virtuelle pour un artiste est pas fort différent d'un jeu vidéo classic.
 Néanmoins:
 - il y a des objets de VR Design qui seront présent dans la plus part des jeux de réalité virtuelle et qui vous serons demandés régulièrement. 
