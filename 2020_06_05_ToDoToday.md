@@ -19,7 +19,7 @@ L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène 
 - la pièce doit être présentable l'avant-dernier jour
 - la pièce doit être publier sur git avant 12h le dernier jour et doit être "stable"
   - ça ne vous empêche pas de créer le git le premier jour si vous avez compris son utilité.
-- la pièce doit avoir au minimum une dépendence à un autre package à:
+- la pièce doit avoir au minimum une dépendence à un autre package, exemple:
   - une série d'objets pour la pièce
   - une démo d'un outil VR que vous voulez mettre en exposition
 
