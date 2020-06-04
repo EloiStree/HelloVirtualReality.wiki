@@ -4,15 +4,33 @@
 - [Publish Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/41)
 
 ## Pre-Objectifs
+La semaine prochaine nous allons faire un atelier à douze basé sur vos cours des dernières semaines.   
+_A douze ? C'est pas un peu fou._  
+Si vous étiez sur le même project Git. Oui.    
+Mais à partir de le technique que je vous ai enseigner cette semaine, ça devrait passer crème.    
+
+L'objectif est de vous faire pratiquer la modélisation, l'utilisation des packages dans un project de groupe et l'optimisation pour que ça tourne sur des appareils android: téléphone, AR, VR...
+
+L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène pour les téléphones Android et donc les technologies VR et AR qui l'utilse massivement.
+
+## Règle de base
+- la pièce fait 3x3 mètres  (voir Room Pattern)
+- la pièce doit tourné au pire à 55 fps quand chargé seul sur votre téléphone Android. (Voir Jimmy Screamer)
+- la pièce doit être présentable l'avant-dernier jour
+- la pièce doit être publier sur git avant 12h le dernier jour et doit être "stable"
+  - ça ne vous empêche pas de créer le git le premier jour si vous avez compris son utilité.
+- la pièce doit avoir au minimum une dépendence à un autre package à:
+  - une série d'objets pour la pièce
+  - une démo d'un outil VR que vous voulez mettre en exposition
+
 ### Junior
-- Avoir un package Room, un package Objects, un package Room qui dépend de room.
-- En groupe, concertez vous sur une ambiance général ou un style graphique que vous voudriez accorder entre vous (ou pas)
+- Avoir un package Room, un package Objects, un package Rooom qui dépend d'un autre.
+- Optional: En groupe, concertez vous sur une ambiance général ou un style graphique que vous voudriez accorder entre vous (ou pas)
 
 ### Expert
-La matière n'est pas un problème, vous avez maîtrisé cette semaine.
 - Hésitez pas à aider ceux qui bloquent.
 - Commencer à planifier et à construire un "gray-box"  de votre pièce. N'oublier pas que Jimmy Screamer sera présent dans l'exercice de la semaine prochaine. Pensez à l'optimisation.
 
-# Reminder 
-- NDA 
+# Reminder to talk about 
+- N.D.A. 
 - [VRJam 2015](https://vrjam.devpost.com/updates/3462-meet-your-mobile-vr-jam-winners)
