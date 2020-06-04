@@ -55,3 +55,5 @@ L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène 
 - [VRJam 2015](https://vrjam.devpost.com/updates/3462-meet-your-mobile-vr-jam-winners)
 - MVP
 - KISS
+- Design space analytics ingame debug
+[![Youtube Video](http://img.youtube.com/vi/qC3UC1z_lOs/maxresdefault.jpg)](https://youtu.be/qC3UC1z_lOs)
