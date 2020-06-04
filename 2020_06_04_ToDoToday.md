@@ -21,6 +21,33 @@ L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
 - N'hésitez pas à avoir un vue de groupe si vous voulez l'utiliser votre travail d'aujourd'hui avec un programmeur qui auront le même type d'atelier mais niveau de la programmation.
 - Si vous voulez faire un object complex permettant le travail de groupe, vous pouvez vous mettre par deux.
 
+## Steps reminder
+Basic:
+1. Créer un répertoire github ...YourNameYouPackageName.git
+2. Cmd > git clone ...YourNameYouPackageName.git dans votre project d'edition/quarantaine and le dossier "Assets"
+3. Créer un package.json sans dependance 
+```
+{
+    "name":           "be.yourname.yourtool",                              
+     "displayName":    "My useful tool",                        
+     "version":        "0.0.1",                         
+     "unity":          "2018.1",                        
+     "description":    "What do my useful tool do",                         
+     "keywords":       ["Script","Tool","3D"],                       
+     "dependencies":{  },     
+     "relatedPackages":{  }
+}
+```
+4. Add your git link and the package name in [Google Sheet](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
+5. Create your tool in Unity Or Blender
+6. Créer une structure de dossier amicale pour les utilisateurs de votre outil.
+7. Check si vos collèges arrive à l'utiliser
+8. Modifier en conséquence.
+
+Pour l'exercice, choisissez un asset que vous pensez savoir prototype en moins de 4H.
+_Un asset graphique généralement prendre 1-2 jours à faire et 1 semaine si vous le voulez z beau et publiable en moyen._ Connaissez vous la loi de Pi ?
+
+
 ### Sujet pour les juniors
 - Une main/outil de type static
 - Un menu / bracelet informatif (non programmé)
