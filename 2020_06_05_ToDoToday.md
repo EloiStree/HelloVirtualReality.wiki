@@ -45,3 +45,5 @@ L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène 
 # Reminder to talk about 
 - N.D.A. 
 - [VRJam 2015](https://vrjam.devpost.com/updates/3462-meet-your-mobile-vr-jam-winners)
+- MVP
+- KISS
