@@ -11,7 +11,7 @@ Mais à partir de le technique que je vous ai enseigner cette semaine, ça devra
 
 L'objectif est de vous faire pratiquer la modélisation, l'utilisation des packages dans un project de groupe et l'optimisation pour que ça tourne sur des appareils android: téléphone, AR, VR...
 
-L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène pour les téléphones Android et donc les technologies VR et AR qui l'utilse massivement.
+L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène pour les téléphones Android et donc les technologies VR et AR.
 
 ## Règle de base
 - la pièce fait 3x3 mètres  (voir Room Pattern)
