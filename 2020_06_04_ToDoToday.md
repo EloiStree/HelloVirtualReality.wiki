@@ -10,7 +10,7 @@ Néanmoins:
 Nous allons donc aujourd'hui parcourir ces deux points.
 - [VR Design & Assets](https://github.com/EloiStree/HelloVirtualReality/issues/57)
 - [Quest vs Computer: Style exploration](https://github.com/EloiStree/HelloVirtualReality/issues/58)
-
+- [Hands, lot's of hands](https://github.com/EloiStree/HelloVirtualReality/issues/59) 
 ## Objectifs
 L'objectif d'aujourd'hui est d'apprendre les styles graphiques et les assets habituelles à créer en VR.
 L'exercice pratique d'aujourd'hui consiste à implémenter un de ces assets.
