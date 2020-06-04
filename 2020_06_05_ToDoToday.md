@@ -1,4 +1,4 @@
-# Android & Introduction à exerciser Magic Door 
+# Android & Introduction à Magic Door 
 - [Install & Create an Android Unity Application](https://github.com/EloiStree/HelloUnity/issues/39)
 - [Debug Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/40)
 - [Publish Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/41)
