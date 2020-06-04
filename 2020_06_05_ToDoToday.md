@@ -1,9 +1,14 @@
 # Android 
-## Sujects 
+## Sujets
 - [Android workshop archive](https://github.com/EloiStree/HelloUnity/issues/42)
 - [Install & Create an Android Unity Application](https://github.com/EloiStree/HelloUnity/issues/39)
 - [Debug Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/40)
 - [Publish Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/41)
+### Archive
+- [Exercice pratique Android](https://github.com/EloiStree/HelloUnity/wiki/M%237009)
+- [360 Sphere for Photo App](https://sketchfab.com/3d-models/360-sphere-b9bbaac234ba4c4f8f29b3a98e4c5744)
+- [Application for Gear VR & Cardboard](https://github.com/EloiStree/HelloVirtualReality/issues/61)
+- [Set Quest Manifest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
 ## Objectifs
 La moiter des participants ont un Android 4.4+ potables.
 - Former des groupes de deux personnes pour créer votre premier application Android sur les téléphones potables.
