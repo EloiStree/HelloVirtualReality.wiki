@@ -30,3 +30,6 @@ La matière n'est pas un problème, vous avez maîtrisé cette semaine.
 - Hésitez pas à aider ceux qui bloquent.
 - Pratiquer et vérifier que vous arrivez à faire des dépendances entre plusieurs packages.
 - Commencer à planifier et à construire un "gray-box"  de votre pièce. N'oublier pas que Jimmy Screamer sera présent dans l'exercice de la semaine prochaine. Pensez à l'optimisation.
+
+# Reminder 
+- NDA
