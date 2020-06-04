@@ -9,7 +9,6 @@
 - [360 Sphere for Photo App](https://sketchfab.com/3d-models/360-sphere-b9bbaac234ba4c4f8f29b3a98e4c5744)
 - [Applications for Gear VR & Cardboard](https://github.com/EloiStree/HelloVirtualReality/issues/61)
   - [C'est quoi un cardboard ?](https://github.com/EloiStree/HelloVirtualReality/wiki/M%238003) ([Slides](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing))
-
 - [Set Quest Manifest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
 - [Use ADB Commands](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/AdbCommands)
 ## Objectifs
