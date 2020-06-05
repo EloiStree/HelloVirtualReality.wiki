@@ -61,6 +61,9 @@ L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène 
 
 
 ## Vu en plus du cours après 16H
-- Ready to be invested https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing
-- 4 words/ 30 seconds pitch https://docs.google.com/document/d/1IhKljGevjUN4B7s9QRYAnJCK37e-7Pz1uUCsWRsiCwA/edit?usp=sharing
-- Note MIC Boostcamp https://github.com/EloiStree/2017_09_19_Boostcamp
+- [Ready to be invested](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
+- [4 words/ 30 seconds pitch](https://docs.google.com/document/d/1IhKljGevjUN4B7s9QRYAnJCK37e-7Pz1uUCsWRsiCwA/edit?usp=sharing)
+- [Note MIC Boostcamp](https://github.com/EloiStree/2017_09_19_Boostcamp)
+  - [Udemy](https://discordapp.com/channels/@me/718491717220958238/718491719733084291)
+  - [Playlist youtube](https://www.youtube.com/playlist?list=PLZ74VVwzZyThwW4SlY6OjNT3OJe34Pl4k)
+- [Pocket Coatch](https://docs.google.com/document/d/1gMhbHM3F2lum6YyfmvBCjF1Uz9sWrRS42oAdWNqlO9I/edit?usp=sharing)
