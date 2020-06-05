@@ -57,3 +57,9 @@ L'objectif de l'atelier est de vous faire pratiquer l'optimimsation d'un scène 
 - KISS
 - Design space analytics ingame debug
 [![Youtube Video](http://img.youtube.com/vi/qC3UC1z_lOs/maxresdefault.jpg)](https://youtu.be/qC3UC1z_lOs)
+
+
+
+## Vu en plus du cours après 16H
+- Ready to be invested https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing
+- 4 words/ 30 seconds pitch https://docs.google.com/document/d/1IhKljGevjUN4B7s9QRYAnJCK37e-7Pz1uUCsWRsiCwA/edit?usp=sharing
