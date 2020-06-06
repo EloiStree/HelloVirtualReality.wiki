@@ -17,6 +17,7 @@
   - [Google Sheet: List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 - [04: Day 3](2020_06_04_ToDoToday)
 - [05: Day 4](2020_06_05_ToDoToday)
+- [Workshop](2020_06_08_ToDoToday)
 
 ### Code
 - [15: Day 1](2020_06_15_ToDoToday)
