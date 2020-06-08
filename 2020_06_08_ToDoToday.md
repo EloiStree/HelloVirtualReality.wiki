@@ -24,6 +24,8 @@ https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue
 - En fin de semaines, la video final et une APK de démonstration pour Android sera compilé.
 - Les résultats finaux seront envoyé au groupe et à Technocité.
 - Considéré que les pièces que vous créez son modélisées pour tourner sur Quest.
+[![Youtube Video](http://img.youtube.com/vi/ArzwgYzkZx8/maxresdefault.jpg)](https://youtu.be/ArzwgYzkZx8?t=143)
+
 
 ## Workflow
 - Créé principalement votre pièce utilisant Blender
