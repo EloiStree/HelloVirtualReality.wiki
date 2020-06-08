@@ -25,7 +25,14 @@ https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue
 - Les résultats finaux seront envoyé au groupe et à Technocité.
 - Considéré que les pièces que vous créez son modélisées pour tourner sur Quest.
 
-
+## Workflow
+- Créé principalement votre pièce utilisant Blender
+- Adapté la pièce à Unity dans un project dit "de quarantaine"
+- Add . > commit -m "..." > pull > push |  sur votre project git
+  - Votre asset blender doit faire <25Mo si vous voulez le sauver dans git/unity.
+- Si vous désirez tester votre asset
+  - Vous pouvez cloner ce projet sur votre ordinateur, The Magic Doors : https://github.com/EloiStree/2020_05_28_TheMagicDoors
+  - Ou importer dans votre manifest l'outil suivant "Accelero & Stereo Viewer"
 
 ## Voir votre scène sur Android:
 [![Accelero / Viewer](https://user-images.githubusercontent.com/20149493/84037567-0f4fbe80-a99f-11ea-905c-5482a006eb1a.jpg)](https://github.com/EloiStree/UnityToolbox/issues/2)  
