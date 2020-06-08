@@ -1,6 +1,6 @@
 # Reminder
 ## Tools
-
+- FAQ / QA du group: https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA 
 - Tester vos FPS
  - https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS
 - Voir votre scène sur Android:
