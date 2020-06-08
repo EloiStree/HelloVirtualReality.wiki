@@ -33,7 +33,8 @@ https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue
 - Add . > commit -m "..." > pull > push |  sur votre project git
   - Votre asset blender doit faire <25Mo si vous voulez le sauver dans git/unity.
 - Si vous désirez tester votre asset
-  - Vous pouvez cloner ce projet sur votre ordinateur, The Magic Doors : https://github.com/EloiStree/2020_05_28_TheMagicDoors
+  - Vous pouvez cloner ce projet sur votre ordinateur, The Magic Doors :
+    - git clone  [https://github.com/EloiStree/2020_05_28_TheMagicDoors.git](https://github.com/EloiStree/2020_05_28_TheMagicDoors)
   - Ou importer dans votre manifest l'outil suivant "Accelero & Stereo Viewer"
 
 ## Voir votre scène sur Android:
