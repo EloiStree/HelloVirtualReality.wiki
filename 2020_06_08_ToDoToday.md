@@ -26,9 +26,6 @@ https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue
 - Considéré que les pièces que vous créez son modélisées pour tourner sur Quest.
 
 
-## Tools
-- FAQ / QA du group: 
-
 
 ## Voir votre scène sur Android:
 [![Accelero / Viewer](https://user-images.githubusercontent.com/20149493/84037567-0f4fbe80-a99f-11ea-905c-5482a006eb1a.jpg)](https://github.com/EloiStree/UnityToolbox/issues/2)  
