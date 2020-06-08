@@ -1,8 +1,34 @@
-# Reminder
+# The Magic Doors project
+Salut à tous, bienvenu dans cette atelier de "group".   
+
+### FAQ
+Durant cette semaine si vous avez la moindre question, enregistré là ici:  
+https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue   
+
+**Pourquoi?** Car en fin de journée, ça nous permettra de faire une récapitulation dans FAQ.
+
+### Objectifs
+#### Junior
+- Avoir une room prêt en aplat de couleur avec un Jimmy screamer à 50 FPS.
+- Voir Maude pour les consignes artistiques
+- La room doit être hébergé sur votre Git tout les jours à 16H maximum. (Voir MVP)
+- Rappel d'optimisation la pièce est entre  0<x<25.000< 50.000 triangles et entre 0<x<50<100 drawcalls
+- Le project principale charge un Prefab de votre pièce sous le format du package de [Magic Door Pattern (Room 3x3x3 et Door 2x1)](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git) 
+
+#### Expert
+- La pièce doit être optimisée avec un Jimmy Screamer à 55-60 FPS
+- Vous devez avoir une dependence vers un autre package "Objects de la pièce" ou "Object VR Design" (voir cours) 
+
+### Check points
+- Tout le jour à 18H, je fais tourné un enregistrement de l'état des pièces à partir de votre Git.
+- En fin de semaines, la video final et une APK de démonstration pour Android sera compilé.
+- Les résultats finaux seront envoyé au groupe et à Technocité.
+- Considéré que les pièces que vous créez son modélisées pour tourner sur Quest.
+
+
 ## Tools
-- FAQ / QA du group: https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA 
-- Tester vos FPS
- - https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS
+- FAQ / QA du group: 
+
 
 ## Voir votre scène sur Android:
 [![Accelero / Viewer](https://user-images.githubusercontent.com/20149493/84037567-0f4fbe80-a99f-11ea-905c-5482a006eb1a.jpg)](https://github.com/EloiStree/UnityToolbox/issues/2)  
