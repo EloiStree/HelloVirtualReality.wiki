@@ -34,3 +34,13 @@ If you want to try the package facilitator I showed last time.
 "be.eloistree.quickgitutility": "https://github.com/EloiStree/2019_07_21_QuickGitUtility.git",
 "be.eloistree.unitypackagefacilitator": "https://github.com/EloiStree/2019_07_21_UnityPackageFacilitator.git",
 ```
+
+
+
+If you want to create your own Magic Door project
+```
+    "be.eloistree.isinview": "https://gitlab.com/EloiStree/2020_05_28_IsInView.git",
+    "be.eloistree.jimmyscreamfps": "https://gitlab.com/EloiStree/2020_05_28_JimmyScreamFPS.git",
+    "be.eloistree.magicdoorscore": "https://gitlab.com/eloistree/2020_05_28_MagicDoorsCore.git",
+    "be.eloistree.magicdoorsroompattern": "https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git",
+```
