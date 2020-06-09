@@ -4,6 +4,7 @@
   - "Any intelligent fool can make things bigger, more complex... But It take a touch of genius and a lot of courage to move in the opposite direction."
   - If you need to debug it, destroy it and restart with the lesson learned. Do it until it feel right.
   - Good code take time... days, weeks, months.
+- Raphael Villages anecdote des un croquis par jour: "Être discipliné". 
 
 
 --------------------------------
