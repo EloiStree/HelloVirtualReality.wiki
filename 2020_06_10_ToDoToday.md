@@ -10,6 +10,12 @@ Comme vous pourrez le constater dans la démo d'aujourd'hui, ajouter un lumière
 
 Vous verrez cette matière avec Maude demain.
 
+Utilisé dans la démo d'aujourd'hui, Manifest.json:
+```
+    "be.eloistree.magicdoorsroompattern": "https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git",
+    "be.eloistree.quickgitutility": "https://github.com/EloiStree/2019_07_21_QuickGitUtility.git",
+    "be.eloistree.unitypackagefacilitator": "https://github.com/EloiStree/2019_07_21_UnityPackageFacilitator.git",
+```
 
 ## Objectif
 ### Junior 
