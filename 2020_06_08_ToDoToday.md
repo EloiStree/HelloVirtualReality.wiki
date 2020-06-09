@@ -5,14 +5,16 @@ Salut à tous, bienvenu dans cette atelier de "group".
 Durant cette semaine si vous avez la moindre question, enregistré là ici:  
 https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue   
 
-**Pourquoi?** Car en fin de journée, ça nous permettra de faire une récapitulation dans FAQ.
+**Pourquoi?** En fin de journée, ça nous permettra de faire une récapitulation des FAQ.
+
+![GraphREf](https://cdn.discordapp.com/attachments/684412604440903695/718447545663094794/KessesseLeFlatColoringAgain.png)
 
 ### Objectifs
 #### Junior
 - Avoir une room prêt en aplat de couleur avec un Jimmy screamer à 50 FPS.
 - Voir Maude pour les consignes artistiques
 - La room doit être hébergé sur votre Git tout les jours à 16H maximum. (Voir MVP)
-- Rappel d'optimisation la pièce est entre  0<x<25.000< 50.000 triangles et entre 0<x<50<100 drawcalls
+- Rappel d'optimisation la pièce est entre  0 < x < 25.000 < 50.000 triangles et entre 0 < x < 50 < 100 drawcalls
 - Le project principale charge un Prefab de votre pièce sous le format du package de [Magic Door Pattern (Room 3x3x3 et Door 2x1)](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git) 
 
 #### Expert
