@@ -3,7 +3,7 @@ Salut à tous, bienvenu dans cette atelier de "group".
 
 ### FAQ
 Durant cette semaine si vous avez la moindre question, enregistré là ici:  
-https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issue   
+https://github.com/EloiStree/2020_08_06_WorkshopTechnociteQA/issues
 
 **Pourquoi?** En fin de journée, ça nous permettra de faire une récapitulation des FAQ.
 
