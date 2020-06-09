@@ -1,3 +1,11 @@
+# Rappel Réflexion
+- "What is Clean Code"
+  - You can feel clean code when your have the impression of someone how wrote the code care about it
+  - "Any intelligent fool can make things bigger, more complex... But It take a touch of genius and a lot of courage to move in the opposite direction."
+  - "To make three steps forward, you need to step back."
+
+--------------------------------
+
 # The Magic Doors project
 Salut à tous, bienvenu dans cette atelier de "group".   
 
