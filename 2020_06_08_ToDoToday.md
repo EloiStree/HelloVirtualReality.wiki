@@ -1,5 +1,5 @@
 
-- [Day 1: Download](https://we.tl/t-ScIfp8AiuI)
+- Day 1, Download: [video and demos](https://we.tl/t-ScIfp8AiuI) [Win exe](https://we.tl/t-34UqLOWxY7)
 ----------
 
 # The Magic Doors project
