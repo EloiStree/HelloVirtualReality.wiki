@@ -34,3 +34,13 @@ Utilisé dans la démo d'aujourd'hui, Manifest.json:
 - Répondre à un maximum de questions des participants experts
 - S'assurer que tout le monde à une pièce utilisable dès que possible.
 - S'assurer que les débutants avec Unity aie les bases d'un pièce et d'une compréhension du workflow.
+
+------------------------------------------------------
+------------------------------------------------------
+# Rappel Réflexion
+- "What is Clean Code"
+  - You can feel clean code when your have the impression of someone how wrote the code care about it
+  - "Any intelligent fool can make things bigger, more complex... But It take a touch of genius and a lot of courage to move in the opposite direction."
+  - If you need to debug it, destroy it and restart with the lesson learned. Do it until it feel right.
+  - Good code take time... days, weeks, months.
+- Raphael Villages anecdote des un croquis par jour: "Être discipliné". 
