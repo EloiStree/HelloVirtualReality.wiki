@@ -1,6 +1,8 @@
 
 Info & Download:   
-https://eloistree.itch.io/magicdooratelierdegroupetechnocite  
+- https://eloistree.itch.io/magicdooratelierdegroupetechnocite  
+State of project:
+- https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing
 
 
 - Day 1, Download: [video and demos](https://we.tl/t-ScIfp8AiuI) - [Win exe](https://we.tl/t-34UqLOWxY7)
