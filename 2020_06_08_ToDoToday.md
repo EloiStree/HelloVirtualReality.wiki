@@ -11,7 +11,11 @@ Store
 - Youtube video: 
   - Stereo (WIP) ...  
   - Classic (WIP) ...  
-
+Pour le shader de Maude (baking light)
+```
+"be.eloistree.magicdoorsroompattern":"0.0.1"  
+```
+For Corentin & Seb
 ```
 "be.eloistree.lookingeyesforvr":"0.0.1",  
 "be.eloistree.magicdoorsroompattern":"0.0.1"  
