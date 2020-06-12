@@ -12,8 +12,10 @@ Store
   - Stereo (WIP) ...  
   - Classic (WIP) ...  
 
-- Day 1, Download: [video and demos](https://we.tl/t-ScIfp8AiuI) - [Win exe](https://we.tl/t-34UqLOWxY7)
-
+```
+"be.eloistree.lookingeyesforvr":"0.0.1",  
+"be.eloistree.magicdoorsroompattern":"0.0.1"  
+```
 
 ----------
 
