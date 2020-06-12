@@ -12,7 +12,7 @@ Store
   - Stereo (WIP) ...  
   - Classic (WIP) ...  
 
-Pour le shader de Maude(Shared/WebRef/Maude/**shd_unlit_lightmapped**:
+Pour le shader de Maude, Shared/WebRef/Maude/**shd_unlit_lightmapped**:
 ```
 "be.eloistree.magicdoorsroompattern":"0.0.1"  
 ```
