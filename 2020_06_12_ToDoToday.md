@@ -12,9 +12,9 @@ Un seul objectif ! La DEATH LINE !
 16H: Si dans le build du play store, vous constater une aberration vous avez jusqu'à 18H pour la corriger.
 - 18H : Compilation final et verrous des projects.
 
-La page public sera ici:   
-https://eloistree.itch.io/magicdooratelierdegroupetechnocite
-(le lien est en public non listé pour le moment)
+La page public sera ici:     
+https://eloistree.itch.io/magicdooratelierdegroupetechnocite   
+(le lien est en public non listé pour le moment)   
 
 J'y compile la dernier version tout les 1-2 heures pour que vous puissiez tester vos pièces sur Windows.   
 
