@@ -22,6 +22,16 @@ For Corentin & Seb
 "be.eloistree.magicdoorsroompattern":"0.0.1"  
 ```
 
+## Step by step Blender Bake to Unity 
+- Exporter vos texture dans Unity (Highlight et albedo)
+- Exporter votre mesh (car vous avez surement changer les UV depuis la dernier version)
+- Ajouter à votre manifest si pas déjà fait `"be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git"`
+- Ajouter à votre package.json `... "dependencies":{  "be.eloistree.magicdoorsroompattern":"0.0.1"},  ...`
+- Créé un nouveau material et selectionner le shader de Maude: shd_unlit_lightmapped
+- Setter le material avec vos deux textures dans les shader de Maude
+- Place le material sur votre object
+- Si c'est bon, créé un prefab et fait la manipulation habituel des autres jours.
+  - Si problems, pinguer Eloi ou Maude
 ----------
 
 # The Magic Doors project
