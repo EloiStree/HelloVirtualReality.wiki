@@ -11,7 +11,8 @@ Store
 - Youtube video: 
   - Stereo (WIP) ...  
   - Classic (WIP) ...  
-Pour le shader de Maude (baking light)
+
+Pour le shader de Maude(Shared/WebRef/Maude/**shd_unlit_lightmapped**:
 ```
 "be.eloistree.magicdoorsroompattern":"0.0.1"  
 ```
