@@ -5,7 +5,7 @@
 - Create a package with cool code in it that can be used in VR without native code 
   - KISS: Keep it simple **stupide**
   - MVP: Minimum Viable Product "Not great, not terrible"
-  - Must be useful to the Magic Doors Project des artistes
+  - Must be useful to the Magic Doors Project of the artists
 - Create a package to demonstrate how to use your code
   - By using dependencies:
      - to your cool code
