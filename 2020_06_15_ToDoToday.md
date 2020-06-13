@@ -1,4 +1,4 @@
-##To do today
+## To do today
 
 Voir [le cours des artistes pour les bases](https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_02_ToDoToday)   
 Voir [Package manager](https://eloistree.page.link/hellopackage)
