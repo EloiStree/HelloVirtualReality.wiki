@@ -10,6 +10,9 @@
   - By using dependencies:
      - to your cool code
      - to [Room Package Pattern](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git)
+  - Only use assets you have 100% copyright on it... So mainly cube and sphere 😜.
+
+
 ## Expert
 - Make a dependency to 
   - several of your Unity Package
