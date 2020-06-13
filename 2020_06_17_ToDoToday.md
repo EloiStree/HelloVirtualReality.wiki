@@ -1,6 +1,6 @@
 # Hello Android & Play Store(s)
 Dans le passé, faire une application Android demandait une demi-journée à configuré votre ordinateur.
-Avec Unity Hub et Unity 2019, c'est histoire de deux-trois boutons. 
+Avec Unity Hub et Unity 2019, c'est l'histoire de deux-trois boutons. 
 
 Comme le Magic Leap, l'Oculus Quest, les casques de réalités virtuelles chinois et beaucoup d'autres tournent sur des dérivés d'Android. Pratiquons la base.
 - Créé un simple application android utilisant l'accéléromètre et/ou le gyroscope.
