@@ -40,7 +40,7 @@ You will have to **fork** the magic door project I did with the artists on GitHu
     - Make google search on a topic needed for the publication of the project
     - ... 
 
-## Have in mind that you have three simulated clients
+## You have three simulated clients
 ### Technocité
 - You are design a game in the condition of a workshop of Technocité formation. So they can use it or show it in various place and condition.
   - Be pro 
@@ -50,7 +50,7 @@ You will have to **fork** the magic door project I did with the artists on GitHu
 ### Yourself
 This project is a group portfolio.  
 - You have 12 rooms from the artist team;  
-- You have 12 VR Design code with demo of your coder team;  
+- You have 12 VR Design code / room with demo of your coder team;  
 So do your best to put everybody in good light.  
 
 ### The Side Quest community
