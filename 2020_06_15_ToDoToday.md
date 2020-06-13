@@ -22,7 +22,10 @@ Voir [Package manager](https://eloistree.page.link/hellopackage)
 - Be able to share the package to colleague
   - Add a git to the manifest.jon
   - Remove the locker of manifest.json
-
+- Git Client
+  - Learn to do command lines on Window
+  - Install one client and learn to use it: 
+    - SourceTree, GitHub App, Tortoise...
 ## Expert
 - Do the junior minimum
 - Do a dependence  between two of your package
