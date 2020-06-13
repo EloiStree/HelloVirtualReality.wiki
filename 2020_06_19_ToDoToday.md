@@ -1,1 +1,70 @@
-# VR Design & Side Quest Push
+# Teamwork  & Side Quest Push
+Ok, let's try something fun, let's try rush group... **Production** 😈  
+Because fuck, we are developers on not ?!  
+
+Tonight... your game is on Side Quest validation queue.
+
+We need:
+- a project leader: 
+  - [x] you can communicate 
+  - [x]  people don't hate your
+  - [x]  you understand the therm "deathline"
+  - **Interdiction** to code today for you 
+  - If it fail that your fault... So rip and tear motherf**r !
+  <img src="https://cdn140.picsart.com/236474584080202.gif?to=crop&r=256" alt="saw" width ="64" height ="64" />
+- two-three integrators: 
+  - [x]  you can communicate a bit, 
+  - [x]  understand git, 
+  - [x]  understand what happening
+- some last minutes code rusher/pusher
+  - The rest of the group 😅
+
+## What I am experimenting with you ?
+- Stress of production in team on small project.
+- A project leader is always needed
+- Never be more that 2 people on a git without communication 
+- Instability vs production vs client request vs time
+
+### What is the plan ?
+You will have to **fork** the magic door project I did with the artists on GitHub and integrate all your code of yesterday in the project by using the package manager vs your new fork git project.
+
+- The project leader has **boss** authority on decision 
+  - Reminder, he can't code and must over-watch the project to be publish at the end of the day on SideQuest 
+- I only authorized the forked git project to be managed by the **integrators**. 
+- The integrator can't modify the package of the colleague with team viewer but can request modification by asking or by requesting the leader to push the colleague task to be in time.
+- Participants that are not integrator or leader are for today employ of the leader (boss).
+  - Meaning that for the good the project you can be ask other tasks that coding:
+    - Create icon for the game;
+    - Create texte for Side Quest;
+    - Prepare assets or packages for the integrators;
+    - Make google search on a topic needed for the publication of the project
+    - ... 
+
+## Have in mind that you have three simulated clients
+### Technocité
+- You are design a game in the condition of a workshop of Technocité formation. So they can use it or show it in various place and condition.
+  - Be pro 
+  - Avoid Not Save For  Work
+  - 100% Copyright on your asset and not asset bought on the store
+
+### Yourself
+This project is a group portfolio.  
+- You have 12 rooms from the artist team;  
+- You have 12 VR Design code with demo of your coder team;  
+So do your best to put everybody in good light.  
+
+### The Side Quest community
+You don't risk a lot by publishing shit on the Side Quest store because that an alternative store where everybody is aware that this a developer website. But the aim of this workshop is to learn how to publish VR Game later on your life for official store. 
+- Take in minded that your game is a alpha production played by human at the end
+- When your game is on production you don't touch it anymore
+- Your game is validated by SideQuest owner before publication so you have to push only one version
+
+## Reminder
+**Do your best, the community of SideQuest are very cool and love virtual reality creators**   
+
+May the code be with you.    
+
+And listen to your project leader 🎯!  
+He will need all your support 🏆.   
+
+
