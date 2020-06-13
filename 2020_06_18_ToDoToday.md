@@ -19,7 +19,7 @@
   - Make a demo targeting a branch or a commit of your package
   - Make some editor code in your package
   - Use your colleague package 🚨 !!!
-  - Asset store code
+  - Use Asset store code
 - Make ready to use package 
 - Make ready to use package without documentation
   - Best comment are not comment
