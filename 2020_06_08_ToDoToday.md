@@ -5,13 +5,6 @@ Info & Download:
 State of project:  
 - https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing
 
-Store
-- Sidequest link:(WIP) https://sidequestvr.com/my-app/1186
-- Play Store: (WIP) ...  
-- Youtube video: 
-  - Stereo (WIP) ...  
-  - Classic (WIP) ...  
-
 Pour le shader de Maude, Shared/WebRef/Maude/**shd_unlit_lightmapped**:
 ```
 "be.eloistree.magicdoorsroompattern":"0.0.1"  
