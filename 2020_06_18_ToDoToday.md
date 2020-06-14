@@ -34,6 +34,8 @@ See the objectives for details.
 Good luck, may the code be with you.
 
 
+See [artist to do today](https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_04_ToDoToday)
+
 # Objective
 ## Junior
 - Create a package with cool code in it that can be used in VR without native code 
