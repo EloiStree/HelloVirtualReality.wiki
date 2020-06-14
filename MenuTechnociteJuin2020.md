@@ -1,4 +1,3 @@
-# To Do Today
 Les cours sont divisés en "To Do Today".
 Chaque jour ce lien change avec les nouvelles consignes et documentations du jour:  
 http://eloistree.page.link/todotoday
