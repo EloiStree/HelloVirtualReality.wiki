@@ -1,6 +1,40 @@
  # VR Design
+The objective of today is to learn how to create VR content without owning a helmet.
+ 
+Because of the Corona?       
+No, just because:   
+- it is boring to wear a helmet all the day
+- use helmet through day can hurt your face
+- the compilation time take 2-4 minutes for Quest & 10-20 minutes for Hololens...
+- test on VR means:
+  - hit all your desktop with your hands
+  - lose 30-60 seconds to each run by fixing the headset on your head
+  - lose one of your extended screen for the headset and usb ports
+  - make weird movement in the public workspace that your colleague will record
+  - distract all the team when you just want to test your code every 3 minutes
+  - ... 
+- if your asset work in non-virtual reality environment demo you are 90% ready to make it works in VR
+- because use vr headset > use helmet > use the native code > link your code to native > be stuck with it + be heavily annoy by update + no be able to share it without the native code and it exact version. 
 
-# Objectif
+But we agree the Corona help us here on this aspect of not having the headset...
+
+## Let's go 
+So let's practice a code, package and indirect VR.
+
+In the workshop of today, I will ask to each of you to choose a subject in the following link:
+[List of proposition of code to code that don't require VR headset](https://github.com/EloiStree/HelloVirtualReality/issues/62)
+
+They are topic relevant to virtual reality that can be code without headset around.
+
+Consider to choose a code that fit in the Magic Doors project to merge it to the project.
+
+Keep it simple and choose a task fitting your C# skill because at the end of the day it must be done and available for the Friday merge exercise. 
+
+See the objectives for details.
+Good luck, may the code be with you.
+
+
+# Objective
 ## Junior
 - Create a package with cool code in it that can be used in VR without native code 
   - KISS: Keep it simple **stupide**
