@@ -7,6 +7,8 @@ Comme le Magic Leap, l'Oculus Quest, les casques de réalités virtuelles chinoi
 - Créé une application qui écoute le touché de l'utilisateur.
 - Utiliser le profiler en WiFi pour debugger les performances.
 
+See [artist to do today](https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_05_ToDoToday)
+
 
 # Hello Oculus API & Toolboxes
 Comme vous n'avez pas de casque, cette partie du cours sera juste un survole.
