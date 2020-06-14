@@ -27,6 +27,8 @@
 - [17: Day 2](2020_06_17_ToDoToday)
 - [18: Day 3](2020_06_18_ToDoToday)
 - [19: Day 4](2020_06_19_ToDoToday)
+- [Request 2 artist](https://github.com/EloiStree/HelloVirtualReality/issues/65)
+- [Proposition 2 Developer](https://github.com/EloiStree/HelloVirtualReality/issues/64)
 ## Summer Break
 - [Summer break](https://github.com/EloiStree/HelloVirtualReality/issues/49)
 - [Code and Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
