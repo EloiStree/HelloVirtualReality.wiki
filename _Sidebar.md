@@ -15,7 +15,6 @@
   - [Hello Package Manager](https://eloistree.page.link/hellopackage)
 - [03: Day 2](2020_06_03_ToDoToday)
   - [Magic Doors project](ProjectMagicDoors) 
-  - [Google Sheet: List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 - [04: Day 3](2020_06_04_ToDoToday)
 - [05: Day 4](2020_06_05_ToDoToday)
 - [Workshop](2020_06_08_ToDoToday)
@@ -23,6 +22,7 @@
   - [Day 4](2020_06_12_ToDoToday)
 
 ### Code
+- [Google Sheet: List >](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 - [15: Day 1](2020_06_15_ToDoToday)
 - [17: Day 2](2020_06_17_ToDoToday)
 - [18: Day 3](2020_06_18_ToDoToday)
