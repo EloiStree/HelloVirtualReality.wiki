@@ -3,6 +3,11 @@
 Voir [le cours des artistes pour les bases](https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_02_ToDoToday)   
 Voir [Package manager](https://eloistree.page.link/hellopackage)
 
+## Some links
+- Gizmo: https://gitlab.com/eloistree/2020_06_06_GizmoTools
+- Eye sim: https://gitlab.com/eloistree/2020_06_10_LookingEyesForVR.git
+
+
 # Objectif 
 ## Junior
 - Understand Git, be able to:
