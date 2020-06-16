@@ -14,14 +14,14 @@ Package:
 - [Jimmy screamer](https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS)
 - [Android Stereo Diplayer](https://gitlab.com/eloistree/2020_06_08_ReadyToUseAndroidAssetDisplayer)
   - [Stereo Viewer](https://gitlab.com/eloistree/2020_06_06_StereoViewer)
-  - [Android Turn Around (Accelerometer)](https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero)
+  - [Android Turn Around (Accelerometer)](https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero)  
+
 Copy-past in manifest:
 ```
 "be.eloistree.readytouseandroidassetdisplayer":"https://gitlab.com/eloistree/2020_06_08_ReadyToUseAndroidAssetDisplayer.git",  
 "be.eloistree.androidturnaroundaccelero":"https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero.git",
 "be.eloistree.stereoviewer":"https://gitlab.com/eloistree/2020_06_06_StereoViewer.git",
 ```
-
 
 ### Topic
 - [Android workshop archive](https://github.com/EloiStree/HelloUnity/issues/42)
@@ -38,6 +38,17 @@ Copy-past in manifest:
 - [Use ADB Commands](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/AdbCommands)
 
 
+## Atelier
+![Jeu du labyrinthe](https://toutpourlejeu.com/10673-medium_default/jeu-labyrinthe-en-bois-22-x-21-x-55-cm-a-billes.jpg)
+### Junior
+Créé une scène à partir du code exemple suivant
+`"be.eloistree.androidturnaroundaccelero":"https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero.git",`
+qui incline un plateau possédant des billes
+### Expert
+Fait apparaître des billes à l'aide de vos doigts qui on des couleurs différents en fonction de l'index de doigt dans l'exercice junior (Voir [Viewport To World](https://docs.unity3d.com/ScriptReference/Camera.ViewportToWorldPoint.html) )
+
+
+----------------------------------
 
 # Short introduction to Hello Oculus API & Toolboxes
 Comme vous n'avez pas de casque, cette partie du cours sera juste un survole.
@@ -48,6 +59,8 @@ Mais il est important de vous montrez à quoi ressemble la structure d'un projec
 - VRTK
 - MRTK
 - Assets store
+
+-------------------------------
 
 # Start of Day 3: Package manager for prog
 [![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide)  
