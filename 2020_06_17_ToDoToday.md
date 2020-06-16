@@ -63,4 +63,12 @@ Mais il est important de vous montrez à quoi ressemble la structure d'un projec
 -------------------------------
 
 # Start of Day 3: Package manager for prog
+Aujourd'hui on commence le projet de demain par un choix des codes à implémenter et d'un discussion sur le sujet des assets sympatiques à ajouter au projet (vs complexité/risk).
+
+Je vais vous présenter des idées que l'ont pourrait coder dans le project (Voir [VR non VR](https://github.com/EloiStree/HelloVirtualReality/issues/62) et [Proposition d’artiste](https://github.com/EloiStree/HelloVirtualReality/issues/64)).
+
+Le but est de finir la journée en sachant ce que tout le monde doit coder demain. 
+Voir Axel, Matteo et Médéric pour les droits de veto et répartition de tâches.
+
+## Tutorial étape par étape de l'exercice de demain
 [![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide)  
