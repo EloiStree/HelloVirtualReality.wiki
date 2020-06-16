@@ -4,13 +4,14 @@ Avec Unity Hub et Unity 2019, c'est l'histoire de deux-trois boutons.
 
 Comme le Magic Leap, l'Oculus Quest, les casques de réalités virtuelles chinois et beaucoup d'autres tournent sur des dérivés d'Android. Pratiquons la base.
 - Créé un simple application android utilisant l'accéléromètre et/ou le gyroscope.
-  - Voir [Accelerometer]() - [Gyroscope]() 
+  - Voir [Accelerometer](https://docs.unity3d.com/ScriptReference/Input-acceleration.html) - [Gyroscope](https://docs.unity3d.com/ScriptReference/Input-gyro.html) - [Compass](https://docs.unity3d.com/ScriptReference/Input-compass.html)
 - Créé une application qui écoute le touché de l'utilisateur.
-  - Voir [MouseDown]() - [Touch]()
+  - Voir [MouseButton](https://docs.unity3d.com/ScriptReference/Input.GetMouseButton.html) - [Touch](https://docs.unity3d.com/ScriptReference/Input-touches.html)
 - Utiliser le profiler en WiFi pour debugger les performances.
+  - Voir [Profiler for Optimisation](https://github.com/EloiStree/HelloVirtualReality/issues/52#issuecomment-637026902)
 
 Package:  
-- Jimmy screamer:
+- [Jimmy screamer](https://gitlab.com/eloistree/2020_05_28_JimmyScreamFPS)
 - [Android Stereo Diplayer](https://gitlab.com/eloistree/2020_06_08_ReadyToUseAndroidAssetDisplayer)
   - [Stereo Viewer](https://gitlab.com/eloistree/2020_06_06_StereoViewer)
   - [Android Turn Around (Accelerometer)](https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero)
