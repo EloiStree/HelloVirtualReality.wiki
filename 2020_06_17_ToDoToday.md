@@ -4,10 +4,38 @@ Avec Unity Hub et Unity 2019, c'est l'histoire de deux-trois boutons.
 
 Comme le Magic Leap, l'Oculus Quest, les casques de réalités virtuelles chinois et beaucoup d'autres tournent sur des dérivés d'Android. Pratiquons la base.
 - Créé un simple application android utilisant l'accéléromètre et/ou le gyroscope.
+  - Voir [Accelerometer]() - [Gyroscope]() 
 - Créé une application qui écoute le touché de l'utilisateur.
+  - Voir [MouseDown]() - [Touch]()
 - Utiliser le profiler en WiFi pour debugger les performances.
 
-See [artist to do today](https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_05_ToDoToday)
+Package:  
+- Jimmy screamer:
+- [Android Stereo Diplayer](https://gitlab.com/eloistree/2020_06_08_ReadyToUseAndroidAssetDisplayer)
+  - [Stereo Viewer](https://gitlab.com/eloistree/2020_06_06_StereoViewer)
+  - [Android Turn Around (Accelerometer)](https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero)
+Copy-past in manifest:
+```
+"be.eloistree.readytouseandroidassetdisplayer":"https://gitlab.com/eloistree/2020_06_08_ReadyToUseAndroidAssetDisplayer.git",  
+"be.eloistree.androidturnaroundaccelero":"https://gitlab.com/eloistree/2020_06_05_AndroidTurnAroundAccelero.git",
+"be.eloistree.stereoviewer":"https://gitlab.com/eloistree/2020_06_06_StereoViewer.git",
+```
+
+
+### Topic
+- [Android workshop archive](https://github.com/EloiStree/HelloUnity/issues/42)
+- [Unlock Phone as Developer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/377)
+- [Install & Create an Android Unity Application](https://github.com/EloiStree/HelloUnity/issues/39)
+- [Debug Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/40)
+- [Publish Android Application with Unity](https://github.com/EloiStree/HelloUnity/issues/41)
+### Archive
+- [Exercice pratique Android](https://github.com/EloiStree/HelloUnity/wiki/M%237009)
+- [360 Sphere for Photo App](https://sketchfab.com/3d-models/360-sphere-b9bbaac234ba4c4f8f29b3a98e4c5744)
+- [Applications for Gear VR & Cardboard](https://github.com/EloiStree/HelloVirtualReality/issues/61)
+  - [C'est quoi un cardboard ?](https://github.com/EloiStree/HelloVirtualReality/wiki/M%238003) ([Slides](https://docs.google.com/presentation/d/1SfjUvsefmJ9_Nxdqqun5wrcrfgWbGUAOqiBgjBWA5v8/edit?usp=sharing))
+- [Set Quest Manifest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
+- [Use ADB Commands](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/AdbCommands)
+
 
 
 # Short introduction to Hello Oculus API & Toolboxes
