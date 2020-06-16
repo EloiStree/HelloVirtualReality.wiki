@@ -20,5 +20,5 @@ Mais il est important de vous montrez à quoi ressemble la structure d'un projec
 - MRTK
 - Assets store
 
-## Start of Day 3: Package manager for prog
+# Start of Day 3: Package manager for prog
 [![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide)  
