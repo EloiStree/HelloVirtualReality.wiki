@@ -65,4 +65,10 @@ See [artist to do today](https://github.com/EloiStree/HelloVirtualReality/wiki/2
 
 
 ----------------------
+## VRTK
 [![Youtube Video](http://img.youtube.com/vi/MbXvuMTMEiU/maxresdefault.jpg)](https://youtu.be/MbXvuMTMEiU)
+
+## Sidequest
+https://sidequestvr.com/
+[![Youtube Video](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/maxresdefault.jpg)](https://www.youtube.com/watch?v=cQbmPbkKCPc)
+Find videos avout it: https://www.youtube.com/results?search_query=sidequest+best+of
