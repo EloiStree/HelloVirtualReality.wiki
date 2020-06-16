@@ -70,5 +70,9 @@ Je vais vous présenter des idées que l'ont pourrait coder dans le project (Voi
 Le but est de finir la journée en sachant ce que tout le monde doit coder demain. 
 Voir Axel, Matteo et Médéric pour les droits de veto et répartition de tâches.
 
+Si vous présentez que vous n'arriverez pas à finir votre tâche pour demain 16-18H.  
+N'hésitez pas à utiliser c'est heure supplémentaire pour revoir le package manager ou commencer l'exercice de demain. 
+
+
 ## Tutorial étape par étape de l'exercice de demain
 [![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide)  
