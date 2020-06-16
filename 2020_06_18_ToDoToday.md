@@ -62,3 +62,7 @@ See [artist to do today](https://github.com/EloiStree/HelloVirtualReality/wiki/2
   - Good nomenclature & "good" folder structure.
   - Clean package: Doc, read me, license, demo, prefab
 - Give your package to a colleague without explaining him anything about it and watch.
+
+
+----------------------
+[![Youtube Video](http://img.youtube.com/vi/MbXvuMTMEiU/maxresdefault.jpg)](https://youtu.be/MbXvuMTMEiU)
