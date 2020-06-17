@@ -77,11 +77,17 @@ And listen to your project manager 🎯!
 He will need all your support 🏆.   
 
 --------------------------------------
-
+Draft add
+--------------------------------------
 Thinking while coding yesterday:
 - Room of artist required Maude Shader
 - Don't use default Visual Studio "internal" because it means that Mattéro won't be able to access your code (it means private out of the assembly)
 
 I just shearch for doc about:  
-- Raycast, sphercast, sphereoverlay
+- Raycast, spherecast, Sphere Overlayer
 
+
+Virtual Reality Tags:  
+https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags.git  
+`"be.eloistree.virtualrealitytags":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags.git",`  
+  
