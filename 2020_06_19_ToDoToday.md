@@ -76,4 +76,9 @@ May the code be with you.
 And listen to your project manager 🎯!  
 He will need all your support 🏆.   
 
+--------------------------------------
+
+Thinking while coding yesterday:
+- Room of artist required Maude Shader
+- Don't use default Visual Studio "internal" because it means that Mattéro won't be able to access your code (it means private out of the assembly)
 
