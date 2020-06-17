@@ -61,8 +61,10 @@ Mais il est important de vous montrez à quoi ressemble la structure d'un projec
 - MRTK
 - Assets store
 
+Some links:
 [About VRTK](https://github.com/EloiStree/HelloVirtualReality/issues/3)  
 [About Design](https://github.com/EloiStree/HelloVirtualReality/issues/57)  
+
 -------------------------------
 
 # Start of Day 3: Package manager for prog
