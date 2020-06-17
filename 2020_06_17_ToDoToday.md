@@ -75,4 +75,15 @@ N'hésitez pas à utiliser c'est heure supplémentaire pour revoir le package ma
 
 
 ## Tutorial étape par étape de l'exercice de demain
-[![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide)  
+[![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide) 
+### Rappel
+Le but de l'exercice est:
+- de vous faire créer un code VR utilisable sans avoir de casque d'un un projet commun.
+- de vous faire pratiquer le workflow d'un travail en équipe entre manager, intégrateur et développeurs.
+
+Ce qui veut dire que je demande d'essayer de faire l'exercice de la même manière que dans la vidéo si dessus.
+Si vous n'arrivez pas à faire deux packages avec les dépendances ou de faire une dépendance à "Room Pattern".
+**Le minimum à réussir pour vendredi est de faire un package toolbox compréhensible par les intégrateur et de l'intégré au projet principale.**
+
+Souvenez vous que la deathline est vendredi 14h. 
+_(C'est mieux d'avoir un outil simple, utile et fini sans tout le fonctionnalité "nice to have" qu'un outil complexe incorrectement codé pour une production.)_
