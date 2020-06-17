@@ -53,6 +53,7 @@ Fait apparaître des billes à l'aide de vos doigts qui on des couleurs différe
 # Short introduction to Hello Oculus API & Toolboxes
 Comme vous n'avez pas de casque, cette partie du cours sera juste un survole.
 Mais il est important de vous montrez à quoi ressemble la structure d'un project VR en sa globalité sous Unity.
+
 - Oculus API
 - Steam VR, Vive & WMR
 - Unity XR
@@ -60,6 +61,8 @@ Mais il est important de vous montrez à quoi ressemble la structure d'un projec
 - MRTK
 - Assets store
 
+[About VRTK](https://github.com/EloiStree/HelloVirtualReality/issues/3)  
+[About Design](https://github.com/EloiStree/HelloVirtualReality/issues/57)  
 -------------------------------
 
 # Start of Day 3: Package manager for prog
