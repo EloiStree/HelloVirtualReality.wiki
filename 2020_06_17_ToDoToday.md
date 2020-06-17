@@ -80,6 +80,7 @@ N'hésitez pas à utiliser c'est heure supplémentaire pour revoir le package ma
 Le but de l'exercice est:
 - de vous faire créer un code VR utilisable sans avoir de casque d'un un projet commun.
 - de vous faire pratiquer le workflow d'un travail en équipe entre manager, intégrateur et développeurs.
+- de vous faire vivre une deathline et une production
 
 Ce qui veut dire que je demande d'essayer de faire l'exercice de la même manière que dans la vidéo si dessus.
 Si vous n'arrivez pas à faire deux packages avec les dépendances ou de faire une dépendance à "Room Pattern".
