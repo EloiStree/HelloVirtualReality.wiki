@@ -82,3 +82,6 @@ Thinking while coding yesterday:
 - Room of artist required Maude Shader
 - Don't use default Visual Studio "internal" because it means that Mattéro won't be able to access your code (it means private out of the assembly)
 
+I just shearch for doc about:  
+- Raycast, sphercast, sphereoverlay
+
