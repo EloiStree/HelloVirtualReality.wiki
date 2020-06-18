@@ -1,4 +1,20 @@
- # VR Design
+# To Do Today
+Pour votre project d'aujourd'hui. Si vous êtes experts suivez la video suivante
+[![Youtube Video](http://img.youtube.com/vi/t4G4xLq3kn8/maxresdefault.jpg)](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_AdvanceDevGuide) 
+Si vous êtes junior, travailler dans le package de ce lundi.
+
+Pour le project vous aurez besoin des liens suivants:
+- https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags
+- https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern
+Copy this in the manifest.json
+```
+"":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags",
+"":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern",
+```
+
+
+
+# VR Design Workshop
 The objective of today is to learn how to create VR content without owning a helmet.
  
 Because of the Corona?       
