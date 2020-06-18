@@ -22,7 +22,7 @@ Example of how to use VirtualRealityTags:
         VirtualRealityTags.GetClassicVrTag(VirtualRealityClassicTags.Head, out found, out controllerLeft);
         if (found) {
             ////Use Overlapsphere https://docs.unity3d.com/ScriptReference/Physics.OverlapSphere.html
-            //if (IsLeftHandCollideWithCube()) {
+            //if (IsLeftHandCollideWithCube(controllerLeft)) {
             //    myevent.invoke();
             //}
 
