@@ -13,6 +13,8 @@ Copy this in the manifest.json:
 "be.eloistree.virtualrealitytags":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags.git",
 "be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git",
 ```
+[**Rappel, qui fait quoi**](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
+
 
 Rappel de l'exercice final:
 https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_19_ToDoToday
