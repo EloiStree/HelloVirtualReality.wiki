@@ -6,10 +6,11 @@ Si vous êtes junior, travailler dans le package de ce lundi.
 Pour le project vous aurez besoin des liens suivants:
 - https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags
 - https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern
-Copy this in the manifest.json
+    
+Copy this in the manifest.json:
 ```
-"":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags",
-"":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern",
+"be.eloistree.virtualrealitytags":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags",
+"be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern",
 ```
 
 
