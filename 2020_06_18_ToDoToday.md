@@ -16,7 +16,7 @@ Copy this in the manifest.json:
 [**Rappel, qui fait quoi**](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 
 Example of how to use VirtualRealityTags: 
-```
+``` cs
         bool found;
         Transform controllerLeft;
         VirtualRealityTags.GetClassicVrTag(VirtualRealityClassicTags.Head, out found, out controllerLeft);
