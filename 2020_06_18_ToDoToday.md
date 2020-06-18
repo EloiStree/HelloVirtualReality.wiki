@@ -10,8 +10,8 @@ Pour le project vous aurez besoin des liens suivants:
     
 Copy this in the manifest.json:
 ```
-"be.eloistree.virtualrealitytags":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags",
-"be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern",
+"be.eloistree.virtualrealitytags":"https://gitlab.com/eloistree/2020_06_17_VirtualRealityTags.git",
+"be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git",
 ```
 
 Rappel de l'exercice final:
