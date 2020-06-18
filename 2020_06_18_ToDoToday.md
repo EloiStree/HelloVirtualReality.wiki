@@ -15,6 +15,20 @@ Copy this in the manifest.json:
 ```
 [**Rappel, qui fait quoi**](https://docs.google.com/spreadsheets/d/1ix5-vepfv-0SybpaODpU39KDhYOog2d64DxLUBR03CU/edit?usp=sharing)
 
+Example of how to use VirtualRealityTags: 
+```
+        bool found;
+        Transform controllerLeft;
+        VirtualRealityTags.GetClassicVrTag(VirtualRealityClassicTags.Head, out found, out controllerLeft);
+        if (found) {
+            ////Use Overlapsphere https://docs.unity3d.com/ScriptReference/Physics.OverlapSphere.html
+            //if (IsLeftHandCollideWithCube()) {
+            //    myevent.invoke();
+            //}
+
+        }
+```
+
 
 Rappel de l'exercice final:
 https://github.com/EloiStree/HelloVirtualReality/wiki/2020_06_19_ToDoToday
