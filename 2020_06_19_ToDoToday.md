@@ -1,5 +1,5 @@
 
-
+Copy in manifest.json to access artist room "final" version 
 ```
 "be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git#e8ca58048be106b0cb46bc212ea5a6fba9d9faf3",
 "be.eloistree.lookingeyesforvr":"https://gitlab.com/eloistree/2020_06_10_LookingEyesForVR.git",
