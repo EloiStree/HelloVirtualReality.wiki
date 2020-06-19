@@ -1,3 +1,25 @@
+
+
+```
+"be.eloistree.magicdoorsroompattern":"https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git#e8ca58048be106b0cb46bc212ea5a6fba9d9faf3",
+"be.eloistree.lookingeyesforvr":"https://gitlab.com/eloistree/2020_06_10_LookingEyesForVR.git",
+"be.eloistree.gizmotools":"https://gitlab.com/eloistree/2020_06_06_GizmoTools.git",
+"be.thomas.dinner":"https://github.com/WeeweeLSP/2020_06_02_UnityGitExo.git#3d3cd68a39cbfde799bdad1c4752632c681687df",
+"be.corentinh.room":"https://github.com/marcymon/2020_06_02_CorentinMagicDoor.git#53c592c21ce22f28340c4b41fa3e20866f2fd62b",
+"be.vansantensebastien.sebar":"https://github.com/sebastien-vansanten/MyVRroom.git#5a87a5c45c542e76e6e84e2f22c1d33178f83750",
+"be.cyrillacroix.roomexamplecyril":"https://github.com/CyrilLcrx/2020_06_02_CyrilMagicRoom.git#37aaff7bf49254b5f392b66610e0dd9507785360",
+"be.epistache.room":"https://github.com/Epistache/Eloi_Techno_Epistache.git#315b6793b895184324059e48345ce8e5e5eb1c5c",
+"be.laetitia.room":"https://github.com/xPixelle/2020_06_02_LaetitiaRoom_Test.git#d8e5007268433aa86a710f73183a09797f01b6ae",
+"be.minaoumzil.roomnumberonetest":"https://github.com/Medusart/2020_06_02_Mina_Oumzil.git#df4bab9e8d8a650b2b64d7ee47c5800379d9bb14",
+"be.noefalesse.magicroom":"https://github.com/IkaNamTheIncongruous/Noe_Falesse_Git_Magicroom.git#0425e4debd3faf3b31c0bd10b3336ea2ad1512e0",
+"be.lorenaquaranta.roomexamplelorena":"https://github.com/Lorena1804/2020_06_02_QuarantaLorena_MagicDoorRoom.git#7d685b0d1b37822b2ef9ff2ec6e3af5289fdd5f6",
+"be.coloniuslory.room":"https://github.com/KyanosAlpha/2020_06_02_ExoLoryRoom.git#da8dc7dcd87952b2c986c06cf25cd36b257805a0",
+"be.nihiilus.anthonyroom":"https://github.com/Nihiilus/2020_06_02_MagicDoorRoom_Anthony.git#52280668a7a862e8e34893b5721c51e14fb175fa",
+"be.louislebrun.firstroom":"https://github.com/Rudafox/2020_06_02_My_magic_room.git#28d0069e4f69b97bda67303d457dbb5460790927",
+"be.3p0d.room":"https://github.com/3P0D/TNTC_exo_gitPackageRoom.git#11787178ddd454556ba519e8c1d1176b4bfed9ff",
+
+```
+
 # Teamwork  & Side Quest Push
 Ok, let's try something fun, let's try rush group... **Production** 😈  
 Because fuck, we are developers on not ?!  
